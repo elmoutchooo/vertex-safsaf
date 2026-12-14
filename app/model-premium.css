@@ -296,3 +296,33 @@ html[data-theme="night"] .model-premium .model-unit-card > b.sold { color: #e59a
 }
 
 .alt-model-option,.model-unit-marker,.model-block-marker,.model-selection-actions a {touch-action:manipulation;}
+
+/* Altarys Palm Resort : légende des catégories de prix dans la maquette 3D. */
+.model-category-legend { position:absolute; top:108px; left:clamp(18px,3vw,44px); z-index:9; width:300px; max-width:calc(100% - 36px); border:1px solid var(--studio-line); border-radius:10px; background:var(--studio-panel); color:var(--studio-ink); box-shadow:0 4px 20px #3b2b1a12; overflow:hidden; }
+.model-category-legend > button { display:flex; align-items:center; gap:10px; width:100%; min-height:61px; padding:10px 14px; text-align:left; }
+.model-category-legend > button > span { flex:1; display:flex; flex-direction:column; gap:3px; }
+.model-category-legend > button strong { font-size:14px; font-weight:500; }
+.model-category-legend > button small { font-size:11px; color:var(--studio-muted); }
+.model-category-legend > button i { display:flex; gap:3px; }
+.model-category-legend em { display:inline-block; width:9px; height:12px; border-radius:2px; }
+.model-category-legend > button b { font-weight:400; font-size:18px; color:var(--studio-muted); width:14px; text-align:center; }
+.model-category-legend ul { list-style:none; margin:0; padding:10px 14px; border-top:1px solid var(--studio-line); display:grid; gap:11px; }
+.model-category-legend li { display:flex; align-items:center; gap:10px; }
+.model-category-legend li em { width:14px; height:28px; border-radius:3px; }
+.model-category-legend li span { flex:1; display:flex; flex-direction:column; }
+.model-category-legend li strong { font-size:13px; font-weight:500; }
+.model-category-legend li small { font-size:11px; color:var(--studio-muted); }
+.model-category-legend li b { font-weight:400; font-size:13px; font-variant-numeric:tabular-nums; }
+.model-category-legend p { margin:0; padding:0 14px 8px; font-size:11px; color:var(--studio-muted); }
+.model-category-legend > div { border-top:1px solid var(--studio-line); padding:10px 14px 12px; display:flex; flex-direction:column; gap:6px; font-size:11px; color:var(--studio-muted); }
+.model-category-legend > div > span { display:flex; gap:10px; }
+.model-category-legend > div b { color:var(--studio-ink); font-weight:500; }
+.model-unit-category { display:flex; align-items:center; gap:7px; font-size:13px; margin:6px 0 4px; }
+.model-unit-category em { display:inline-block; width:9px; height:9px; border-radius:2px; }
+.model-unit-price { border-top:1px solid var(--studio-line); margin-top:12px; padding-top:12px; display:flex; flex-direction:column; gap:4px; }
+.model-unit-price small { font-size:11px; color:var(--studio-muted); }
+.model-unit-price strong { font-size:22px; font-weight:500; }
+.model-unit-price span { font-size:11px; color:var(--studio-muted); }
+.show-architect-plan .model-category-legend { display:none; }
+@media (max-width:800px) { .model-category-legend { top:calc(88px + env(safe-area-inset-top)); left:14px; width:auto; right:14px; } }
+.model-premium .model-unit-card > .model-unit-category { display:flex; align-items:center; gap:7px; font-size:13px; color:var(--studio-ink); margin:8px 0 0; }

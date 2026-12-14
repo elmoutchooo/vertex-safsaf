@@ -25,6 +25,7 @@ import { loadCompressedModel } from "@/lib/load-model";
 import { stackLayers, floorBase, smoothStep } from "@/lib/model-stack";
 import { modelFloors, unitOnFloor } from "@/lib/model-floors";
 import { ArchitecturalPlanViewer, type PlanControls } from "@/components/ArchitecturalPlanViewer";
+import { PALM_CATEGORIES, palmUnitPricing } from "@/lib/palm-resort-pricing";
 
 type ModelUnit = { id: number; unitNumber: string; type: string; floor: string; surface: number; price: number; status: string; modelNode?: string | null; floorPlan?: string | null; tourUrl?: string | null };
 type Props = { projectSlug?: string; url: string; title: string; projectName: string; backHref: string; tourHref?: string; coverImage?: string | null; lang: Lang; units?: ModelUnit[] };
@@ -118,6 +119,12 @@ export function ModelViewer({ projectSlug = "targa-island", url, title, projectN
   const statusLabel = (status: string) => status === "AVAILABLE" ? (fr ? "Disponible" : "Available") : status === "RESERVED" ? (fr ? "Réservé" : "Reserved") : (fr ? "Vendu" : "Sold");
   const floorLabel = (floor: string) => floor === "ROOF" ? (fr ? "Vue d’ensemble" : "Overview") : floor === "RDC" ? (fr ? "Rez-de-chaussée" : "Ground floor") : floor === "MEZZANINE" ? "Mezzanine" : floor === "VILLAS" ? "Villas" : floor;
   const floorUnits = modelLayer === "ROOF" ? units : units.filter((unit) => belongsToFloor(unit, modelLayer));
+  const [categoriesOpen, setCategoriesOpen] = useState(false);
+  const floorPricedUnits = floorUnits.filter((unit) => palmUnitPricing(unit.unitNumber));
+  const showCategories = units.some((unit) => palmUnitPricing(unit.unitNumber));
+  const unitRef = (unitNumber: string) => palmUnitPricing(unitNumber)?.reference ?? unitNumber;
+  const formatMad = (value: number) => `MAD ${Math.round(value).toLocaleString(fr ? "fr-FR" : "en-GB")}`;
+  const selectedPricing = selectedUnit ? palmUnitPricing(selectedUnit.unitNumber) : null;
 
   useEffect(() => {
     setFullscreenAvailable(Boolean(document.fullscreenEnabled));
@@ -1055,6 +1062,24 @@ export function ModelViewer({ projectSlug = "targa-island", url, title, projectN
               const outlineGeometry = new THREEJS.BufferGeometry();
               outlineGeometry.setAttribute("position", new THREEJS.Float32BufferAttribute(outlineVertices, 3));
               unitOutlines.add(new THREEJS.LineSegments(outlineGeometry, new THREEJS.LineBasicMaterial({ color: 0x8e7b5b, transparent: true, opacity: 0.27, depthWrite: false })));
+              // Altarys Palm Resort : chaque appartement prend la couleur de sa catégorie de prix.
+              if (projectSlug === "miraya" && layer !== "VILLAS") {
+                const tintY = floorMap.floors[layer][1] - floorBase(floorMap.floors, layer) - center.y + .06;
+                for (const unit of units) {
+                  const pricing = palmUnitPricing(unit.unitNumber);
+                  const unitFloor = pricing && unitOnFloor(floorMap, unit.unitNumber, layer);
+                  if (!pricing || !unitFloor) continue;
+                  const polygons = unitFloor.polygons || unitFloor.parts.map(([x0,z0,x1,z1]) => [[x0,z0],[x1,z0],[x1,z1],[x0,z1]]);
+                  for (const polygon of polygons) {
+                    const shape = new THREEJS.Shape(polygon.map(([x,z]) => new THREEJS.Vector2(x-center.x, center.z-z)));
+                    const panel = new THREEJS.Mesh(new THREEJS.ShapeGeometry(shape), new THREEJS.MeshBasicMaterial({ color: pricing.category.color, transparent: true, opacity: 0.55, depthWrite: false, side: THREEJS.DoubleSide }));
+                    panel.rotation.x = -Math.PI / 2;
+                    panel.position.y = tintY;
+                    panel.renderOrder = 22;
+                    unitOutlines.add(panel);
+                  }
+                }
+              }
               const nextSet = new Set(requestedLayers);
               const descending = displayedLayer !== "ROOF" && displayedLayer !== "VILLAS" && layer !== "VILLAS"
                 && floorMap.floors[layer][0] < floorMap.floors[displayedLayer][0];
@@ -1343,8 +1368,8 @@ export function ModelViewer({ projectSlug = "targa-island", url, title, projectN
     </div>}
 
     {blockMode && ready && !floorLoading && !floorError && !focusedBlock && floorBlocks.map(block => <button key={block} className="model-block-marker" ref={element => { if(element) blockMarkerRefs.current.set(block,element); else blockMarkerRefs.current.delete(block); requestRenderRef.current(); }} style={{visibility:"hidden"}} onClick={() => focusBlock(block)} aria-label={`${fr ? "Explorer le bloc" : "Explore block"} ${block}`}><strong>{block}</strong><span>{units.filter(unit => belongsToFloor(unit,modelLayer) && residenceBlock(unit.unitNumber)===block).length} {fr ? "biens" : "homes"}</span><b aria-hidden="true"><DirectionIcon direction="up-right"/></b></button>)}
-    {blockMode && focusedBlock && <div className="model-block-navigation"><button onClick={() => focusBlock(null)}><DirectionIcon direction="left"/> {fr ? "Tous les blocs" : "All blocks"}</button><strong>{fr ? "Bloc" : "Block"} {focusedBlock}</strong><div aria-label={fr ? "Biens du bloc" : "Homes in this block"}>{units.filter(unit => belongsToFloor(unit,modelLayer) && residenceBlock(unit.unitNumber)===focusedBlock).map(unit => <button key={unit.id} className={`${unit.status.toLowerCase()} ${selectedUnitId===unit.id?"active":""}`} onClick={() => selectUnit(unit.id)} aria-label={`${unit.unitNumber} · ${statusLabel(unit.status)}`} aria-pressed={selectedUnitId===unit.id}>{unit.unitNumber.split("-").at(-1)}</button>)}</div></div>}
-    {isModel && visibleUnits.map((unit) => <button key={unit.id} ref={(element) => { if (element) unitMarkerRefs.current.set(unit.id, element); else unitMarkerRefs.current.delete(unit.id); requestRenderRef.current(); }} className={`model-unit-marker model-eye-marker ${unit.status.toLowerCase()} ${selectedUnitId === unit.id ? "selected" : ""}`} style={{ visibility: "hidden" }} onClick={(event) => {
+    {blockMode && focusedBlock && <div className="model-block-navigation"><button onClick={() => focusBlock(null)}><DirectionIcon direction="left"/> {fr ? "Tous les blocs" : "All blocks"}</button><strong>{fr ? "Bloc" : "Block"} {focusedBlock}</strong><div aria-label={fr ? "Biens du bloc" : "Homes in this block"}>{units.filter(unit => belongsToFloor(unit,modelLayer) && residenceBlock(unit.unitNumber)===focusedBlock).map(unit => <button key={unit.id} className={`${unit.status.toLowerCase()} ${selectedUnitId===unit.id?"active":""}`} onClick={() => selectUnit(unit.id)} aria-label={`${unitRef(unit.unitNumber)} · ${statusLabel(unit.status)}`} aria-pressed={selectedUnitId===unit.id} style={palmUnitPricing(unit.unitNumber) ? { boxShadow: `inset 0 -3px 0 ${palmUnitPricing(unit.unitNumber)?.category.color}` } : undefined}>{unitRef(unit.unitNumber).split("-").at(-1)}</button>)}</div></div>}
+    {isModel && visibleUnits.map((unit) => <button key={unit.id} ref={(element) => { if (element) unitMarkerRefs.current.set(unit.id, element); else unitMarkerRefs.current.delete(unit.id); requestRenderRef.current(); }} className={`model-unit-marker model-eye-marker ${unit.status.toLowerCase()} ${selectedUnitId === unit.id ? "selected" : ""}`} style={{ visibility: "hidden", ...(unit.status === "AVAILABLE" && palmUnitPricing(unit.unitNumber) ? { "--availability": palmUnitPricing(unit.unitNumber)?.category.color } as React.CSSProperties : {}) }} onClick={(event) => {
       // Keyboard activation keeps the focused unit. Expanded touch targets can
       // overlap: resolve a pointer click by proximity, never DOM stacking order.
       if (event.detail === 0 || !window.matchMedia("(max-width:800px)").matches) { selectUnit(unit.id); return; }
@@ -1353,13 +1378,21 @@ export function ModelViewer({ projectSlug = "targa-island", url, title, projectN
         return { id, x: rect.left + rect.width / 2, y: rect.top + rect.height / 2, visible: marker.style.visibility === "visible" };
       });
       selectUnit(nearestMarker(candidates, event.clientX, event.clientY) ?? unit.id);
-    }} aria-pressed={selectedUnitId === unit.id} title={`${unit.unitNumber} · ${statusLabel(unit.status)}`} aria-label={`${unit.unitNumber}: ${statusLabel(unit.status)}`}>{floorMap ? <><svg className="availability-eye" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>{modelLayer === "VILLAS" && <span className="model-villa-label">{unit.unitNumber}</span>}<span className="availability-label"><strong>{unit.unitNumber}</strong><small>{statusLabel(unit.status)}</small></span></> : <><strong>{statusLabel(unit.status)}</strong><small>{unit.unitNumber}</small></>}</button>)}
+    }} aria-pressed={selectedUnitId === unit.id} title={`${unitRef(unit.unitNumber)} · ${statusLabel(unit.status)}`} aria-label={`${unitRef(unit.unitNumber)}: ${statusLabel(unit.status)}`}>{floorMap ? <><svg className="availability-eye" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>{modelLayer === "VILLAS" && <span className="model-villa-label">{unit.unitNumber}</span>}<span className="availability-label"><strong>{unitRef(unit.unitNumber)}</strong>{palmUnitPricing(unit.unitNumber) && <small>{palmUnitPricing(unit.unitNumber)?.category.label}</small>}<small>{statusLabel(unit.status)}</small></span></> : <><strong>{statusLabel(unit.status)}</strong><small>{unit.unitNumber}</small></>}</button>)}
 
-    {isModel && floorMap && (ready || planMode) && <div className="model-availability-legend" aria-label={fr ? "Disponibilités du niveau" : "Floor availability"}>{["AVAILABLE", "RESERVED", "SOLD"].map((status) => <span key={status} className={status.toLowerCase()}><i/>{statusLabel(status)}<b>{floorUnits.filter((unit) => unit.status === status).length}</b></span>)}</div>}
+    {isModel && floorMap && (ready || planMode) && showCategories && <div className={`model-category-legend ${categoriesOpen ? "open" : ""}`} role="group">
+      <button onClick={() => setCategoriesOpen((value) => !value)} aria-expanded={categoriesOpen}><span><strong>{fr ? "Catégories" : "Categories"}</strong><small>· {floorPricedUnits.length} {fr ? "appartements" : "apartments"}</small></span><i aria-hidden="true">{PALM_CATEGORIES.map((item) => <em key={item.id} style={{ background: item.color }}/>)}</i><b aria-hidden="true">{categoriesOpen ? "−" : "+"}</b></button>
+      {categoriesOpen && <>
+        <ul aria-label={fr ? "Catégories de prix du niveau" : "Floor price categories"}>{PALM_CATEGORIES.map((item) => <li key={item.id}><em style={{ background: item.color }}/><span><strong>{item.label}</strong><small>{formatMad(item.rate)}/m²</small></span><b>{floorPricedUnits.filter((unit) => palmUnitPricing(unit.unitNumber)?.category.id === item.id).length}</b></li>)}</ul>
+        <p>{fr ? "Couleurs = catégories de prix" : "Colours = price categories"}</p>
+        <div><small>{fr ? "Disponibilités" : "Availability"}</small><span>{["AVAILABLE", "RESERVED", "SOLD"].map((status) => <span key={status}><b>{floorUnits.filter((unit) => unit.status === status).length}</b> {statusLabel(status)}</span>)}</span></div>
+      </>}
+    </div>}
+    {isModel && floorMap && (ready || planMode) && !showCategories && <div className="model-availability-legend" aria-label={fr ? "Disponibilités du niveau" : "Floor availability"}>{["AVAILABLE", "RESERVED", "SOLD"].map((status) => <span key={status} className={status.toLowerCase()}><i/>{statusLabel(status)}<b>{floorUnits.filter((unit) => unit.status === status).length}</b></span>)}</div>}
     {floorMotion && !planMode && <div className="model-floor-notice model-floor-motion" role="status">{floorMotion}</div>}
     {floorLoading && !planMode && <div className="model-floor-notice" role="status">{fr ? "Préparation du niveau…" : "Preparing this floor…"}</div>}
     {floorError && !planMode && <div className="model-floor-notice" role="alert">{floorError}<button onClick={() => applyLayerVisibility(modelLayer)}>{fr ? "Réessayer" : "Retry"}</button></div>}
-    {selectedUnit && modelLayer !== "ROOF" && <aside className="model-unit-card" aria-live="polite" aria-label={selectedUnit.unitNumber}><button onClick={() => selectUnit(null)} aria-label={fr ? "Fermer et revenir à la maquette" : "Close and return to model"}><ViewerIcon name="close"/></button><small>{fr ? "VOTRE SÉLECTION" : "YOUR SELECTION"}</small><strong>{selectedUnit.unitNumber}</strong><b className={selectedUnit.status.toLowerCase()}>{statusLabel(selectedUnit.status)}</b><dl className="model-unit-details"><div><dt>{fr ? "Surface" : "Area"}</dt><dd>{selectedUnit.surface > 0 ? <>{selectedUnit.surface.toLocaleString(fr ? "fr-FR" : "en-GB")} <small>m²</small></> : "—"}</dd></div><div><dt>{fr ? "Niveau" : "Floor"}</dt><dd>{selectedUnit.floor}</dd></div><div><dt>Type</dt><dd>{selectedUnit.type}{selectedPlanType ? ` · Type ${selectedPlan?.label || selectedPlanType}` : ""}</dd></div></dl><div className="model-selection-actions">
+    {selectedUnit && modelLayer !== "ROOF" && <aside className="model-unit-card" aria-live="polite" aria-label={selectedUnit.unitNumber}><button onClick={() => selectUnit(null)} aria-label={fr ? "Fermer et revenir à la maquette" : "Close and return to model"}><ViewerIcon name="close"/></button><small>{fr ? "VOTRE SÉLECTION" : "YOUR SELECTION"}</small><strong>{unitRef(selectedUnit.unitNumber)}</strong>{selectedPricing && <span className="model-unit-category"><em style={{ background: selectedPricing.category.color }}/>{selectedPricing.category.label}</span>}<b className={selectedUnit.status.toLowerCase()}>{statusLabel(selectedUnit.status)}</b><dl className="model-unit-details"><div><dt>{fr ? "Surface" : "Area"}</dt><dd>{selectedUnit.surface > 0 ? <>{selectedUnit.surface.toLocaleString(fr ? "fr-FR" : "en-GB")} <small>m²</small></> : "—"}</dd></div><div><dt>{fr ? "Niveau" : "Floor"}</dt><dd>{selectedUnit.floor}</dd></div><div><dt>Type</dt><dd>{selectedUnit.type}{selectedPlanType ? ` · Type ${selectedPlan?.label || selectedPlanType}` : ""}</dd></div></dl>{selectedUnit.price > 0 && <div className="model-unit-price"><small>{fr ? "Prix du bien" : "Property price"}</small><strong>{formatMad(selectedUnit.price)}</strong>{selectedPricing && <span>{formatMad(selectedPricing.pricePerM2)}/m² · {selectedUnit.surface} m²</span>}</div>}<div className="model-selection-actions">
       <button onClick={() => selectUnit(null)}>{fr ? "Retour à la maquette" : "Return to model"}</button>
       {selectedHasPlan && !selectedUnit.floorPlan ? <button onClick={() => setUnitPlanOpen(true)}>{selectedPlanKind === "apartment" ? (fr ? "Voir le plan de l’appartement" : "View apartment floor plan") : selectedPlanKind === "villa" ? (fr ? "Voir les plans de la villa" : "View villa floor plans") : (fr ? "Voir le plan du duplex" : "View duplex floor plan")} <DirectionIcon direction="up-right"/></button> : selectedUnit.floorPlan ? <a href={selectedUnit.floorPlan} target="_blank" rel="noreferrer">{fr ? "Plan de ce bien" : "This unit’s floor plan"} <DirectionIcon direction="up-right"/></a> : hasArchitectPlan ? <button onClick={() => { if (modelLayer === "MEZZANINE") { modelLayerRef.current = "RDC"; setModelLayer("RDC"); } setPlanMode(true); setAutoRotate(false); }}>{fr ? "Situer sur le plan original" : "Locate on original plan"} <DirectionIcon direction="up-right"/></button> : <span>{fr ? "Plan non renseigné" : "Floor plan not added"}</span>}
       <section className="unit-tour-section" aria-label={fr ? "Visite privée à 360°" : "Unit 360° tour"}>
