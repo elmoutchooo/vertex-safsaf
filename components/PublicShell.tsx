@@ -1,7 +1,6 @@
 import { LanguageLink } from "@/components/LanguageLink";
 import Image from "next/image";
 import { AutoCloseMenu } from "./AutoCloseMenu";
-import { ArrowUpRightIcon } from "./Icons";
 import { HeaderScrollState } from "./HeaderScrollState";
 import { langHref, ui, type Lang } from "@/lib/i18n";
 
@@ -28,7 +27,7 @@ export function Header({ dark = false, overlay = false, lang = "en", path = "/",
       <nav className="sx-nav" aria-label="Primary navigation">{links.map(link => <a key={link.label} href={link.href}>{link.label}</a>)}</nav>
       <div className="sx-header-end">
         <div className="sx-lang" aria-label="Language"><LanguageLink lang="en" active={lang === "en"} href={langHref(path, "en")}>EN</LanguageLink><LanguageLink lang="fr" active={lang === "fr"} href={langHref(path, "fr")}>FR</LanguageLink></div>
-        <a className="sx-header-cta" href={langHref("/#contact", lang)}><span>{fr ? "Rendez-vous privé" : "Private viewing"}</span><i><ArrowUpRightIcon/></i></a>
+        <a className="sx-header-cta" href={langHref("/#contact", lang)}>{fr ? "Prendre rendez-vous" : "Book a visit"}</a>
         <AutoCloseMenu className="sx-menu" links={menuLinks}/>
       </div>
     </header>
@@ -47,18 +46,13 @@ export function FloatingContact({ lang = "en" }: { lang?: Lang }) {
 export function Footer({ lang = "en" }: { lang?: Lang }) {
   const t = ui[lang].footer, fr = lang === "fr";
   return <footer className="sx-footer">
-    <div className="sx-footer-call">
-      <p className="sx-eye">{fr ? "Votre prochaine adresse" : "Your next address"}</p>
-      <h2>{fr ? <>Habiter <em>l’exception.</em></> : <>Live the <em>exceptional.</em></>}</h2>
-      <a className="sx-btn sx-btn-light" href={langHref("/#contact", lang)}>{fr ? "Parler à un conseiller" : "Speak with an advisor"}<i><ArrowUpRightIcon/></i></a>
-    </div>
     <div className="sx-footer-grid">
       <div className="sx-footer-brand"><Brand inverse lang={lang}/><p>{t.promise}</p></div>
       <div><span>{t.explore}</span><a href={langHref("/projects", lang)}>{t.all}</a><a href={langHref("/#model", lang)}>{fr ? "Maquettes 3D" : "3D models"}</a><a href={langHref("/#contact", lang)}>{fr ? "Visite sur place" : "On-site visit"}</a><a href={langHref("/privacy", lang)}>{fr ? "Confidentialité" : "Privacy"}</a></div>
       <div><span>{t.visit}</span><p>Rue Errouda & angle Rue El Azhari<br/>Guéliz, Marrakech</p></div>
       <div><span>{fr ? "Contact" : "Contact"}</span><a href="tel:+212649226888">+212 6 49 22 68 88</a><a href="tel:+33767080788">+33 7 67 08 07 88</a><a href="mailto:contact@altarys-groupimmo.com">contact@altarys-groupimmo.com</a></div>
     </div>
-    <div className="sx-footer-base"><small>© {new Date().getFullYear()} ALTARYS GROUP. {t.rights}</small><strong aria-hidden="true">ALTARYS</strong></div>
+    <div className="sx-footer-base"><small>© {new Date().getFullYear()} ALTARYS GROUP. {t.rights}</small><a className="sx-footer-mark" href="#" aria-label={fr ? "Haut de page" : "Back to top"}><Image src="/altarys-mark.png" alt="" width={28} height={28} unoptimized/><span>{fr ? "Haut de page" : "Back to top"}</span></a></div>
   </footer>;
 }
 

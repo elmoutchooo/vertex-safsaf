@@ -5,7 +5,7 @@ import { readPublicCache, writePublicCache } from "./public-read-cache";
 import { getDb } from "@/db";
 import { amenities, hotspots, knowledgeBase, leads, projectAmenities, projectMedia, projects, scenes, tours, units, unitTourTemplates } from "@/db/schema";
 
-export type ProjectCardData = typeof projects.$inferSelect & { availableUnits: number; totalUnits: number };
+export type ProjectCardData = typeof projects.$inferSelect & { availableUnits: number; totalUnits: number; minSurface?: number; maxSurface?: number; maxBedrooms?: number };
 
 export async function listPublishedProjects(): Promise<ProjectCardData[]> {
   const cached = readPublicCache<ProjectCardData[]>("projects");
@@ -14,13 +14,16 @@ export async function listPublishedProjects(): Promise<ProjectCardData[]> {
     const db = getDb();
     const rows = await db.select().from(projects).where(eq(projects.published, true)).orderBy(desc(projects.featured), desc(projects.createdAt));
     if (!rows.length) return [];
-    const counts = await db.select({ projectId: units.projectId, total: sql<number>`count(*)`, available: sql<number>`sum(case when ${units.status} = 'AVAILABLE' then 1 else 0 end)` }).from(units).where(inArray(units.projectId, rows.map((row) => row.id))).groupBy(units.projectId);
+    const counts = await db.select({ projectId: units.projectId, total: sql<number>`count(*)`, available: sql<number>`sum(case when ${units.status} = 'AVAILABLE' then 1 else 0 end)`, minSurface: sql<number>`min(${units.surface})`, maxSurface: sql<number>`max(${units.surface})`, maxBedrooms: sql<number>`max(${units.bedrooms})` }).from(units).where(inArray(units.projectId, rows.map((row) => row.id))).groupBy(units.projectId);
     const byProject = new Map(counts.map((row) => [row.projectId, row]));
     return writePublicCache("projects", rows.map((project) => ({
       ...project,
       startingPrice: project.startingPrice,
       totalUnits: Number(byProject.get(project.id)?.total || 0),
       availableUnits: Number(byProject.get(project.id)?.available || 0),
+      minSurface: Number(byProject.get(project.id)?.minSurface || 0),
+      maxSurface: Number(byProject.get(project.id)?.maxSurface || 0),
+      maxBedrooms: Number(byProject.get(project.id)?.maxBedrooms || 0),
     })));
   } catch {
     return [];
