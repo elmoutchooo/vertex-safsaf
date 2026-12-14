@@ -23,7 +23,7 @@ export default async function ModelPage({ params, searchParams }: { params: Prom
     const residence = await getProjectBySlug(slug);
     if (!residence) notFound();
     const units = residence.units.map(u => ({ unitNumber: u.unitNumber, floor: u.floor, type: u.type, price: u.price, status: u.status, interiorSurface: u.interiorSurface ?? null, terraceSurface: u.terraceSurface ?? null, surface: u.surface }));
-    return <Quai57Viewer units={units} lang={lang} backHref={langHref(`/projects/${slug}`, lang)} enquireHref={langHref(`/projects/${slug}`, lang) + "#enquire"}/>;
+    return <Quai57Viewer units={units} lang={lang} backHref={langHref(`/projects/${slug}`, lang)} enquireHref={langHref(`/projects/${slug}`, lang) + "#enquire"} home={langHref("/", lang)}/>;
   }
   const project = await getModelByProjectSlug(slug);
   if (!project) notFound();
