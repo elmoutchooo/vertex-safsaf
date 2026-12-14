@@ -1,0 +1,83 @@
+[
+ {
+  "file": "img/g-sejour-clair.webp",
+  "thumb": "img/g-sejour-clair-s.webp",
+  "cat": "Séjour",
+  "cap": "Séjour ouvert sur la terrasse, ambiance claire, bois et pierre",
+  "cap_en": "Living room opening onto the terrace, light mood, wood and stone",
+  "w": 1600,
+  "h": 1067
+ },
+ {
+  "file": "img/g-sejour-olive.webp",
+  "thumb": "img/g-sejour-olive-s.webp",
+  "cat": "Séjour",
+  "cap": "Séjour ouvert sur la terrasse, ambiance olive, velours et marbre",
+  "cap_en": "Living room opening onto the terrace, olive mood, velvet and marble",
+  "w": 1536,
+  "h": 1024
+ },
+ {
+  "file": "img/g-cuisine-noyer.webp",
+  "thumb": "img/g-cuisine-noyer-s.webp",
+  "cat": "Cuisine",
+  "cap": "Cuisine ouverte, façades en bois noyer, crédence en travertin beige",
+  "cap_en": "Open kitchen, walnut wood fronts, beige travertine splashback",
+  "w": 1536,
+  "h": 1024
+ },
+ {
+  "file": "img/g-cuisine-olive.webp",
+  "thumb": "img/g-cuisine-olive-s.webp",
+  "cat": "Cuisine",
+  "cap": "Cuisine ouverte, façades en bois vert olive, crédence en Calacatta beige",
+  "cap_en": "Open kitchen, olive green wood fronts, beige Calacatta splashback",
+  "w": 1536,
+  "h": 1024
+ },
+ {
+  "file": "img/g-chambre-dressing.webp",
+  "thumb": "img/g-chambre-dressing-s.webp",
+  "cat": "Chambre",
+  "cap": "Chambre claire et dressing vitré éclairé",
+  "cap_en": "Bright bedroom with a lit glass-fronted dressing room",
+  "w": 1600,
+  "h": 893
+ },
+ {
+  "file": "img/g-chambre-olive.webp",
+  "thumb": "img/g-chambre-olive-s.webp",
+  "cat": "Chambre",
+  "cap": "Chambre, ambiance vert olive et lames effet bois",
+  "cap_en": "Bedroom, olive green mood and wood-effect slats",
+  "w": 1600,
+  "h": 1067
+ },
+ {
+  "file": "img/g-sdb-zellige-olive.webp",
+  "thumb": "img/g-sdb-zellige-olive-s.webp",
+  "cat": "Salle de bain",
+  "cap": "Salle de bain en marbre clair, douche à l’italienne en zellige vert olive",
+  "cap_en": "Bathroom in light marble, walk-in shower in olive green zellige",
+  "w": 1536,
+  "h": 1024
+ },
+ {
+  "file": "img/g-sdb-zellige-beige.webp",
+  "thumb": "img/g-sdb-zellige-beige-s.webp",
+  "cat": "Salle de bain",
+  "cap": "Salle de bain en marbre clair, douche à l’italienne en zellige beige",
+  "cap_en": "Bathroom in light marble, walk-in shower in beige zellige",
+  "w": 1600,
+  "h": 1195
+ },
+ {
+  "file": "img/g-appartement-dessus.webp",
+  "thumb": "img/g-appartement-dessus-s.webp",
+  "cat": "Plan",
+  "cap": "Appartement n° 40 vu du dessus : séjour, cuisine, deux chambres, deux salles de bain et grande terrasse",
+  "cap_en": "Apartment no. 40 seen from above: living room, kitchen, two bedrooms, two bathrooms and a large terrace",
+  "w": 1600,
+  "h": 1195
+ }
+]

@@ -37,6 +37,11 @@ export function setupLocal() {
     wrangler(['d1','execute','DB','--local','--config',localConfig,'--persist-to',persistPath,'--file',palmPrices],{env:{CI:'true'},capture:true});
     console.log('Prix Altarys Palm Resort appliqués.');
   }
+  const quai57=resolve(root,'data/le-quai-57.sql');
+  if(existsSync(quai57)){
+    wrangler(['d1','execute','DB','--local','--config',localConfig,'--persist-to',persistPath,'--file',quai57],{env:{CI:'true'},capture:true});
+    console.log('Résidence Le Quai 57 ajoutée.');
+  }
   const mediaDone=localSQL("SELECT value FROM _altarys_export_state WHERE key='media-v235'");
   if(mediaDone.length===0){
     importMedia(false);
