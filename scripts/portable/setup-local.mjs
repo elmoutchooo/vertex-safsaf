@@ -32,6 +32,11 @@ export function setupLocal() {
   } else {
     console.log('Données existantes conservées : le catalogue n’est pas réimporté.');
   }
+  const palmPrices=resolve(root,'data/palm-resort-prices.sql');
+  if(existsSync(palmPrices)){
+    wrangler(['d1','execute','DB','--local','--config',localConfig,'--persist-to',persistPath,'--file',palmPrices],{env:{CI:'true'},capture:true});
+    console.log('Prix Altarys Palm Resort appliqués.');
+  }
   const mediaDone=localSQL("SELECT value FROM _altarys_export_state WHERE key='media-v235'");
   if(mediaDone.length===0){
     importMedia(false);
