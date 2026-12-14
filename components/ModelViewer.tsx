@@ -120,6 +120,26 @@ export function ModelViewer({ projectSlug = "targa-island", url, title, projectN
   const floorLabel = (floor: string) => floor === "ROOF" ? (fr ? "Vue d’ensemble" : "Overview") : floor === "RDC" ? (fr ? "Rez-de-chaussée" : "Ground floor") : floor === "MEZZANINE" ? "Mezzanine" : floor === "VILLAS" ? "Villas" : floor;
   const floorUnits = modelLayer === "ROOF" ? units : units.filter((unit) => belongsToFloor(unit, modelLayer));
   const [categoriesOpen, setCategoriesOpen] = useState(false);
+  const categoryLegendRef = useRef<HTMLDivElement | null>(null);
+  // Quand la légende s'ouvre, « Trouvez votre espace » descend sous elle au lieu de la recouvrir.
+  useEffect(() => {
+    const legend = categoryLegendRef.current;
+    const root = legend?.parentElement;
+    const launch = root?.querySelector<HTMLElement>(".home-journey-launch");
+    if (!legend || !root || !launch) return;
+    launch.style.top = "";
+    if (!categoriesOpen) return;
+    const place = () => {
+      launch.style.top = "";
+      const legendBox = legend.getBoundingClientRect();
+      const launchBox = launch.getBoundingClientRect();
+      if (launchBox.top < legendBox.bottom && launchBox.bottom > legendBox.top) launch.style.top = `${legendBox.bottom - root.getBoundingClientRect().top + 10}px`;
+    };
+    place();
+    const observer = new ResizeObserver(place);
+    observer.observe(legend);
+    return () => { observer.disconnect(); launch.style.top = ""; };
+  }, [categoriesOpen]);
   const floorPricedUnits = floorUnits.filter((unit) => palmUnitPricing(unit.unitNumber));
   const showCategories = units.some((unit) => palmUnitPricing(unit.unitNumber));
   const unitRef = (unitNumber: string) => palmUnitPricing(unitNumber)?.reference ?? unitNumber;
@@ -1380,7 +1400,7 @@ export function ModelViewer({ projectSlug = "targa-island", url, title, projectN
       selectUnit(nearestMarker(candidates, event.clientX, event.clientY) ?? unit.id);
     }} aria-pressed={selectedUnitId === unit.id} title={`${unitRef(unit.unitNumber)} · ${statusLabel(unit.status)}`} aria-label={`${unitRef(unit.unitNumber)}: ${statusLabel(unit.status)}`}>{floorMap ? <><svg className="availability-eye" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>{modelLayer === "VILLAS" && <span className="model-villa-label">{unit.unitNumber}</span>}<span className="availability-label"><strong>{unitRef(unit.unitNumber)}</strong>{palmUnitPricing(unit.unitNumber) && <small>{palmUnitPricing(unit.unitNumber)?.category.label}</small>}<small>{statusLabel(unit.status)}</small></span></> : <><strong>{statusLabel(unit.status)}</strong><small>{unit.unitNumber}</small></>}</button>)}
 
-    {isModel && floorMap && (ready || planMode) && showCategories && <div className={`model-category-legend ${categoriesOpen ? "open" : ""}`} role="group">
+    {isModel && floorMap && (ready || planMode) && showCategories && <div ref={categoryLegendRef} className={`model-category-legend ${categoriesOpen ? "open" : ""}`} role="group">
       <button onClick={() => setCategoriesOpen((value) => !value)} aria-expanded={categoriesOpen}><span><strong>{fr ? "Catégories" : "Categories"}</strong><small>· {floorPricedUnits.length} {fr ? "appartements" : "apartments"}</small></span><i aria-hidden="true">{PALM_CATEGORIES.map((item) => <em key={item.id} style={{ background: item.color }}/>)}</i><b aria-hidden="true">{categoriesOpen ? "−" : "+"}</b></button>
       {categoriesOpen && <>
         <ul aria-label={fr ? "Catégories de prix du niveau" : "Floor price categories"}>{PALM_CATEGORIES.map((item) => <li key={item.id}><em style={{ background: item.color }}/><span><strong>{item.label}</strong><small>{formatMad(item.rate)}/m²</small></span><b>{floorPricedUnits.filter((unit) => palmUnitPricing(unit.unitNumber)?.category.id === item.id).length}</b></li>)}</ul>
