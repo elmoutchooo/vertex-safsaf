@@ -325,9 +325,10 @@ export function ModelViewer({ projectSlug = "targa-island", url, title, projectN
         let renderedPixelRatio = restingPixelRatio;
         renderer.outputColorSpace = THREEJS.SRGBColorSpace;
         renderer.toneMapping = THREEJS.ACESFilmicToneMapping;
-        renderer.toneMappingExposure = projectSlug === "targa-island" ? 0.8 : floorMap ? 0.96 : 1.1;
+        renderer.toneMappingExposure = projectSlug === "targa-island" ? 0.8 : floorMap ? 1.0 : 1.1;
         renderer.shadowMap.enabled = Boolean(floorMap) && !compatibilityMode;
-        renderer.shadowMap.type = THREEJS.PCFSoftShadowMap;
+        // PCF with a filter radius: soft architectural shadows (PCFSoft is deprecated in r185).
+        renderer.shadowMap.type = THREEJS.PCFShadowMap;
         renderer.shadowMap.autoUpdate = false;
         initializationStage = "lighting";
         try {
@@ -344,11 +345,11 @@ export function ModelViewer({ projectSlug = "targa-island", url, title, projectN
             room.add(sky);
           }
           try {
-            environmentTarget = pmrem.fromScene(room, 0.05, .1, 1000, { size: lowPower ? 128 : 256 });
+            environmentTarget = pmrem.fromScene(room, 0.04, .1, 1000, { size: lowPower ? 128 : 512 });
             scene.environment = environmentTarget.texture;
             // The outdoor sky is substantially brighter than RoomEnvironment.
             // Keep its indirect light low so stone colour and recesses survive tone mapping.
-            scene.environmentIntensity = projectSlug === "targa-island" ? 0.16 : 0.45;
+            scene.environmentIntensity = projectSlug === "targa-island" ? 0.16 : 0.5;
           } catch (environmentError) {
             console.warn("Model environment: using direct lighting", environmentError);
           } finally {
@@ -374,25 +375,27 @@ export function ModelViewer({ projectSlug = "targa-island", url, title, projectN
           }
         }, { passive: false });
 
-        scene.add(new THREEJS.HemisphereLight(0xfff8ec, 0x55535b, projectSlug === "targa-island" ? (mobileGpu ? 1.15 : 0.6) : floorMap ? 1.15 : 2.2));
-        const key = new THREEJS.DirectionalLight(projectSlug === "targa-island" ? 0xfff4e4 : 0xffefcf, projectSlug === "targa-island" ? 2.3 : floorMap ? 2.4 : 3.5);
+        scene.add(new THREEJS.HemisphereLight(0xfff8ec, 0x55535b, projectSlug === "targa-island" ? (mobileGpu ? 1.15 : 0.6) : floorMap ? 0.6 : 2.2));
+        const key = new THREEJS.DirectionalLight(projectSlug === "targa-island" ? 0xfff4e4 : 0xffefcf, projectSlug === "targa-island" ? 2.3 : floorMap ? 3.4 : 3.5);
         key.position.set(6, 10, 7);
         key.castShadow = Boolean(floorMap) && !compatibilityMode;
         // Cached shadow map: regenerate for floor changes, never for orbiting.
-        const shadowResolution = compatibilityMode || deviceMemory < 4 ? 1024 : 2048;
+        const shadowResolution = compatibilityMode || deviceMemory < 4 ? 1024 : lowPower ? 2048 : 4096;
         key.shadow.mapSize.set(shadowResolution, shadowResolution);
+        key.shadow.radius = lowPower ? 2 : 3;
+        key.shadow.blurSamples = 12;
         key.shadow.normalBias = projectSlug === "targa-island" ? 0.025 : 0.06;
         key.shadow.bias = -0.0001;
         scene.add(key);
-        const fill = new THREEJS.DirectionalLight(0xdce5ff, projectSlug === "targa-island" ? 0.48 : floorMap ? 0.7 : 1.4);
+        const fill = new THREEJS.DirectionalLight(0xdce5ff, projectSlug === "targa-island" ? 0.48 : floorMap ? 0.35 : 1.4);
         fill.position.set(-7, 5, -5);
         scene.add(fill);
 
-        if (projectSlug === "targa-island" && !compatibilityMode && !lowPower) {
+        if (floorMap && !compatibilityMode && !lowPower) {
           try {
             const { createArchitecturalRenderer } = await import("@/lib/architectural-renderer");
             if (disposed) return;
-            const presentation = await createArchitecturalRenderer(renderer, scene, camera);
+            const presentation = await createArchitecturalRenderer(renderer, scene, camera, projectSlug === "miraya" ? { aoIntensity: .45, aoRadius: 1.6 } : {});
             if (disposed) { presentation.dispose(); return; }
             architecturalRenderer = presentation;
           } catch (cause) {
@@ -494,8 +497,11 @@ export function ModelViewer({ projectSlug = "targa-island", url, title, projectN
               unitAnchorsRef.current.set(`${unit.id}:${normalizeFloor(unit.floor)}`, anchor);
             }
           });
-          const shadowExtent = maxDimension * 0.65;
-          key.position.set(maxDimension * 0.35, maxDimension * 0.85, maxDimension * 0.55);
+          // Late-afternoon architectural sun (~40° elevation): longer, readable cast
+          // shadows give the massing depth, as in a CGI render.
+          const shadowExtent = maxDimension * (floorMap ? 0.8 : 0.65);
+          if (floorMap) key.position.set(maxDimension * 0.62, maxDimension * 0.7, maxDimension * 0.52);
+          else key.position.set(maxDimension * 0.35, maxDimension * 0.85, maxDimension * 0.55);
           Object.assign(key.shadow.camera, { left: -shadowExtent, right: shadowExtent, top: shadowExtent, bottom: -shadowExtent, near: 0.5, far: maxDimension * 3 });
           key.shadow.camera.updateProjectionMatrix();
 
