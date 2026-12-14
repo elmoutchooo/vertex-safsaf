@@ -4,8 +4,27 @@ import { ArrowUpRightIcon } from "./Icons";
 import type { ProjectCardData } from "@/lib/data";
 import { langHref, ui, type Lang } from "@/lib/i18n";
 
+export function projectStatusLabel(status: string, lang: Lang) {
+  const fr = lang === "fr";
+  return status === "UNDER_CONSTRUCTION" ? (fr ? "En construction" : "Under construction") : status === "COMING_SOON" ? (fr ? "Bientôt" : "Coming soon") : (fr ? "Livré" : "Delivered");
+}
+
 export function ProjectCard({ project, index = 0, lang = "en" }: { project: ProjectCardData; index?: number; lang?: Lang }) {
-  const t = ui[lang].card; const href = langHref(`/projects/${project.slug}`, lang);
-  const status = project.projectStatus === "UNDER_CONSTRUCTION" ? (lang === "fr" ? "EN CONSTRUCTION" : "UNDER CONSTRUCTION") : project.projectStatus === "COMING_SOON" ? (lang === "fr" ? "BIENTÔT" : "COMING SOON") : (lang === "fr" ? "LIVRÉ" : "DELIVERED");
-  return <article className="project-card"><a className="project-image" href={href}><Image src={project.coverImage || "/altarys-hero.webp"} alt={project.name} fill sizes="(max-width: 800px) 100vw, 33vw" loading="lazy" decoding="async" unoptimized/><span className="project-number">{String(index + 1).padStart(2,"0")}</span><span className="project-status">{status}</span><span className="project-arrow"><ArrowUpRightIcon/></span></a><div className="project-info"><div><p>{project.location}</p><h3><a href={href}>{project.name}</a></h3></div><div><span>{project.startingPrice > 0 ? `${t.from} ` : ""}{formatProjectPrice(project.startingPrice, lang)}</span><span className={project.availableUnits ? "available" : "soldout"}>{project.availableUnits ? `${project.availableUnits} ${t.available}` : t.reserved}</span></div></div></article>;
+  const t = ui[lang].card, href = langHref(`/projects/${project.slug}`, lang);
+  return <article className="sx-card" data-reveal>
+    <a className="sx-card-media" href={href} aria-label={project.name}>
+      <Image src={project.coverImage || "/altarys-hero.webp"} alt={project.name} fill sizes="(max-width: 800px) 100vw, 45vw" loading="lazy" decoding="async" unoptimized/>
+      <span className="sx-card-index">{String(index + 1).padStart(2, "0")}</span>
+      <span className="sx-card-status">{projectStatusLabel(project.projectStatus, lang)}</span>
+      <span className="sx-card-arrow"><ArrowUpRightIcon/></span>
+    </a>
+    <div className="sx-card-body">
+      <p>{project.location}</p>
+      <h3><a href={href}>{project.name}</a></h3>
+      <dl>
+        <div><dt>{project.startingPrice > 0 ? t.from : lang === "fr" ? "Prix" : "Price"}</dt><dd>{formatProjectPrice(project.startingPrice, lang)}</dd></div>
+        <div><dt>{lang === "fr" ? "Disponibles" : "Available"}</dt><dd className={project.availableUnits ? "is-available" : ""}>{project.availableUnits ? project.availableUnits : t.reserved}</dd></div>
+      </dl>
+    </div>
+  </article>;
 }

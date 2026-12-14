@@ -3,6 +3,12 @@ import { SITE_ORIGIN } from "@/lib/site-origin";
 import { Suspense } from "react";
 import { SiteMotion } from "@/components/SiteMotion";
 import { DeferredAIChatWidget } from "@/components/DeferredAIChatWidget";
+import "@fontsource-variable/manrope/wght.css";
+import "@fontsource/cormorant-garamond/300.css";
+import "@fontsource/cormorant-garamond/400.css";
+import "@fontsource/cormorant-garamond/500.css";
+import "@fontsource/cormorant-garamond/300-italic.css";
+import "@fontsource/cormorant-garamond/400-italic.css";
 import "./globals.css";
 import "./home-responsive.css";
 import "./pano-controls.css";
@@ -20,6 +26,7 @@ import "./review-fixes.css";
 import "./admin-refinement.css";
 import "./miraya-exterior.css";
 import "./navigation-feedback.css";
+import "./signature.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_ORIGIN),

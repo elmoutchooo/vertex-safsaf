@@ -8,8 +8,8 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { FloatingContact, Footer, Header, formatProjectPrice } from "@/components/PublicShell";
 import { VisitBookingSection } from "@/components/VisitBookingSection";
+import { projectStatusLabel } from "@/components/ProjectCard";
 import { UnitFinder } from "@/components/UnitFinder";
-import { ArchitecturalDivider } from "@/components/ArchitecturalDivider";
 import { ArrowDownIcon, ArrowUpRightIcon } from "@/components/Icons";
 import { getProjectBySlug } from "@/lib/data";
 import { getLang, langHref } from "@/lib/i18n";
@@ -20,16 +20,62 @@ export async function generateMetadata({params,searchParams}:{params:Promise<{sl
 export default async function ProjectDetails({params,searchParams}:{params:Promise<{slug:string}>;searchParams:Promise<{lang?:string}>}){
   const{slug}=await params;const lang=getLang((await searchParams).lang),fr=lang==="fr";const project=await getProjectBySlug(slug);if(!project)notFound();
   const images=project.media.filter(item=>item.kind==="IMAGE"),plans=project.media.filter(item=>item.kind==="PLAN_2D"),model=project.media.find(item=>item.kind==="PLAN_3D"),videos=project.media.filter(item=>item.kind==="VIDEO"),documents=project.media.filter(item=>item.kind==="DOCUMENT"),brochure=project.media.find(item=>item.kind==="DOCUMENT"&&/brochure|catalogue|presentation/i.test(item.title))||project.media.find(item=>item.kind==="DOCUMENT");
-  const projectStatus=project.projectStatus==="UNDER_CONSTRUCTION"?(fr?"EN CONSTRUCTION":"UNDER CONSTRUCTION"):project.projectStatus==="COMING_SOON"?(fr?"BIENTÔT":"COMING SOON"):(fr?"LIVRÉ":"DELIVERED");
-  return <main><Header lang={lang} path={`/projects/${slug}`} tourPath={projectTourPath(slug,Boolean(project.tour))}/><section className="detail-hero"><Image src={project.coverImage||"/altarys-hero.webp"} alt={project.name} fill priority sizes="100vw" unoptimized/><div className="detail-shade"/><nav className="project-return-nav" aria-label={fr?"Navigation du projet":"Project navigation"}><BackLink fallback={langHref("/",lang)} fr={fr} className="project-return-button"/><span className="project-return-divider" aria-hidden="true"/><a className="project-home-link" href={langHref("/",lang)}><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></svg><span>{fr?"Accueil":"Home"}</span></a></nav><div className="detail-title"><p>{project.location} · {project.propertyType}</p><h1>{project.name}</h1><div><span>{project.startingPrice>0?`${fr?"À partir de":"From"} `:""}{formatProjectPrice(project.startingPrice,lang)}</span><span>{projectStatus}</span></div></div></section><ArchitecturalDivider variant="waves" tone="hero-ivory"/>
-    <section className="detail-intro section"><div><p className="eyebrow">{fr?"La résidence":"The residence"}</p><h2>{project.shortDescription}</h2></div><div><p>{project.description}</p><div className="detail-actions">{project.tour&&<a className="button button-dark" href={langHref(`/projects/${project.slug}/360`,lang)}>{fr?"Visite 360°":"Enter 360° tour"}<span><ArrowUpRightIcon/></span></a>}{brochure&&<a className="button button-gold" href={brochure.url} target="_blank" rel="noreferrer">{fr?"Télécharger la brochure":"Download brochure"}<span><ArrowDownIcon/></span></a>}<a className="button button-dark" href={langHref(`/projects/${project.slug}/video-visit`,lang)}>{fr?"Réserver une visite vidéo":"Book a video visit"}<span><ArrowUpRightIcon/></span></a><a className="text-link" href="#enquire">{fr?"Prendre rendez-vous":"Book a visit"}<span><ArrowDownIcon/></span></a></div></div></section>
+  const projectStatus=projectStatusLabel(project.projectStatus,lang);
+  const available=project.units.filter(unit=>unit.status==="AVAILABLE").length;
+  return <main className="sx-page sx-project"><Header overlay lang={lang} path={`/projects/${slug}`} tourPath={projectTourPath(slug,Boolean(project.tour))}/>
+    <section className="sx-detail-hero">
+      <Image src={project.coverImage||"/altarys-hero.webp"} alt={project.name} fill priority sizes="100vw" unoptimized/>
+      <div className="sx-hero-shade" aria-hidden="true"/>
+      <nav className="sx-crumbs" aria-label={fr?"Navigation du projet":"Project navigation"}><BackLink fallback={langHref("/",lang)} fr={fr} className="sx-back"/><a href={langHref("/",lang)}>{fr?"Accueil":"Home"}</a><i>/</i><a href={langHref("/projects",lang)}>{fr?"Résidences":"Residences"}</a><i>/</i><span>{project.name}</span></nav>
+      <div className="sx-detail-title">
+        <p className="sx-eye sx-eye-light"><span/>{project.location} · {project.propertyType.replaceAll("_"," ")}</p>
+        <h1>{project.name}</h1>
+        <div className="sx-detail-actions">
+          <a className="sx-btn sx-btn-light" href={langHref(`/projects/${project.slug}/model`,lang)}>{fr?"Maquette 3D":"3D model"}<i><ArrowUpRightIcon/></i></a>
+          {project.tour&&<a className="sx-btn sx-btn-ghost" href={langHref(`/projects/${project.slug}/360`,lang)}>{fr?"Visite 360°":"360° tour"}<i><ArrowUpRightIcon/></i></a>}
+          <a className="sx-btn sx-btn-ghost" href="#units">{fr?"Voir les biens":"View homes"}<i><ArrowDownIcon/></i></a>
+        </div>
+      </div>
+      <dl className="sx-hero-stats">
+        <div><dt>{fr?"À partir de":"From"}</dt><dd className="sx-stat-price">{formatProjectPrice(project.startingPrice,lang)}</dd></div>
+        <div><dt>{fr?"Disponibles":"Available"}</dt><dd>{available}<small>/ {project.units.length}</small></dd></div>
+        <div><dt>{fr?"Statut":"Status"}</dt><dd className="sx-stat-text">{projectStatus}</dd></div>
+      </dl>
+    </section>
+
+    <section className="sx-intro" data-reveal>
+      <div><p className="sx-eye"><span/>{fr?"La résidence":"The residence"}</p><h2 className="sx-display">{project.shortDescription}</h2></div>
+      <div className="sx-intro-body"><p className="sx-lead">{project.description}</p><div className="sx-intro-actions">{brochure&&<a className="sx-btn sx-btn-dark" href={brochure.url} target="_blank" rel="noreferrer">{fr?"Télécharger la brochure":"Download brochure"}<i><ArrowDownIcon/></i></a>}<a className="sx-btn sx-btn-outline" href={langHref(`/projects/${project.slug}/video-visit`,lang)}>{fr?"Visite vidéo privée":"Private video visit"}<i><ArrowUpRightIcon/></i></a><a className="sx-link" href="#enquire">{fr?"Prendre rendez-vous":"Book a visit"}<ArrowDownIcon/></a></div></div>
+    </section>
+
+    <section className="sx-facts" data-reveal>
+      <dl>
+        <div><dt>{fr?"Localisation":"Location"}</dt><dd>{project.location}</dd></div>
+        <div><dt>{fr?"Typologie":"Typology"}</dt><dd>{project.propertyType.replaceAll("_"," ")}</dd></div>
+        <div><dt>{fr?"Prix de départ":"Starting price"}</dt><dd>{formatProjectPrice(project.startingPrice,lang)}</dd></div>
+        <div><dt>{fr?"Disponibilité":"Availability"}</dt><dd>{available} {fr?"biens":"homes"}</dd></div>
+      </dl>
+      {project.amenities.length>0&&<ul className="sx-amenities">{project.amenities.map(item=><li key={item.id}><span aria-hidden="true">{item.icon||"◇"}</span>{item.name}</li>)}</ul>}
+    </section>
+
     {slug==="miraya"&&<MirayaExteriorSection lang={lang}/>}
-    {images.length>0&&<section className="gallery section project-gallery"><div className="section-head"><div><p className="eyebrow">{fr?"Galerie":"Gallery"}</p><h2>{fr?"Au cœur du projet":"Inside the project"}</h2></div></div><ProjectGallery images={images} projectName={project.name} fr={fr}/></section>}
-    {model&&<><ArchitecturalDivider variant="bubble" tone={images.length>0?"gallery-model":"ivory-model"}/><section className="model-feature section project-model-feature"><div className="model-feature-copy"><p className="eyebrow light">{fr?"Maquette interactive":"Interactive model"}</p><h2>{fr?<>Explorez le projet<br/><em>sous tous les angles.</em></>:<>Explore the project<br/><em>from every angle.</em></>}</h2><p>{fr?"Faites pivoter la maquette, zoomez sur l’architecture et découvrez chaque volume directement dans votre navigateur.":"Rotate the model, zoom into the architecture and discover every volume directly in your browser."}</p><a className="button button-light" href={langHref(`/projects/${project.slug}/model`,lang)}>{fr?"Ouvrir la maquette 3D":"Explore the 3D model"}<span><ArrowUpRightIcon/></span></a></div><div className="model-feature-visual"><Image src={project.coverImage||"/altarys-hero.webp"} alt={model.title||project.name} fill sizes="(max-width: 900px) 100vw, 55vw" loading="eager" decoding="async" unoptimized/><div className="model-feature-shade"/><span className="model-cube">3D<i/><b/></span><small>{model.title||project.name}</small></div></section><ArchitecturalDivider variant="waves" tone="model-facts"/></>}
-    <section className="project-facts section"><div><p className="eyebrow">{fr?"En un regard":"At a glance"}</p><h2>{fr?<>Pensé autour de<br/>votre façon de vivre.</>:<>Designed around<br/>how you live.</>}</h2></div><div className="fact-list"><div><span>{fr?"Localisation":"Location"}</span><strong>{project.location}</strong></div><div><span>{fr?"Type de résidence":"Residence type"}</span><strong>{project.propertyType}</strong></div><div><span>{fr?"Prix de départ":"Starting price"}</span><strong>{formatProjectPrice(project.startingPrice,lang)}</strong></div><div><span>{fr?"Disponibilité":"Availability"}</span><strong>{project.units.filter(unit=>unit.status==="AVAILABLE").length} {fr?"biens":"properties"}</strong></div></div><div className="amenity-list">{project.amenities.map(item=><span key={item.id}>{item.icon||"◇"} {item.name}</span>)}</div></section>
-    <UnitFinder projectName={project.name} units={project.units} lang={lang}/>
-    {(plans.length>0||documents.length>0)&&<><ArchitecturalDivider variant="bubble" tone="units-plans"/><section className="plans section"><div className="section-head"><div><p className="eyebrow">{fr?"Documents & plans":"Documents & plans"}</p><h2>{fr?"Explorez le projet en détail":"Explore every detail"}</h2></div></div><div className="plan-grid">{documents.map(document=><a key={document.id} href={document.url} target="_blank" rel="noreferrer"><div><span>PDF · DOCUMENT</span><strong>{document.title||project.name}</strong></div><span>{fr?"Télécharger":"Download"} <ArrowDownIcon/></span></a>)}{plans.map(plan=><a key={plan.id} href={plan.url} target="_blank" rel="noreferrer"><div><span>{plan.kind.replace("PLAN_","")} PLAN</span><strong>{plan.title}</strong></div><span>{fr?"Ouvrir":"Open"} <ArrowUpRightIcon/></span></a>)}</div></section>{videos.length>0&&<ArchitecturalDivider variant="waves" tone="plans-ivory"/>}</>}
-    {videos.length>0&&<section className="section"><div className="section-head"><div><p className="eyebrow">Film</p><h2>{fr?"Découvrez la vision":"See the vision"}</h2></div></div>{videos.map(video=><video className="project-video" key={video.id} controls preload="metadata" poster={project.coverImage||undefined}><source src={video.url}/></video>)}</section>}
-    {(plans.length===0||videos.length>0)&&<ArchitecturalDivider variant="bubble" tone={videos.length>0?"ivory-location":"units-location"}/>}<section className="location section"><div><p className="eyebrow light">{fr?"Localisation":"Location"}</p><h2>{project.location}</h2><p>{fr?"Une adresse parfaitement connectée au rythme de Marrakech, où proximité et sérénité se rencontrent.":"Perfectly placed for the rhythm of Marrakech, with essential connections and a sense of calm."}</p>{project.latitude&&project.longitude&&<a className="button button-light" href={`https://www.google.com/maps?q=${project.latitude},${project.longitude}`} target="_blank" rel="noreferrer">{fr?"Ouvrir Google Maps":"Open in Google Maps"}<span><ArrowUpRightIcon/></span></a>}</div><div className="map-art">{project.latitude&&project.longitude?<><span>{project.latitude.toFixed(4)}° N</span><i/><span>{project.longitude.toFixed(4)}° W</span></>:<><span>MARRAKECH</span><i/><span>{fr?"ROUTE D’AMIZMIZ":"AMIZMIZ ROAD"}</span></>}</div></section>
-    <ArchitecturalDivider variant="bubble" tone="location-booking"/><VisitBookingSection id="enquire" lang={lang} projects={[{id:project.id,name:project.name,location:project.location,coverImage:project.coverImage,units:project.units.map(unit=>({id:unit.id,label:`${unit.unitNumber} · ${unit.type} · ${unit.surface} m²`,status:unit.status}))}]}/><ArchitecturalDivider variant="bubble" tone="booking-footer"/><FloatingContact lang={lang}/><Footer lang={lang}/></main>;
+    {images.length>0&&<section className="sx-project-gallery"><header className="sx-section-head" data-reveal><div><p className="sx-eye"><span/>{fr?"Galerie":"Gallery"}</p><h2 className="sx-display">{fr?"Au cœur du projet.":"Inside the project."}</h2></div></header><ProjectGallery images={images} projectName={project.name} fr={fr}/></section>}
+
+    <section className="sx-model-band" data-reveal>
+      <div className="sx-model-band-media"><Image src={project.coverImage||"/altarys-hero.webp"} alt={model?.title||project.name} fill sizes="(max-width: 900px) 100vw, 55vw" loading="lazy" unoptimized/><span className="sx-cube">3D</span></div>
+      <div className="sx-model-band-copy"><p className="sx-eye sx-eye-light"><span/>{fr?"Maquette interactive":"Interactive model"}</p><h2 className="sx-display">{fr?<>Explorez le projet<br/><em>sous tous les angles.</em></>:<>Explore the project<br/><em>from every angle.</em></>}</h2><p>{fr?"Faites pivoter la maquette, choisissez un étage et découvrez chaque bien avec sa catégorie, sa surface et son prix.":"Rotate the model, choose a floor and discover every home with its category, surface and price."}</p><a className="sx-btn sx-btn-light" href={langHref(`/projects/${project.slug}/model`,lang)}>{fr?"Ouvrir la maquette 3D":"Open the 3D model"}<i><ArrowUpRightIcon/></i></a></div>
+    </section>
+
+    <div id="units" className="sx-units"><UnitFinder projectName={project.name} units={project.units} lang={lang}/></div>
+
+    {(plans.length>0||documents.length>0)&&<section className="sx-docs"><header className="sx-section-head" data-reveal><div><p className="sx-eye"><span/>{fr?"Documents & plans":"Documents & plans"}</p><h2 className="sx-display">{fr?"Le projet en détail.":"Every detail."}</h2></div></header><div className="sx-doc-grid">{documents.map(document=><a key={document.id} href={document.url} target="_blank" rel="noreferrer"><span>PDF · {fr?"Document":"Document"}</span><strong>{document.title||project.name}</strong><em>{fr?"Télécharger":"Download"} <ArrowDownIcon/></em></a>)}{plans.map(plan=><a key={plan.id} href={plan.url} target="_blank" rel="noreferrer"><span>{plan.kind.replace("PLAN_","")} · {fr?"Plan":"Plan"}</span><strong>{plan.title}</strong><em>{fr?"Ouvrir":"Open"} <ArrowUpRightIcon/></em></a>)}</div></section>}
+    {videos.length>0&&<section className="sx-film"><header className="sx-section-head" data-reveal><div><p className="sx-eye"><span/>Film</p><h2 className="sx-display">{fr?"Découvrez la vision.":"See the vision."}</h2></div></header>{videos.map(video=><video className="sx-video" key={video.id} controls preload="metadata" poster={project.coverImage||undefined}><source src={video.url}/></video>)}</section>}
+
+    <section className="sx-location" data-reveal>
+      <div><p className="sx-eye sx-eye-light"><span/>{fr?"Localisation":"Location"}</p><h2 className="sx-display">{project.location}</h2><p>{fr?"Une adresse parfaitement connectée au rythme de Marrakech, où proximité et sérénité se rencontrent.":"Perfectly placed for the rhythm of Marrakech, with essential connections and a sense of calm."}</p>{project.latitude&&project.longitude&&<a className="sx-btn sx-btn-light" href={`https://www.google.com/maps?q=${project.latitude},${project.longitude}`} target="_blank" rel="noreferrer">{fr?"Ouvrir Google Maps":"Open in Google Maps"}<i><ArrowUpRightIcon/></i></a>}</div>
+      <div className="sx-coords" aria-hidden="true">{project.latitude&&project.longitude?<><span>{project.latitude.toFixed(4)}° N</span><i/><span>{Math.abs(project.longitude).toFixed(4)}° W</span></>:<><span>MARRAKECH</span><i/><span>MAROC</span></>}</div>
+    </section>
+
+    <VisitBookingSection id="enquire" lang={lang} projects={[{id:project.id,name:project.name,location:project.location,coverImage:project.coverImage,units:project.units.map(unit=>({id:unit.id,label:`${unit.unitNumber} · ${unit.type} · ${unit.surface} m²`,status:unit.status}))}]}/>
+    <FloatingContact lang={lang}/><Footer lang={lang}/></main>;
 }
