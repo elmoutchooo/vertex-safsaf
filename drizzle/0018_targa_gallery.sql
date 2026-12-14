@@ -1,0 +1,12 @@
+-- Replace the old brown-toned gallery placeholder; keep the project cover and model.
+DELETE FROM project_media WHERE kind='IMAGE' AND url='/altarys-hero.webp' AND project_id IN (SELECT id FROM projects WHERE slug='targa-island');
+--> statement-breakpoint
+INSERT INTO project_media (project_id,kind,url,title,sort_order) SELECT p.id,'IMAGE','/targa/gallery/01.webp','Targa Island — Lagon à l’heure dorée',COALESCE((SELECT MAX(sort_order) FROM project_media WHERE project_id=p.id AND kind='IMAGE'),-1)+1 FROM projects p WHERE p.slug='targa-island' AND NOT EXISTS (SELECT 1 FROM project_media WHERE project_id=p.id AND kind='IMAGE' AND url='/targa/gallery/01.webp');
+--> statement-breakpoint
+INSERT INTO project_media (project_id,kind,url,title,sort_order) SELECT p.id,'IMAGE','/targa/gallery/02.webp','Targa Island — Lagon turquoise',COALESCE((SELECT MAX(sort_order) FROM project_media WHERE project_id=p.id AND kind='IMAGE'),-1)+1 FROM projects p WHERE p.slug='targa-island' AND NOT EXISTS (SELECT 1 FROM project_media WHERE project_id=p.id AND kind='IMAGE' AND url='/targa/gallery/02.webp');
+--> statement-breakpoint
+INSERT INTO project_media (project_id,kind,url,title,sort_order) SELECT p.id,'IMAGE','/targa/gallery/03.webp','Targa Island — Promenade autour du lagon',COALESCE((SELECT MAX(sort_order) FROM project_media WHERE project_id=p.id AND kind='IMAGE'),-1)+1 FROM projects p WHERE p.slug='targa-island' AND NOT EXISTS (SELECT 1 FROM project_media WHERE project_id=p.id AND kind='IMAGE' AND url='/targa/gallery/03.webp');
+--> statement-breakpoint
+INSERT INTO project_media (project_id,kind,url,title,sort_order) SELECT p.id,'IMAGE','/targa/gallery/04.webp','Targa Island — Salon rooftop au coucher du soleil',COALESCE((SELECT MAX(sort_order) FROM project_media WHERE project_id=p.id AND kind='IMAGE'),-1)+1 FROM projects p WHERE p.slug='targa-island' AND NOT EXISTS (SELECT 1 FROM project_media WHERE project_id=p.id AND kind='IMAGE' AND url='/targa/gallery/04.webp');
+--> statement-breakpoint
+INSERT INTO project_media (project_id,kind,url,title,sort_order) SELECT p.id,'IMAGE','/targa/gallery/05.webp','Targa Island — Terrain de padel sur le toit',COALESCE((SELECT MAX(sort_order) FROM project_media WHERE project_id=p.id AND kind='IMAGE'),-1)+1 FROM projects p WHERE p.slug='targa-island' AND NOT EXISTS (SELECT 1 FROM project_media WHERE project_id=p.id AND kind='IMAGE' AND url='/targa/gallery/05.webp');

@@ -1,0 +1,10 @@
+{
+  "created": "2026-09-28",
+  "method": "Built-in image generation; AI-generated material albedo references, not photographs of the actual project",
+  "assets": {
+    "travertine-v1.webp": "Seamless warm ivory-beige honed travertine, subtle horizontal mineral veins and pores, orthographic uniform diffuse illumination, no joints or baked light.",
+    "walnut-v1.webp": "Seamless medium warm walnut, fine straight vertical grain, orthographic uniform diffuse illumination, no plank joints, knots or baked light."
+  },
+  "sourceDimensions": [1254,1254],
+  "encoding": "WebP quality 88; full source dimensions retained"
+}

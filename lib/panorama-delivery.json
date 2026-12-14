@@ -1,0 +1,957 @@
+{
+  "/panoramas/targa-type-3-upload-v1/01-salon-salle-a-manger-360.webp": {
+    "full": "/panorama-delivery-v1/ffadf83a76409305-full.webp",
+    "preview": "/panorama-delivery-v1/ffadf83a76409305-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/ffadf83a76409305-thumbnail.webp"
+  },
+  "/panoramas/targa-type-3-upload-v1/02-cuisine-360.webp": {
+    "full": "/panorama-delivery-v1/660e4b8a11a39339-full.webp",
+    "preview": "/panorama-delivery-v1/660e4b8a11a39339-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/660e4b8a11a39339-thumbnail.webp"
+  },
+  "/panoramas/targa-type-3-upload-v1/05-chambre-3-360.webp": {
+    "full": "/panorama-delivery-v1/373ff000ce979bae-full.webp",
+    "preview": "/panorama-delivery-v1/373ff000ce979bae-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/373ff000ce979bae-thumbnail.webp"
+  },
+  "/panoramas/targa-type-3-upload-v1/07-salle-de-bain-2-360.webp": {
+    "full": "/panorama-delivery-v1/472eea0444f09691-full.webp",
+    "preview": "/panorama-delivery-v1/472eea0444f09691-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/472eea0444f09691-thumbnail.webp"
+  },
+  "/panoramas/targa-type-3-upload-v1/09-terrasse-chambres-crepuscule-360.webp": {
+    "full": "/panorama-delivery-v1/0f009f8430be0509-full.webp",
+    "preview": "/panorama-delivery-v1/0f009f8430be0509-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/0f009f8430be0509-thumbnail.webp"
+  },
+  "/panoramas/targa-type-3-upload-v1/06-salle-de-bain-1-360.webp": {
+    "full": "/panorama-delivery-v1/99801b45293c4d15-full.webp",
+    "preview": "/panorama-delivery-v1/99801b45293c4d15-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/99801b45293c4d15-thumbnail.webp"
+  },
+  "/panoramas/targa-type-3-upload-v1/08-terrasse-laterale-jour-360.webp": {
+    "full": "/panorama-delivery-v1/ff0941c6bc2ee824-full.webp",
+    "preview": "/panorama-delivery-v1/ff0941c6bc2ee824-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/ff0941c6bc2ee824-thumbnail.webp"
+  },
+  "/panoramas/targa-type-3-upload-v1/04-chambre-2-360.webp": {
+    "full": "/panorama-delivery-v1/94ed999f25950bf0-full.webp",
+    "preview": "/panorama-delivery-v1/94ed999f25950bf0-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/94ed999f25950bf0-thumbnail.webp"
+  },
+  "/panoramas/targa-type-3-upload-v1/03-chambre-1-360.webp": {
+    "full": "/panorama-delivery-v1/dd2637fb736802d7-full.webp",
+    "preview": "/panorama-delivery-v1/dd2637fb736802d7-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/dd2637fb736802d7-thumbnail.webp"
+  },
+  "/panoramas/targa-type-1-v2/chambre.webp": {
+    "full": "/panorama-delivery-v1/e0737e809c4eca07-full.webp",
+    "preview": "/panorama-delivery-v1/e0737e809c4eca07-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/e0737e809c4eca07-thumbnail.webp"
+  },
+  "/panoramas/targa-type-1-v2/salle-de-bain.webp": {
+    "full": "/panorama-delivery-v1/8975d937760b49e7-full.webp",
+    "preview": "/panorama-delivery-v1/8975d937760b49e7-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/8975d937760b49e7-thumbnail.webp"
+  },
+  "/panoramas/targa-type-1-v2/cuisine.webp": {
+    "full": "/panorama-delivery-v1/5d71ad7233038396-full.webp",
+    "preview": "/panorama-delivery-v1/5d71ad7233038396-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/5d71ad7233038396-thumbnail.webp"
+  },
+  "/panoramas/targa-type-1-v2/terrasse.webp": {
+    "full": "/panorama-delivery-v1/6c876a0c6eb4f027-full.webp",
+    "preview": "/panorama-delivery-v1/6c876a0c6eb4f027-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/6c876a0c6eb4f027-thumbnail.webp"
+  },
+  "/panoramas/targa-type-1-v2/salon.webp": {
+    "full": "/panorama-delivery-v1/25a9bc9df2fb2620-full.webp",
+    "preview": "/panorama-delivery-v1/25a9bc9df2fb2620-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/25a9bc9df2fb2620-thumbnail.webp"
+  },
+  "/panoramas/targa-type-1-lux-v3/chambre.webp": {
+    "full": "/panorama-delivery-v1/df7bf14508fc234c-full.webp",
+    "preview": "/panorama-delivery-v1/df7bf14508fc234c-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/df7bf14508fc234c-thumbnail.webp"
+  },
+  "/panoramas/targa-type-1-lux-v3/salle-de-bain.webp": {
+    "full": "/panorama-delivery-v1/170dfe625034d117-full.webp",
+    "preview": "/panorama-delivery-v1/170dfe625034d117-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/170dfe625034d117-thumbnail.webp"
+  },
+  "/panoramas/targa-type-1-lux-v3/cuisine.webp": {
+    "full": "/panorama-delivery-v1/f783c8733d1fa64d-full.webp",
+    "preview": "/panorama-delivery-v1/f783c8733d1fa64d-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/f783c8733d1fa64d-thumbnail.webp"
+  },
+  "/panoramas/targa-type-1-lux-v3/terrasse.webp": {
+    "full": "/panorama-delivery-v1/d5a3c2bc7617753e-full.webp",
+    "preview": "/panorama-delivery-v1/d5a3c2bc7617753e-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/d5a3c2bc7617753e-thumbnail.webp"
+  },
+  "/panoramas/targa-type-1-lux-v3/salon.webp": {
+    "full": "/panorama-delivery-v1/146035a304443a51-full.webp",
+    "preview": "/panorama-delivery-v1/146035a304443a51-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/146035a304443a51-thumbnail.webp"
+  },
+  "/panoramas/targa-type-5-upload-v1/06-salle-de-bain-commune.webp": {
+    "full": "/panorama-delivery-v1/5bc1a040ee1079db-full.webp",
+    "preview": "/panorama-delivery-v1/5bc1a040ee1079db-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/5bc1a040ee1079db-thumbnail.webp"
+  },
+  "/panoramas/targa-type-5-upload-v1/02-cuisine.webp": {
+    "full": "/panorama-delivery-v1/a1c76a3c251edf11-full.webp",
+    "preview": "/panorama-delivery-v1/a1c76a3c251edf11-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/a1c76a3c251edf11-thumbnail.webp"
+  },
+  "/panoramas/targa-type-5-upload-v1/07-terrasse-principale.webp": {
+    "full": "/panorama-delivery-v1/b563ddda6aa4a574-full.webp",
+    "preview": "/panorama-delivery-v1/b563ddda6aa4a574-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/b563ddda6aa4a574-thumbnail.webp"
+  },
+  "/panoramas/targa-type-5-upload-v1/08-terrasse-laterale.webp": {
+    "full": "/panorama-delivery-v1/4f6948ff2f01b7a7-full.webp",
+    "preview": "/panorama-delivery-v1/4f6948ff2f01b7a7-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/4f6948ff2f01b7a7-thumbnail.webp"
+  },
+  "/panoramas/targa-type-5-upload-v1/05-salle-de-bain-privee.webp": {
+    "full": "/panorama-delivery-v1/c9e5c8a52c196647-full.webp",
+    "preview": "/panorama-delivery-v1/c9e5c8a52c196647-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/c9e5c8a52c196647-thumbnail.webp"
+  },
+  "/panoramas/targa-type-5-upload-v1/03-chambre-principale.webp": {
+    "full": "/panorama-delivery-v1/74dcffdc6fc87846-full.webp",
+    "preview": "/panorama-delivery-v1/74dcffdc6fc87846-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/74dcffdc6fc87846-thumbnail.webp"
+  },
+  "/panoramas/targa-type-5-upload-v1/01-salon-salle-a-manger.webp": {
+    "full": "/panorama-delivery-v1/ad3c5fe3370b931c-full.webp",
+    "preview": "/panorama-delivery-v1/ad3c5fe3370b931c-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/ad3c5fe3370b931c-thumbnail.webp"
+  },
+  "/panoramas/targa-type-5-upload-v1/04-chambre-2.webp": {
+    "full": "/panorama-delivery-v1/24b8b7187424d7a2-full.webp",
+    "preview": "/panorama-delivery-v1/24b8b7187424d7a2-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/24b8b7187424d7a2-thumbnail.webp"
+  },
+  "/panoramas/apartment-type-1/salle-de-bain.webp": {
+    "full": "/panorama-delivery-v1/53c6b5fd84545da4-full.webp",
+    "preview": "/panorama-delivery-v1/53c6b5fd84545da4-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/53c6b5fd84545da4-thumbnail.webp"
+  },
+  "/panoramas/apartment-type-1/chambre-1.webp": {
+    "full": "/panorama-delivery-v1/d364e4a97a7ce3cf-full.webp",
+    "preview": "/panorama-delivery-v1/d364e4a97a7ce3cf-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/d364e4a97a7ce3cf-thumbnail.webp"
+  },
+  "/panoramas/apartment-type-1/cuisine.webp": {
+    "full": "/panorama-delivery-v1/2841ec654f0c79b6-full.webp",
+    "preview": "/panorama-delivery-v1/2841ec654f0c79b6-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/2841ec654f0c79b6-thumbnail.webp"
+  },
+  "/panoramas/apartment-type-1/terrasse.webp": {
+    "full": "/panorama-delivery-v1/0c4eb5b0b6ba1cfb-full.webp",
+    "preview": "/panorama-delivery-v1/0c4eb5b0b6ba1cfb-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/0c4eb5b0b6ba1cfb-thumbnail.webp"
+  },
+  "/panoramas/targa-type-4-upload-v1/01-salon-salle-a-manger-360.webp": {
+    "full": "/panorama-delivery-v1/d37530a8278cbeb1-full.webp",
+    "preview": "/panorama-delivery-v1/d37530a8278cbeb1-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/d37530a8278cbeb1-thumbnail.webp"
+  },
+  "/panoramas/targa-type-4-upload-v1/02-cuisine-360.webp": {
+    "full": "/panorama-delivery-v1/ea4c69154bab2a6e-full.webp",
+    "preview": "/panorama-delivery-v1/ea4c69154bab2a6e-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/ea4c69154bab2a6e-thumbnail.webp"
+  },
+  "/panoramas/targa-type-4-upload-v1/06-wc-invites-360.webp": {
+    "full": "/panorama-delivery-v1/17a057109ee923ff-full.webp",
+    "preview": "/panorama-delivery-v1/17a057109ee923ff-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/17a057109ee923ff-thumbnail.webp"
+  },
+  "/panoramas/targa-type-4-upload-v1/04-chambre-2-360.webp": {
+    "full": "/panorama-delivery-v1/5a82152cf577305f-full.webp",
+    "preview": "/panorama-delivery-v1/5a82152cf577305f-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/5a82152cf577305f-thumbnail.webp"
+  },
+  "/panoramas/targa-type-4-upload-v1/08-terrasse-crepuscule-360.webp": {
+    "full": "/panorama-delivery-v1/f9803ce0d967b43a-full.webp",
+    "preview": "/panorama-delivery-v1/f9803ce0d967b43a-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/f9803ce0d967b43a-thumbnail.webp"
+  },
+  "/panoramas/targa-type-4-upload-v1/07-terrasse-jour-360.webp": {
+    "full": "/panorama-delivery-v1/ea2a34786d144dce-full.webp",
+    "preview": "/panorama-delivery-v1/ea2a34786d144dce-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/ea2a34786d144dce-thumbnail.webp"
+  },
+  "/panoramas/targa-type-4-upload-v1/05-salle-de-bain-360.webp": {
+    "full": "/panorama-delivery-v1/0da92474dda04896-full.webp",
+    "preview": "/panorama-delivery-v1/0da92474dda04896-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/0da92474dda04896-thumbnail.webp"
+  },
+  "/panoramas/targa-type-4-upload-v1/03-chambre-1-360.webp": {
+    "full": "/panorama-delivery-v1/cd587ddb8ba06a5f-full.webp",
+    "preview": "/panorama-delivery-v1/cd587ddb8ba06a5f-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/cd587ddb8ba06a5f-thumbnail.webp"
+  },
+  "/panoramas/targa-type-2-lux-v1/chambre.webp": {
+    "full": "/panorama-delivery-v1/ab9d6a9e28c4f266-full.webp",
+    "preview": "/panorama-delivery-v1/ab9d6a9e28c4f266-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/ab9d6a9e28c4f266-thumbnail.webp"
+  },
+  "/panoramas/targa-type-2-lux-v1/terrasse-salon.webp": {
+    "full": "/panorama-delivery-v1/7b86facba919f058-full.webp",
+    "preview": "/panorama-delivery-v1/7b86facba919f058-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/7b86facba919f058-thumbnail.webp"
+  },
+  "/panoramas/targa-type-2-lux-v1/salle-de-bain.webp": {
+    "full": "/panorama-delivery-v1/f1833258ffc2c44c-full.webp",
+    "preview": "/panorama-delivery-v1/f1833258ffc2c44c-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/f1833258ffc2c44c-thumbnail.webp"
+  },
+  "/panoramas/targa-type-2-lux-v1/terrasse-chambre.webp": {
+    "full": "/panorama-delivery-v1/9338530e42b2c1d8-full.webp",
+    "preview": "/panorama-delivery-v1/9338530e42b2c1d8-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/9338530e42b2c1d8-thumbnail.webp"
+  },
+  "/panoramas/targa-type-2-lux-v1/cuisine.webp": {
+    "full": "/panorama-delivery-v1/5be292815b48dcb8-full.webp",
+    "preview": "/panorama-delivery-v1/5be292815b48dcb8-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/5be292815b48dcb8-thumbnail.webp"
+  },
+  "/panoramas/targa-type-2-lux-v1/salon.webp": {
+    "full": "/panorama-delivery-v1/b51be7a051d6f153-full.webp",
+    "preview": "/panorama-delivery-v1/b51be7a051d6f153-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/b51be7a051d6f153-thumbnail.webp"
+  },
+  "/panoramas/targa-type-6-upload-v1/06-salle-de-bain-commune.webp": {
+    "full": "/panorama-delivery-v1/8680012dac1d7b88-full.webp",
+    "preview": "/panorama-delivery-v1/8680012dac1d7b88-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/8680012dac1d7b88-thumbnail.webp"
+  },
+  "/panoramas/targa-type-6-upload-v1/02-cuisine.webp": {
+    "full": "/panorama-delivery-v1/609ea9fd49009b6c-full.webp",
+    "preview": "/panorama-delivery-v1/609ea9fd49009b6c-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/609ea9fd49009b6c-thumbnail.webp"
+  },
+  "/panoramas/targa-type-6-upload-v1/07-terrasse-principale.webp": {
+    "full": "/panorama-delivery-v1/b32d1c16b95627ec-full.webp",
+    "preview": "/panorama-delivery-v1/b32d1c16b95627ec-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/b32d1c16b95627ec-thumbnail.webp"
+  },
+  "/panoramas/targa-type-6-upload-v1/08-terrasse-laterale.webp": {
+    "full": "/panorama-delivery-v1/c452cb9e474ecb57-full.webp",
+    "preview": "/panorama-delivery-v1/c452cb9e474ecb57-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/c452cb9e474ecb57-thumbnail.webp"
+  },
+  "/panoramas/targa-type-6-upload-v1/05-salle-de-bain-privee.webp": {
+    "full": "/panorama-delivery-v1/ed18b50b4351f4dc-full.webp",
+    "preview": "/panorama-delivery-v1/ed18b50b4351f4dc-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/ed18b50b4351f4dc-thumbnail.webp"
+  },
+  "/panoramas/targa-type-6-upload-v1/03-chambre-principale.webp": {
+    "full": "/panorama-delivery-v1/8e9975cc11c85bd5-full.webp",
+    "preview": "/panorama-delivery-v1/8e9975cc11c85bd5-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/8e9975cc11c85bd5-thumbnail.webp"
+  },
+  "/panoramas/targa-type-6-upload-v1/01-salon-salle-a-manger.webp": {
+    "full": "/panorama-delivery-v1/878c0564e0c5b69b-full.webp",
+    "preview": "/panorama-delivery-v1/878c0564e0c5b69b-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/878c0564e0c5b69b-thumbnail.webp"
+  },
+  "/panoramas/targa-type-6-upload-v1/04-chambre-2.webp": {
+    "full": "/panorama-delivery-v1/70dd0c986025afbb-full.webp",
+    "preview": "/panorama-delivery-v1/70dd0c986025afbb-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/70dd0c986025afbb-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-3-upload-v1/mezzanine/06-palier-vue-salon.webp": {
+    "full": "/panorama-delivery-v1/109eb209fd418218-full.webp",
+    "preview": "/panorama-delivery-v1/109eb209fd418218-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/109eb209fd418218-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-3-upload-v1/mezzanine/04-salle-de-bain-commune.webp": {
+    "full": "/panorama-delivery-v1/58101d5088e6397e-full.webp",
+    "preview": "/panorama-delivery-v1/58101d5088e6397e-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/58101d5088e6397e-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-3-upload-v1/mezzanine/05-buanderie.webp": {
+    "full": "/panorama-delivery-v1/e4c938140359c7d5-full.webp",
+    "preview": "/panorama-delivery-v1/e4c938140359c7d5-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/e4c938140359c7d5-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-3-upload-v1/mezzanine/02-chambre-avant.webp": {
+    "full": "/panorama-delivery-v1/b99cb9e9770dd43b-full.webp",
+    "preview": "/panorama-delivery-v1/b99cb9e9770dd43b-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/b99cb9e9770dd43b-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-3-upload-v1/mezzanine/03-salle-de-bain-privee.webp": {
+    "full": "/panorama-delivery-v1/b71e54d3659d4ce1-full.webp",
+    "preview": "/panorama-delivery-v1/b71e54d3659d4ce1-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/b71e54d3659d4ce1-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-3-upload-v1/mezzanine/01-chambre-arriere.webp": {
+    "full": "/panorama-delivery-v1/68e3ca1e7f2784bf-full.webp",
+    "preview": "/panorama-delivery-v1/68e3ca1e7f2784bf-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/68e3ca1e7f2784bf-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-3-upload-v1/rdc/07-entree-escalier.webp": {
+    "full": "/panorama-delivery-v1/c4265ec3c33c37c8-full.webp",
+    "preview": "/panorama-delivery-v1/c4265ec3c33c37c8-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/c4265ec3c33c37c8-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-3-upload-v1/rdc/06-wc-invites.webp": {
+    "full": "/panorama-delivery-v1/164f1035e77a8ad6-full.webp",
+    "preview": "/panorama-delivery-v1/164f1035e77a8ad6-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/164f1035e77a8ad6-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-3-upload-v1/rdc/04-chambre.webp": {
+    "full": "/panorama-delivery-v1/08420d36f631b286-full.webp",
+    "preview": "/panorama-delivery-v1/08420d36f631b286-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/08420d36f631b286-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-3-upload-v1/rdc/05-salle-de-bain-privee.webp": {
+    "full": "/panorama-delivery-v1/e176a7dc2e6adf52-full.webp",
+    "preview": "/panorama-delivery-v1/e176a7dc2e6adf52-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/e176a7dc2e6adf52-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-3-upload-v1/rdc/02-salle-a-manger.webp": {
+    "full": "/panorama-delivery-v1/4282a4d82d16a9f7-full.webp",
+    "preview": "/panorama-delivery-v1/4282a4d82d16a9f7-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/4282a4d82d16a9f7-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-3-upload-v1/rdc/03-cuisine.webp": {
+    "full": "/panorama-delivery-v1/71f2e9809e06d93e-full.webp",
+    "preview": "/panorama-delivery-v1/71f2e9809e06d93e-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/71f2e9809e06d93e-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-3-upload-v1/rdc/01-salon-double-hauteur.webp": {
+    "full": "/panorama-delivery-v1/51075f53e5fe6a4c-full.webp",
+    "preview": "/panorama-delivery-v1/51075f53e5fe6a4c-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/51075f53e5fe6a4c-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-6-upload-v1/mezzanine/04-salle-de-bain-commune.webp": {
+    "full": "/panorama-delivery-v1/430fd8ee89b4faba-full.webp",
+    "preview": "/panorama-delivery-v1/430fd8ee89b4faba-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/430fd8ee89b4faba-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-6-upload-v1/mezzanine/05-buanderie.webp": {
+    "full": "/panorama-delivery-v1/b7fb8ef60d9f8896-full.webp",
+    "preview": "/panorama-delivery-v1/b7fb8ef60d9f8896-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/b7fb8ef60d9f8896-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-6-upload-v1/mezzanine/02-chambre-2.webp": {
+    "full": "/panorama-delivery-v1/decda94d3ebbcfd8-full.webp",
+    "preview": "/panorama-delivery-v1/decda94d3ebbcfd8-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/decda94d3ebbcfd8-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-6-upload-v1/mezzanine/01-chambre-1.webp": {
+    "full": "/panorama-delivery-v1/eb7d42665298893e-full.webp",
+    "preview": "/panorama-delivery-v1/eb7d42665298893e-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/eb7d42665298893e-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-6-upload-v1/mezzanine/06-palier-sur-salon.webp": {
+    "full": "/panorama-delivery-v1/2032e162c4419581-full.webp",
+    "preview": "/panorama-delivery-v1/2032e162c4419581-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/2032e162c4419581-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-6-upload-v1/mezzanine/03-salle-de-bain-privee.webp": {
+    "full": "/panorama-delivery-v1/65cecfeeb85d2179-full.webp",
+    "preview": "/panorama-delivery-v1/65cecfeeb85d2179-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/65cecfeeb85d2179-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-6-upload-v1/rdc/06-salle-deau.webp": {
+    "full": "/panorama-delivery-v1/236800c0a34a517a-full.webp",
+    "preview": "/panorama-delivery-v1/236800c0a34a517a-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/236800c0a34a517a-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-6-upload-v1/rdc/03-cuisine-en-l.webp": {
+    "full": "/panorama-delivery-v1/f0119aa5e7858356-full.webp",
+    "preview": "/panorama-delivery-v1/f0119aa5e7858356-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/f0119aa5e7858356-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-6-upload-v1/rdc/04-chambre.webp": {
+    "full": "/panorama-delivery-v1/a1191908ab79a013-full.webp",
+    "preview": "/panorama-delivery-v1/a1191908ab79a013-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/a1191908ab79a013-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-6-upload-v1/rdc/05-salle-de-bain-privee.webp": {
+    "full": "/panorama-delivery-v1/7bd9397151a8dac6-full.webp",
+    "preview": "/panorama-delivery-v1/7bd9397151a8dac6-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/7bd9397151a8dac6-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-6-upload-v1/rdc/02-salle-a-manger.webp": {
+    "full": "/panorama-delivery-v1/20a0c217cad0debd-full.webp",
+    "preview": "/panorama-delivery-v1/20a0c217cad0debd-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/20a0c217cad0debd-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-6-upload-v1/rdc/01-salon-double-hauteur.webp": {
+    "full": "/panorama-delivery-v1/bf0b614ecf731218-full.webp",
+    "preview": "/panorama-delivery-v1/bf0b614ecf731218-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/bf0b614ecf731218-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-6-upload-v1/rdc/07-entree-et-escalier.webp": {
+    "full": "/panorama-delivery-v1/c5d99860e392fa9f-full.webp",
+    "preview": "/panorama-delivery-v1/c5d99860e392fa9f-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/c5d99860e392fa9f-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-2-upload-v1/mezzanine/02-salle-de-bain.webp": {
+    "full": "/panorama-delivery-v1/3d4fdfa150072152-full.webp",
+    "preview": "/panorama-delivery-v1/3d4fdfa150072152-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/3d4fdfa150072152-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-2-upload-v1/mezzanine/03-palier-vide-sur-rdc.webp": {
+    "full": "/panorama-delivery-v1/e0e99701eed763cb-full.webp",
+    "preview": "/panorama-delivery-v1/e0e99701eed763cb-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/e0e99701eed763cb-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-2-upload-v1/mezzanine/01-chambre.webp": {
+    "full": "/panorama-delivery-v1/7d5951b600d0de93-full.webp",
+    "preview": "/panorama-delivery-v1/7d5951b600d0de93-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/7d5951b600d0de93-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-2-upload-v1/rdc/01-salon.webp": {
+    "full": "/panorama-delivery-v1/be0d61d59c1bac61-full.webp",
+    "preview": "/panorama-delivery-v1/be0d61d59c1bac61-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/be0d61d59c1bac61-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-2-upload-v1/rdc/03-salle-de-bain.webp": {
+    "full": "/panorama-delivery-v1/9a463410bde922b3-full.webp",
+    "preview": "/panorama-delivery-v1/9a463410bde922b3-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/9a463410bde922b3-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-2-upload-v1/rdc/02-cuisine.webp": {
+    "full": "/panorama-delivery-v1/bf977394ee3ef675-full.webp",
+    "preview": "/panorama-delivery-v1/bf977394ee3ef675-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/bf977394ee3ef675-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-2-upload-v1/rdc/05-terrasse-jardin.webp": {
+    "full": "/panorama-delivery-v1/1046f5050e355c89-full.webp",
+    "preview": "/panorama-delivery-v1/1046f5050e355c89-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/1046f5050e355c89-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-2-upload-v1/rdc/04-entree-escalier.webp": {
+    "full": "/panorama-delivery-v1/d495fc95f292213f-full.webp",
+    "preview": "/panorama-delivery-v1/d495fc95f292213f-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/d495fc95f292213f-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-5-upload-v1/mezzanine/03-salle-de-bain-commune.webp": {
+    "full": "/panorama-delivery-v1/b08d4524bb946467-full.webp",
+    "preview": "/panorama-delivery-v1/b08d4524bb946467-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/b08d4524bb946467-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-5-upload-v1/mezzanine/02-chambre-2.webp": {
+    "full": "/panorama-delivery-v1/99fcac4b36a44c38-full.webp",
+    "preview": "/panorama-delivery-v1/99fcac4b36a44c38-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/99fcac4b36a44c38-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-5-upload-v1/mezzanine/01-chambre-1.webp": {
+    "full": "/panorama-delivery-v1/bf479f5185097c63-full.webp",
+    "preview": "/panorama-delivery-v1/bf479f5185097c63-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/bf479f5185097c63-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-5-upload-v1/mezzanine/05-palier-et-vue-vers-le-rdc.webp": {
+    "full": "/panorama-delivery-v1/3f6738dcdddee79b-full.webp",
+    "preview": "/panorama-delivery-v1/3f6738dcdddee79b-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/3f6738dcdddee79b-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-5-upload-v1/mezzanine/04-salle-de-bain-privee.webp": {
+    "full": "/panorama-delivery-v1/73ef0f7f933af79c-full.webp",
+    "preview": "/panorama-delivery-v1/73ef0f7f933af79c-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/73ef0f7f933af79c-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-5-upload-v1/rdc/06-salle-de-bain.webp": {
+    "full": "/panorama-delivery-v1/238d5da184fe2fcb-full.webp",
+    "preview": "/panorama-delivery-v1/238d5da184fe2fcb-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/238d5da184fe2fcb-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-5-upload-v1/rdc/07-wc-independant.webp": {
+    "full": "/panorama-delivery-v1/530709dd7f1a982b-full.webp",
+    "preview": "/panorama-delivery-v1/530709dd7f1a982b-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/530709dd7f1a982b-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-5-upload-v1/rdc/02-salle-a-manger.webp": {
+    "full": "/panorama-delivery-v1/7fac98d5ee5844d9-full.webp",
+    "preview": "/panorama-delivery-v1/7fac98d5ee5844d9-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/7fac98d5ee5844d9-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-5-upload-v1/rdc/03-cuisine.webp": {
+    "full": "/panorama-delivery-v1/fad72541166394db-full.webp",
+    "preview": "/panorama-delivery-v1/fad72541166394db-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/fad72541166394db-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-5-upload-v1/rdc/04-chambre-1.webp": {
+    "full": "/panorama-delivery-v1/ae038df2a1145dbd-full.webp",
+    "preview": "/panorama-delivery-v1/ae038df2a1145dbd-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/ae038df2a1145dbd-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-5-upload-v1/rdc/01-salon-double-hauteur.webp": {
+    "full": "/panorama-delivery-v1/598a55340b28114f-full.webp",
+    "preview": "/panorama-delivery-v1/598a55340b28114f-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/598a55340b28114f-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-5-upload-v1/rdc/08-entree-et-escalier.webp": {
+    "full": "/panorama-delivery-v1/eb64e1baf85fa2bc-full.webp",
+    "preview": "/panorama-delivery-v1/eb64e1baf85fa2bc-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/eb64e1baf85fa2bc-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-5-upload-v1/rdc/05-chambre-2.webp": {
+    "full": "/panorama-delivery-v1/a22e440256593621-full.webp",
+    "preview": "/panorama-delivery-v1/a22e440256593621-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/a22e440256593621-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-1-upload-v1/mezzanine/03-salle-de-bain-privee-360.webp": {
+    "full": "/panorama-delivery-v1/d011720cc09ae195-full.webp",
+    "preview": "/panorama-delivery-v1/d011720cc09ae195-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/d011720cc09ae195-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-1-upload-v1/mezzanine/01-chambre-nord-ouest-360.webp": {
+    "full": "/panorama-delivery-v1/4cc6fbc9fd3dbfcb-full.webp",
+    "preview": "/panorama-delivery-v1/4cc6fbc9fd3dbfcb-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/4cc6fbc9fd3dbfcb-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-1-upload-v1/mezzanine/05-buanderie-360.webp": {
+    "full": "/panorama-delivery-v1/d7ea21c84ffa9ccb-full.webp",
+    "preview": "/panorama-delivery-v1/d7ea21c84ffa9ccb-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/d7ea21c84ffa9ccb-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-1-upload-v1/mezzanine/06-palier-360.webp": {
+    "full": "/panorama-delivery-v1/18594590ef18e4c6-full.webp",
+    "preview": "/panorama-delivery-v1/18594590ef18e4c6-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/18594590ef18e4c6-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-1-upload-v1/mezzanine/07-vue-sur-salon-360.webp": {
+    "full": "/panorama-delivery-v1/92c38f67df76a96b-full.webp",
+    "preview": "/panorama-delivery-v1/92c38f67df76a96b-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/92c38f67df76a96b-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-1-upload-v1/mezzanine/04-salle-de-bain-commune-360.webp": {
+    "full": "/panorama-delivery-v1/11f1ddbb9da659e6-full.webp",
+    "preview": "/panorama-delivery-v1/11f1ddbb9da659e6-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/11f1ddbb9da659e6-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-1-upload-v1/mezzanine/02-chambre-sud-ouest-360.webp": {
+    "full": "/panorama-delivery-v1/a38eb89b3284ab8e-full.webp",
+    "preview": "/panorama-delivery-v1/a38eb89b3284ab8e-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/a38eb89b3284ab8e-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-1-upload-v1/rdc/08-terrasse-jardin-360.webp": {
+    "full": "/panorama-delivery-v1/05566f08f0eb1bd3-full.webp",
+    "preview": "/panorama-delivery-v1/05566f08f0eb1bd3-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/05566f08f0eb1bd3-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-1-upload-v1/rdc/03-cuisine-360.webp": {
+    "full": "/panorama-delivery-v1/3ef2c2a7c72a94ca-full.webp",
+    "preview": "/panorama-delivery-v1/3ef2c2a7c72a94ca-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/3ef2c2a7c72a94ca-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-1-upload-v1/rdc/06-wc-invites-360.webp": {
+    "full": "/panorama-delivery-v1/a0b1ba425e6abbb5-full.webp",
+    "preview": "/panorama-delivery-v1/a0b1ba425e6abbb5-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/a0b1ba425e6abbb5-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-1-upload-v1/rdc/01-salon-360.webp": {
+    "full": "/panorama-delivery-v1/2e91e3da70c046b3-full.webp",
+    "preview": "/panorama-delivery-v1/2e91e3da70c046b3-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/2e91e3da70c046b3-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-1-upload-v1/rdc/02-salle-a-manger-360.webp": {
+    "full": "/panorama-delivery-v1/51e37b3712cdcee5-full.webp",
+    "preview": "/panorama-delivery-v1/51e37b3712cdcee5-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/51e37b3712cdcee5-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-1-upload-v1/rdc/07-entree-360.webp": {
+    "full": "/panoramas/targa-duplex-1-lift-v2/entrance.webp",
+    "preview": "/panoramas/targa-duplex-1-lift-v2/entrance-preview.webp",
+    "thumbnail": "/panoramas/targa-duplex-1-lift-v2/entrance-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-1-upload-v1/rdc/05-salle-de-bain-360.webp": {
+    "full": "/panorama-delivery-v1/887314b32a55e9a7-full.webp",
+    "preview": "/panorama-delivery-v1/887314b32a55e9a7-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/887314b32a55e9a7-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-1-upload-v1/rdc/04-chambre-360.webp": {
+    "full": "/panorama-delivery-v1/fb84b288afe17f14-full.webp",
+    "preview": "/panorama-delivery-v1/fb84b288afe17f14-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/fb84b288afe17f14-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-type-1-lux-v3/cuisine.webp": {
+    "full": "/panorama-delivery-v1/f783c8733d1fa64d-full.webp",
+    "preview": "/panorama-delivery-v1/f783c8733d1fa64d-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/f783c8733d1fa64d-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-type-2-lux-v1/cuisine.webp": {
+    "full": "/panorama-delivery-v1/5be292815b48dcb8-full.webp",
+    "preview": "/panorama-delivery-v1/5be292815b48dcb8-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/5be292815b48dcb8-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-type-6-upload-v1/02-cuisine.webp": {
+    "full": "/panorama-delivery-v1/609ea9fd49009b6c-full.webp",
+    "preview": "/panorama-delivery-v1/609ea9fd49009b6c-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/609ea9fd49009b6c-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-type-6-upload-v1/01-salon-salle-a-manger.webp": {
+    "full": "/panorama-delivery-v1/878c0564e0c5b69b-full.webp",
+    "preview": "/panorama-delivery-v1/878c0564e0c5b69b-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/878c0564e0c5b69b-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-3-upload-v1/rdc/07-entree-escalier.webp": {
+    "full": "/panorama-delivery-v1/c4265ec3c33c37c8-full.webp",
+    "preview": "/panorama-delivery-v1/c4265ec3c33c37c8-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/c4265ec3c33c37c8-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-3-upload-v1/rdc/02-salle-a-manger.webp": {
+    "full": "/panorama-delivery-v1/4282a4d82d16a9f7-full.webp",
+    "preview": "/panorama-delivery-v1/4282a4d82d16a9f7-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/4282a4d82d16a9f7-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-3-upload-v1/rdc/03-cuisine.webp": {
+    "full": "/panorama-delivery-v1/71f2e9809e06d93e-full.webp",
+    "preview": "/panorama-delivery-v1/71f2e9809e06d93e-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/71f2e9809e06d93e-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-3-upload-v1/rdc/01-salon-double-hauteur.webp": {
+    "full": "/panorama-delivery-v1/51075f53e5fe6a4c-full.webp",
+    "preview": "/panorama-delivery-v1/51075f53e5fe6a4c-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/51075f53e5fe6a4c-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-6-upload-v1/mezzanine/06-palier-sur-salon.webp": {
+    "full": "/panorama-delivery-v1/2032e162c4419581-full.webp",
+    "preview": "/panorama-delivery-v1/2032e162c4419581-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/2032e162c4419581-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-6-upload-v1/rdc/03-cuisine-en-l.webp": {
+    "full": "/panorama-delivery-v1/f0119aa5e7858356-full.webp",
+    "preview": "/panorama-delivery-v1/f0119aa5e7858356-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/f0119aa5e7858356-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-6-upload-v1/rdc/02-salle-a-manger.webp": {
+    "full": "/panorama-delivery-v1/20a0c217cad0debd-full.webp",
+    "preview": "/panorama-delivery-v1/20a0c217cad0debd-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/20a0c217cad0debd-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-2-upload-v1/rdc/02-cuisine.webp": {
+    "full": "/panorama-delivery-v1/bf977394ee3ef675-full.webp",
+    "preview": "/panorama-delivery-v1/bf977394ee3ef675-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/bf977394ee3ef675-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-2-upload-v1/rdc/04-entree-escalier.webp": {
+    "full": "/panorama-delivery-v1/d495fc95f292213f-full.webp",
+    "preview": "/panorama-delivery-v1/d495fc95f292213f-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/d495fc95f292213f-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-5-upload-v1/rdc/02-salle-a-manger.webp": {
+    "full": "/panorama-delivery-v1/7fac98d5ee5844d9-full.webp",
+    "preview": "/panorama-delivery-v1/7fac98d5ee5844d9-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/7fac98d5ee5844d9-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-5-upload-v1/rdc/01-salon-double-hauteur.webp": {
+    "full": "/panorama-delivery-v1/598a55340b28114f-full.webp",
+    "preview": "/panorama-delivery-v1/598a55340b28114f-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/598a55340b28114f-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-5-upload-v1/rdc/08-entree-et-escalier.webp": {
+    "full": "/panorama-delivery-v1/eb64e1baf85fa2bc-full.webp",
+    "preview": "/panorama-delivery-v1/eb64e1baf85fa2bc-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/eb64e1baf85fa2bc-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-1-upload-v1/rdc/03-cuisine-360.webp": {
+    "full": "/panorama-delivery-v1/3ef2c2a7c72a94ca-full.webp",
+    "preview": "/panorama-delivery-v1/3ef2c2a7c72a94ca-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/3ef2c2a7c72a94ca-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-1-upload-v1/rdc/06-wc-invites-360.webp": {
+    "full": "/panorama-delivery-v1/a0b1ba425e6abbb5-full.webp",
+    "preview": "/panorama-delivery-v1/a0b1ba425e6abbb5-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/a0b1ba425e6abbb5-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-1-upload-v1/rdc/01-salon-360.webp": {
+    "full": "/panorama-delivery-v1/2e91e3da70c046b3-full.webp",
+    "preview": "/panorama-delivery-v1/2e91e3da70c046b3-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/2e91e3da70c046b3-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-1-upload-v1/rdc/02-salle-a-manger-360.webp": {
+    "full": "/panorama-delivery-v1/51e37b3712cdcee5-full.webp",
+    "preview": "/panorama-delivery-v1/51e37b3712cdcee5-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/51e37b3712cdcee5-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/miraya/exterior/facade-v2.webp": {
+    "full": "/panorama-delivery-v1/74b6ffaab69192c5-full.webp",
+    "preview": "/panorama-delivery-v1/74b6ffaab69192c5-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/74b6ffaab69192c5-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/miraya/exterior/piscine.webp": {
+    "full": "/panorama-delivery-v1/ea9b2beaef90a5a8-full.webp",
+    "preview": "/panorama-delivery-v1/ea9b2beaef90a5a8-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/ea9b2beaef90a5a8-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/miraya/exterior/promenade.webp": {
+    "full": "/panorama-delivery-v1/e0dcffe628aada76-full.webp",
+    "preview": "/panorama-delivery-v1/e0dcffe628aada76-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/e0dcffe628aada76-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/miraya/exterior/allee.webp": {
+    "full": "/panorama-delivery-v1/a559509974039145-full.webp",
+    "preview": "/panorama-delivery-v1/a559509974039145-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/a559509974039145-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-4-upload-v1/mezzanine/02-chambre-2.webp": {
+    "full": "/panorama-delivery-v1/15ffcea47eaeb5be-full.webp",
+    "preview": "/panorama-delivery-v1/15ffcea47eaeb5be-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/15ffcea47eaeb5be-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-4-upload-v1/mezzanine/01-chambre-1.webp": {
+    "full": "/panorama-delivery-v1/7d14a5e09350ab52-full.webp",
+    "preview": "/panorama-delivery-v1/7d14a5e09350ab52-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/7d14a5e09350ab52-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-4-upload-v1/mezzanine/04-salle-de-bain-privee.webp": {
+    "full": "/panorama-delivery-v1/31b251031c2aef2d-full.webp",
+    "preview": "/panorama-delivery-v1/31b251031c2aef2d-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/31b251031c2aef2d-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-4-upload-v1/rdc/08-entree-escalier.webp": {
+    "full": "/panorama-delivery-v1/11657d0ba6306c50-full.webp",
+    "preview": "/panorama-delivery-v1/11657d0ba6306c50-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/11657d0ba6306c50-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-4-upload-v1/rdc/02-salle-a-manger.webp": {
+    "full": "/panorama-delivery-v1/d527907acf7c356f-full.webp",
+    "preview": "/panorama-delivery-v1/d527907acf7c356f-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/d527907acf7c356f-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-4-upload-v1/rdc/07-salle-de-bain-privee.webp": {
+    "full": "/panorama-delivery-v1/772107b115a17fa7-full.webp",
+    "preview": "/panorama-delivery-v1/772107b115a17fa7-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/772107b115a17fa7-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-4-upload-v1/rdc/03-cuisine.webp": {
+    "full": "/panorama-delivery-v1/4caa8c3518c8baa1-full.webp",
+    "preview": "/panorama-delivery-v1/4caa8c3518c8baa1-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/4caa8c3518c8baa1-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-4-upload-v1/rdc/01-salon-double-hauteur.webp": {
+    "full": "/panorama-delivery-v1/dffc4b57e7c676b5-full.webp",
+    "preview": "/panorama-delivery-v1/dffc4b57e7c676b5-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/dffc4b57e7c676b5-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-7-upload-v1/rdc/02-salle-a-manger.webp": {
+    "full": "/panorama-delivery-v1/50eb1eecd5b19df4-full.webp",
+    "preview": "/panorama-delivery-v1/50eb1eecd5b19df4-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/50eb1eecd5b19df4-thumbnail.webp"
+  },
+  "/panoramas/repaired-v1/targa-duplex-7-upload-v1/rdc/03-cuisine.webp": {
+    "full": "/panorama-delivery-v1/a85c1840c5f779f8-full.webp",
+    "preview": "/panorama-delivery-v1/a85c1840c5f779f8-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/a85c1840c5f779f8-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-4-upload-v1/mezzanine/06-palier-vue-salon.webp": {
+    "full": "/panorama-delivery-v1/1db5309fd6c86604-full.webp",
+    "preview": "/panorama-delivery-v1/1db5309fd6c86604-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/1db5309fd6c86604-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-4-upload-v1/mezzanine/03-salle-de-bain-commune.webp": {
+    "full": "/panorama-delivery-v1/9c100de7fa85de27-full.webp",
+    "preview": "/panorama-delivery-v1/9c100de7fa85de27-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/9c100de7fa85de27-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-4-upload-v1/mezzanine/05-buanderie.webp": {
+    "full": "/panorama-delivery-v1/7cb781e561b4d130-full.webp",
+    "preview": "/panorama-delivery-v1/7cb781e561b4d130-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/7cb781e561b4d130-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-4-upload-v1/mezzanine/02-chambre-2.webp": {
+    "full": "/panorama-delivery-v1/15ffcea47eaeb5be-full.webp",
+    "preview": "/panorama-delivery-v1/15ffcea47eaeb5be-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/15ffcea47eaeb5be-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-4-upload-v1/mezzanine/01-chambre-1.webp": {
+    "full": "/panorama-delivery-v1/7d14a5e09350ab52-full.webp",
+    "preview": "/panorama-delivery-v1/7d14a5e09350ab52-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/7d14a5e09350ab52-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-4-upload-v1/mezzanine/04-salle-de-bain-privee.webp": {
+    "full": "/panorama-delivery-v1/31b251031c2aef2d-full.webp",
+    "preview": "/panorama-delivery-v1/31b251031c2aef2d-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/31b251031c2aef2d-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-4-upload-v1/rdc/06-salle-de-bain-commune.webp": {
+    "full": "/panorama-delivery-v1/42a8928336d3aa4e-full.webp",
+    "preview": "/panorama-delivery-v1/42a8928336d3aa4e-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/42a8928336d3aa4e-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-4-upload-v1/rdc/08-entree-escalier.webp": {
+    "full": "/panorama-delivery-v1/11657d0ba6306c50-full.webp",
+    "preview": "/panorama-delivery-v1/11657d0ba6306c50-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/11657d0ba6306c50-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-4-upload-v1/rdc/02-salle-a-manger.webp": {
+    "full": "/panorama-delivery-v1/d527907acf7c356f-full.webp",
+    "preview": "/panorama-delivery-v1/d527907acf7c356f-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/d527907acf7c356f-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-4-upload-v1/rdc/07-salle-de-bain-privee.webp": {
+    "full": "/panorama-delivery-v1/772107b115a17fa7-full.webp",
+    "preview": "/panorama-delivery-v1/772107b115a17fa7-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/772107b115a17fa7-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-4-upload-v1/rdc/03-cuisine.webp": {
+    "full": "/panorama-delivery-v1/4caa8c3518c8baa1-full.webp",
+    "preview": "/panorama-delivery-v1/4caa8c3518c8baa1-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/4caa8c3518c8baa1-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-4-upload-v1/rdc/04-chambre-1.webp": {
+    "full": "/panorama-delivery-v1/9b3b4a15451b2b24-full.webp",
+    "preview": "/panorama-delivery-v1/9b3b4a15451b2b24-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/9b3b4a15451b2b24-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-4-upload-v1/rdc/01-salon-double-hauteur.webp": {
+    "full": "/panorama-delivery-v1/dffc4b57e7c676b5-full.webp",
+    "preview": "/panorama-delivery-v1/dffc4b57e7c676b5-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/dffc4b57e7c676b5-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-4-upload-v1/rdc/05-chambre-2.webp": {
+    "full": "/panorama-delivery-v1/35cd5e1f207cd0f2-full.webp",
+    "preview": "/panorama-delivery-v1/35cd5e1f207cd0f2-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/35cd5e1f207cd0f2-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-7-upload-v1/mezzanine/04-salle-de-bain-commune.webp": {
+    "full": "/panorama-delivery-v1/ddb1442a8d475a52-full.webp",
+    "preview": "/panorama-delivery-v1/ddb1442a8d475a52-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/ddb1442a8d475a52-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-7-upload-v1/mezzanine/02-chambre-2.webp": {
+    "full": "/panorama-delivery-v1/594ff4619f136d7b-full.webp",
+    "preview": "/panorama-delivery-v1/594ff4619f136d7b-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/594ff4619f136d7b-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-7-upload-v1/mezzanine/01-chambre-1.webp": {
+    "full": "/panorama-delivery-v1/20ff564fe233dc07-full.webp",
+    "preview": "/panorama-delivery-v1/20ff564fe233dc07-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/20ff564fe233dc07-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-7-upload-v1/mezzanine/03-salle-deau-privee.webp": {
+    "full": "/panorama-delivery-v1/45f66b6091ce5b6d-full.webp",
+    "preview": "/panorama-delivery-v1/45f66b6091ce5b6d-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/45f66b6091ce5b6d-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-7-upload-v1/mezzanine/05-palier-sur-le-rdc.webp": {
+    "full": "/panorama-delivery-v1/ea23b45a7831937d-full.webp",
+    "preview": "/panorama-delivery-v1/ea23b45a7831937d-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/ea23b45a7831937d-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-7-upload-v1/rdc/01-salon.webp": {
+    "full": "/panorama-delivery-v1/8af9123404edcf49-full.webp",
+    "preview": "/panorama-delivery-v1/8af9123404edcf49-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/8af9123404edcf49-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-7-upload-v1/rdc/05-salle-deau-privee.webp": {
+    "full": "/panorama-delivery-v1/799b1643043b929b-full.webp",
+    "preview": "/panorama-delivery-v1/799b1643043b929b-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/799b1643043b929b-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-7-upload-v1/rdc/04-chambre.webp": {
+    "full": "/panorama-delivery-v1/e551c3272f94c4ee-full.webp",
+    "preview": "/panorama-delivery-v1/e551c3272f94c4ee-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/e551c3272f94c4ee-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-7-upload-v1/rdc/06-salle-deau-commune.webp": {
+    "full": "/panorama-delivery-v1/f2413164086e1c01-full.webp",
+    "preview": "/panorama-delivery-v1/f2413164086e1c01-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/f2413164086e1c01-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-7-upload-v1/rdc/02-salle-a-manger.webp": {
+    "full": "/panorama-delivery-v1/50eb1eecd5b19df4-full.webp",
+    "preview": "/panorama-delivery-v1/50eb1eecd5b19df4-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/50eb1eecd5b19df4-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-7-upload-v1/rdc/03-cuisine.webp": {
+    "full": "/panorama-delivery-v1/a85c1840c5f779f8-full.webp",
+    "preview": "/panorama-delivery-v1/a85c1840c5f779f8-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/a85c1840c5f779f8-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-7-upload-v1/rdc/07-entree-et-escalier.webp": {
+    "full": "/panorama-delivery-v1/aadf24c7f8c058c5-full.webp",
+    "preview": "/panorama-delivery-v1/aadf24c7f8c058c5-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/aadf24c7f8c058c5-thumbnail.webp"
+  },
+  "/panoramas/repaired-v2/targa-type-1-lux-v3/terrasse.webp": {
+    "full": "/panorama-delivery-v1/d5a3c2bc7617753e-full.webp",
+    "preview": "/panorama-delivery-v1/d5a3c2bc7617753e-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/d5a3c2bc7617753e-thumbnail.webp"
+  },
+  "/panoramas/repaired-v2/miraya/exterior/jeux.webp": {
+    "full": "/panorama-delivery-v1/c9d8b3a249ff3c35-full.webp",
+    "preview": "/panorama-delivery-v1/c9d8b3a249ff3c35-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/c9d8b3a249ff3c35-thumbnail.webp"
+  },
+  "/miraya/exterior/allee.webp": {
+    "full": "/panorama-delivery-v1/a559509974039145-full.webp",
+    "preview": "/panorama-delivery-v1/a559509974039145-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/a559509974039145-thumbnail.webp"
+  },
+  "/miraya/exterior/jeux.webp": {
+    "full": "/panorama-delivery-v1/c9d8b3a249ff3c35-full.webp",
+    "preview": "/panorama-delivery-v1/c9d8b3a249ff3c35-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/c9d8b3a249ff3c35-thumbnail.webp"
+  },
+  "/miraya/exterior/piscine.webp": {
+    "full": "/panorama-delivery-v1/ea9b2beaef90a5a8-full.webp",
+    "preview": "/panorama-delivery-v1/ea9b2beaef90a5a8-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/ea9b2beaef90a5a8-thumbnail.webp"
+  },
+  "/miraya/exterior/promenade.webp": {
+    "full": "/panorama-delivery-v1/e0dcffe628aada76-full.webp",
+    "preview": "/panorama-delivery-v1/e0dcffe628aada76-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/e0dcffe628aada76-thumbnail.webp"
+  },
+  "/miraya/exterior/facade-v2.webp": {
+    "full": "/panorama-delivery-v1/74b6ffaab69192c5-full.webp",
+    "preview": "/panorama-delivery-v1/74b6ffaab69192c5-preview.webp",
+    "thumbnail": "/panorama-delivery-v1/74b6ffaab69192c5-thumbnail.webp"
+  },
+  "/panoramas/targa-duplex-1-lift-v2/entrance.webp": {
+    "full": "/panoramas/targa-duplex-1-lift-v2/entrance.webp",
+    "preview": "/panoramas/targa-duplex-1-lift-v2/entrance-preview.webp",
+    "thumbnail": "/panoramas/targa-duplex-1-lift-v2/entrance-thumbnail.webp"
+  },
+  "/panoramas/targa-private-pools-upload-v2/f-05.webp": {
+    "full": "/panoramas/targa-private-pools-upload-v2/f-05.webp",
+    "preview": "/panoramas/targa-private-pools-upload-v2/f-05-preview.webp",
+    "thumbnail": "/panoramas/targa-private-pools-upload-v2/f-05-thumbnail.webp"
+  },
+  "/panoramas/targa-private-pools-upload-v2/f-06.webp": {
+    "full": "/panoramas/targa-private-pools-upload-v2/f-06.webp",
+    "preview": "/panoramas/targa-private-pools-upload-v2/f-06-preview.webp",
+    "thumbnail": "/panoramas/targa-private-pools-upload-v2/f-06-thumbnail.webp"
+  },
+  "/panoramas/targa-private-pools-upload-v2/f-07.webp": {
+    "full": "/panoramas/targa-private-pools-upload-v2/f-07.webp",
+    "preview": "/panoramas/targa-private-pools-upload-v2/f-07-preview.webp",
+    "thumbnail": "/panoramas/targa-private-pools-upload-v2/f-07-thumbnail.webp"
+  },
+  "/panoramas/targa-exterior-upload-v1/lagoon.webp": {
+    "full": "/panoramas/targa-exterior-upload-v1/lagoon.webp",
+    "preview": "/panoramas/targa-exterior-upload-v1/lagoon-preview.webp",
+    "thumbnail": "/panoramas/targa-exterior-upload-v1/lagoon-thumbnail.webp"
+  },
+  "/panoramas/targa-exterior-upload-v1/bridge.webp": {
+    "full": "/panoramas/targa-exterior-upload-v1/bridge.webp",
+    "preview": "/panoramas/targa-exterior-upload-v1/bridge-preview.webp",
+    "thumbnail": "/panoramas/targa-exterior-upload-v1/bridge-thumbnail.webp"
+  },
+  "/panoramas/targa-exterior-upload-v1/garden.webp": {
+    "full": "/panoramas/targa-exterior-upload-v1/garden.webp",
+    "preview": "/panoramas/targa-exterior-upload-v1/garden-preview.webp",
+    "thumbnail": "/panoramas/targa-exterior-upload-v1/garden-thumbnail.webp"
+  },
+  "/panoramas/targa-exterior-upload-v1/terrace.webp": {
+    "full": "/panoramas/targa-exterior-upload-v1/terrace.webp",
+    "preview": "/panoramas/targa-exterior-upload-v1/terrace-preview.webp",
+    "thumbnail": "/panoramas/targa-exterior-upload-v1/terrace-thumbnail.webp"
+  },
+  "/panoramas/targa-exterior-upload-v1/facade.webp": {
+    "full": "/panoramas/targa-exterior-upload-v1/facade.webp",
+    "preview": "/panoramas/targa-exterior-upload-v1/facade-preview.webp",
+    "thumbnail": "/panoramas/targa-exterior-upload-v1/facade-thumbnail.webp"
+  }
+}

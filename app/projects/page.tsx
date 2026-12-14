@@ -1,0 +1,9 @@
+import { publicMetadata } from "@/lib/seo";
+import { Header, Footer, FloatingContact } from "@/components/PublicShell";
+import { ProjectsExplorer } from "@/components/ProjectsExplorer";
+import { ArchitecturalDivider } from "@/components/ArchitecturalDivider";
+import { getFeaturedModelProject, listPublishedProjects } from "@/lib/data";
+import { getLang } from "@/lib/i18n";
+export const dynamic = "force-dynamic";
+export async function generateMetadata({searchParams}:{searchParams:Promise<{lang?:string}>}) { const lang=getLang((await searchParams).lang),fr=lang==="fr";return publicMetadata("/projects",lang,fr?"Nos résidences à Marrakech":"Our residences in Marrakech",fr?"Explorez les résidences ALTARYS, leurs plans et les biens disponibles à Marrakech.":"Explore ALTARYS residences, property plans and available homes in Marrakech."); }
+export default async function ProjectsPage({ searchParams }: { searchParams: Promise<{ lang?: string }> }) { const lang=getLang((await searchParams).lang);const [projects,modelProject]=await Promise.all([listPublishedProjects(),getFeaturedModelProject()]);const fr=lang==="fr";return <main><Header lang={lang} path="/projects" modelPath={modelProject?`/projects/${modelProject.slug}/model`:undefined}/><section className="listing-hero"><p className="eyebrow">{fr?"Nos résidences":"Our residences"}</p><h1>{fr?"Trouvez le lieu":"Find a place"}<br/><em>{fr?"qui vous ressemble.":"that feels inevitable."}</em></h1><p>{fr?"Découvrez des villas privées, des appartements contemporains et des résidences signature à Marrakech.":"Explore private villas, contemporary apartments and signature residences across Marrakech."}</p></section><ArchitecturalDivider variant="waves" tone="listing-explorer"/><ProjectsExplorer projects={projects} lang={lang}/><ArchitecturalDivider variant="bubble" tone="explorer-footer"/><FloatingContact lang={lang}/><Footer lang={lang}/></main>; }

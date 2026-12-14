@@ -1,0 +1,44 @@
+[
+  {
+    "key": "uploads/1787702483617-431fcaa4-2c57-49f7-8b93-bb1670e700f1-chatgpt-image-18-aou-t-2026-23_28_13.png",
+    "path": "data/r2/uploads/1787702483617-431fcaa4-2c57-49f7-8b93-bb1670e700f1-chatgpt-image-18-aou-t-2026-23_28_13.png",
+    "contentType": "image/png",
+    "bytes": 2571568,
+    "sha256": "162fb6c858ad7371a3196cf8a309238973483d002aa80e88118c7e282c131aa3"
+  },
+  {
+    "key": "uploads/1787702889047-12966129-25a5-4325-ad92-181170a750bd-chatgpt-image-18-aou-t-2026-23_28_13.png",
+    "path": "data/r2/uploads/1787702889047-12966129-25a5-4325-ad92-181170a750bd-chatgpt-image-18-aou-t-2026-23_28_13.png",
+    "contentType": "image/png",
+    "bytes": 2571568,
+    "sha256": "162fb6c858ad7371a3196cf8a309238973483d002aa80e88118c7e282c131aa3"
+  },
+  {
+    "key": "uploads/1789388911857-781f157a-2b33-4162-a095-045f7397de7b-villasmiraya.glb",
+    "path": "data/r2/uploads/1789388911857-781f157a-2b33-4162-a095-045f7397de7b-villasmiraya.glb",
+    "contentType": "model/gltf-binary",
+    "bytes": 10453648,
+    "sha256": "df9bb62a0d28ed486602d9d58d533d7a9cbd2260cdd58077d491c1169f8dddb3"
+  },
+  {
+    "key": "uploads/1789656578669-b9af7dcd-8ec2-4e32-a747-73c9c1836f7e-residence_targa_final_v40_web_premium_client.glb.gltf",
+    "path": "data/r2/uploads/1789656578669-b9af7dcd-8ec2-4e32-a747-73c9c1836f7e-residence_targa_final_v40_web_premium_client.glb.gltf",
+    "contentType": "model/gltf+json",
+    "bytes": 19815646,
+    "sha256": "c1a12a3b8fe40855a07671b1843c2228cb802d7fad4bc483fffb8586b72a3615"
+  },
+  {
+    "key": "uploads/1790037191309-1734f048-0247-408e-a87e-3657fd92374e-chatgpt-image-22-sept.-2026-01_33_00.png",
+    "path": "data/r2/uploads/1790037191309-1734f048-0247-408e-a87e-3657fd92374e-chatgpt-image-22-sept.-2026-01_33_00.png",
+    "contentType": "image/png",
+    "bytes": 2187191,
+    "sha256": "5c884b17c451a5ed91507828b2d1dd502e65a269b2cd2ae7827ac1d13c2e1fec"
+  },
+  {
+    "key": "uploads/1790075861047-25aa1352-9059-4361-bf38-43b2ea87a072-targaisland.png",
+    "path": "data/r2/uploads/1790075861047-25aa1352-9059-4361-bf38-43b2ea87a072-targaisland.png",
+    "contentType": "image/png",
+    "bytes": 2887153,
+    "sha256": "14b657cddc0a29aeec47ac5f5d9a3f689c62e9150b7cb035ba09567202b5b500"
+  }
+]

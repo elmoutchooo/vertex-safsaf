@@ -1,0 +1,1 @@
+ALTER TABLE `units` ADD `tour_url` text;

@@ -1,0 +1,58 @@
+{
+  "name": "altarys-group",
+  "version": "235.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=24.0.0 <25"
+  },
+  "scripts": {
+    "install:ci": "npm ci",
+    "setup:local": "node scripts/portable/setup-local.mjs",
+    "dev": "node scripts/portable/run.mjs dev",
+    "build": "node scripts/portable/run.mjs build",
+    "start": "node scripts/portable/run.mjs preview",
+    "preview": "node scripts/portable/run.mjs preview",
+    "typecheck": "tsc --noEmit --incremental false",
+    "test:unit": "node scripts/portable/run.mjs test",
+    "test": "npm run typecheck && npm run test:unit && npm run build && node --test tests/rendered-html.test.mjs",
+    "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
+    "db:generate": "drizzle-kit generate",
+    "build:cloudflare": "node scripts/portable/run.mjs build-cloudflare",
+    "deploy:cloudflare": "node scripts/portable/run.mjs deploy-cloudflare",
+    "secrets:production": "node scripts/portable/create-secrets.mjs production",
+    "media:cloudflare": "node scripts/portable/import-media.mjs --remote"
+  },
+  "dependencies": {
+    "@pdf-lib/fontkit": "^1.1.1",
+    "drizzle-orm": "0.45.2",
+    "fflate": "^0.8.3",
+    "next": "16.2.6",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.3.289",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "three": "^0.185.1"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "1.37.1",
+    "@cloudflare/workers-types": "4.20260515.1",
+    "@tailwindcss/postcss": "4.2.1",
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@types/three": "0.185.0",
+    "@vitejs/plugin-react": "6.0.2",
+    "@vitejs/plugin-rsc": "0.5.26",
+    "drizzle-kit": "0.31.10",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.2.6",
+    "react-server-dom-webpack": "19.2.6",
+    "tailwindcss": "4.2.1",
+    "typescript": "5.9.3",
+    "vinext": "0.0.50",
+    "vite": "8.0.13",
+    "wrangler": "4.92.0"
+  },
+  "type": "module",
+  "displayName": "ALTARYS GROUP"
+}

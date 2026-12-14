@@ -1,0 +1,25 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {DatabaseSync} from 'node:sqlite';
+const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const {targaTourImportStatements}=await import('data:text/javascript;base64,'+Buffer.from(read('lib/targa-tour-import.ts')).toString('base64'));
+for(const existing of [false,true]) test(`Targa import is atomic, isolated and never overwrites admin changes (existing=${existing})`,()=>{
+ const db=new DatabaseSync(':memory:');db.exec('PRAGMA foreign_keys=ON');
+ db.exec(read('drizzle/0000_good_peter_quill.sql'));db.exec('DELETE FROM projects');db.exec(read('drizzle/0022_luxuriant_the_enforcers.sql'));
+ db.exec("INSERT INTO projects(id,name,slug,location) VALUES(1,'Targa','targa-island','Marrakech'),(2,'Miraya','miraya','Marrakech'); INSERT INTO tours_360(id,project_id,name,published) VALUES(20,2,'Miraya',1); INSERT INTO scenes_360(tour_id,name,panorama_url) VALUES(20,'Keep me','/miraya.webp')");
+ if(existing) db.exec("INSERT INTO tours_360(id,project_id,published) VALUES(10,1,1); INSERT INTO scenes_360(id,tour_id,name,panorama_url) VALUES(10,10,'Old','/old.webp'); INSERT INTO hotspots_360(scene_id,target_scene_id,label) VALUES(10,10,'Old hotspot')");
+ const seed=()=>{db.exec('BEGIN');try{for(const statement of targaTourImportStatements)db.exec(statement);db.exec('COMMIT');}catch(e){db.exec('ROLLBACK');throw e;}};
+ seed();seed();
+ const tour=db.prepare('SELECT * FROM tours_360 WHERE project_id=1').get();
+ assert.equal(db.prepare('SELECT count(*) n FROM scenes_360 WHERE tour_id=?').get(tour.id).n,5);
+ assert.equal(db.prepare('SELECT name FROM scenes_360 WHERE tour_id=20').get().name,'Keep me');
+ db.prepare("UPDATE scenes_360 SET name='Edited',initial_fov=55 WHERE tour_id=?").run(tour.id);
+ db.prepare('UPDATE tours_360 SET published=0 WHERE id=?').run(tour.id);seed();
+ assert.equal(db.prepare('SELECT published FROM tours_360 WHERE id=?').get(tour.id).published,0);
+ assert.equal(db.prepare('SELECT name FROM scenes_360 WHERE tour_id=?').get(tour.id).name,'Edited');
+ db.prepare('DELETE FROM scenes_360 WHERE tour_id=?').run(tour.id);seed();
+ assert.equal(db.prepare('SELECT count(*) n FROM scenes_360 WHERE tour_id=?').get(tour.id).n,0);
+ db.prepare('DELETE FROM tours_360 WHERE id=?').run(tour.id);seed();
+ assert.equal(db.prepare('SELECT count(*) n FROM tours_360 WHERE project_id=1').get().n,0);db.close();
+});

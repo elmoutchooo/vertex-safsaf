@@ -1,0 +1,1864 @@
+[
+  {
+    "unitNumber": "DUP-A-01",
+    "price": 2203500,
+    "excelLot": "A 1",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-A-02",
+    "price": 2203500,
+    "excelLot": "A 2",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-A-03",
+    "price": 2203500,
+    "excelLot": "A 3",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-A-04",
+    "price": 2262000,
+    "excelLot": "A 4",
+    "interiorSurface": 111.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-A-05",
+    "price": 3140000,
+    "excelLot": "A 5",
+    "interiorSurface": 144.0,
+    "terraceSurface": 26.0
+  },
+  {
+    "unitNumber": "DUP-A-06",
+    "price": 2203500,
+    "excelLot": "A 6",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-A-07",
+    "price": 2373000,
+    "excelLot": "A 7",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-A-08",
+    "price": 1064000,
+    "excelLot": "A 8",
+    "interiorSurface": 53.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "DUP-A-09",
+    "price": 2373000,
+    "excelLot": "A 9",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-A-10",
+    "price": 2418000,
+    "excelLot": "A 10",
+    "interiorSurface": 119.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-A-11",
+    "price": 2418000,
+    "excelLot": "A 11",
+    "interiorSurface": 119.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-A-12",
+    "price": 2373000,
+    "excelLot": "A 12",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-A-13",
+    "price": 1064000,
+    "excelLot": "A 13",
+    "interiorSurface": 53.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "DUP-A-14",
+    "price": 2720000,
+    "excelLot": "A 14",
+    "interiorSurface": 136.0,
+    "terraceSurface": 0.0
+  },
+  {
+    "unitNumber": "DUP-A-15",
+    "price": 2203500,
+    "excelLot": "A 15",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-A-16",
+    "price": 2203500,
+    "excelLot": "A 16",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-A-17",
+    "price": 2203500,
+    "excelLot": "A 17",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-A-01",
+    "price": 1242000,
+    "excelLot": "A 1 01",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-A-02",
+    "price": 1242000,
+    "excelLot": "A 1 02",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-A-03",
+    "price": 1242000,
+    "excelLot": "A 1 03",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-A-04",
+    "price": 1404000,
+    "excelLot": "A 1 04",
+    "interiorSurface": 73.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-A-05",
+    "price": 1942500,
+    "excelLot": "A 1 05",
+    "interiorSurface": 92.0,
+    "terraceSurface": 26.0
+  },
+  {
+    "unitNumber": "A1-A-06",
+    "price": 1242000,
+    "excelLot": "A 1 06",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-A-07",
+    "price": 1242000,
+    "excelLot": "A 1 07",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-A-08",
+    "price": 648000,
+    "excelLot": "A 1 08",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A1-A-09",
+    "price": 1242000,
+    "excelLot": "A 1 09",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-A-10",
+    "price": 1332000,
+    "excelLot": "A 1 10",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-A-11",
+    "price": 1332000,
+    "excelLot": "A 1 11",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-A-12",
+    "price": 2090500,
+    "excelLot": "A 1 12",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-A-13",
+    "price": 648000,
+    "excelLot": "A 1 13",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A1-A-14",
+    "price": 1813000,
+    "excelLot": "A 1 14",
+    "interiorSurface": 98.0,
+    "terraceSurface": 0.0
+  },
+  {
+    "unitNumber": "A1-A-15",
+    "price": 2090500,
+    "excelLot": "A 1 15",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-A-16",
+    "price": 2090500,
+    "excelLot": "A 1 16",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-A-17",
+    "price": 2090500,
+    "excelLot": "A 1 17",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-A-18",
+    "price": 648000,
+    "excelLot": "A 1 18",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A1-A-19",
+    "price": 648000,
+    "excelLot": "A 1 19",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A2-A-01",
+    "price": 1276500,
+    "excelLot": "A 2 20",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-A-02",
+    "price": 1276500,
+    "excelLot": "A 2 21",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-A-03",
+    "price": 1276500,
+    "excelLot": "A 2 22",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-A-04",
+    "price": 1443000,
+    "excelLot": "A 2 23",
+    "interiorSurface": 73.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-A-05",
+    "price": 1995000,
+    "excelLot": "A 2 24",
+    "interiorSurface": 92.0,
+    "terraceSurface": 26.0
+  },
+  {
+    "unitNumber": "A2-A-06",
+    "price": 1276500,
+    "excelLot": "A 2 25",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-A-07",
+    "price": 1276500,
+    "excelLot": "A 2 26",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-A-08",
+    "price": 648000,
+    "excelLot": "A 2 27",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A2-A-09",
+    "price": 1276500,
+    "excelLot": "A 2 28",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-A-10",
+    "price": 1369000,
+    "excelLot": "A 2 29",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-A-11",
+    "price": 1369000,
+    "excelLot": "A 2 30",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-A-12",
+    "price": 2147000,
+    "excelLot": "A 2 31",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-A-13",
+    "price": 648000,
+    "excelLot": "A 2 32",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A2-A-14",
+    "price": 1862000,
+    "excelLot": "A 2 33",
+    "interiorSurface": 98.0,
+    "terraceSurface": 0.0
+  },
+  {
+    "unitNumber": "A2-A-15",
+    "price": 2147000,
+    "excelLot": "A 2 34",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-A-16",
+    "price": 2147000,
+    "excelLot": "A 2 35",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-A-17",
+    "price": 2147000,
+    "excelLot": "A 2 36",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-A-18",
+    "price": 648000,
+    "excelLot": "A 2 37",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A2-A-19",
+    "price": 648000,
+    "excelLot": "A 2 38",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "DUP-B-01",
+    "price": 2373000,
+    "excelLot": "B 1",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-B-02",
+    "price": 2418000,
+    "excelLot": "B 2",
+    "interiorSurface": 119.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-B-03",
+    "price": 2671500,
+    "excelLot": "B 3",
+    "interiorSurface": 119.0,
+    "terraceSurface": 36.0
+  },
+  {
+    "unitNumber": "DUP-B-04",
+    "price": 2436000,
+    "excelLot": "B 4",
+    "interiorSurface": 111.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-B-05",
+    "price": 1197000,
+    "excelLot": "B 5",
+    "interiorSurface": 53.0,
+    "terraceSurface": 20.0
+  },
+  {
+    "unitNumber": "DUP-B-06",
+    "price": 2646000,
+    "excelLot": "B 6",
+    "interiorSurface": 108.0,
+    "terraceSurface": 36.0
+  },
+  {
+    "unitNumber": "DUP-B-07",
+    "price": 2671500,
+    "excelLot": "B 7",
+    "interiorSurface": 119.0,
+    "terraceSurface": 36.0
+  },
+  {
+    "unitNumber": "DUP-B-08",
+    "price": 2418000,
+    "excelLot": "B 8",
+    "interiorSurface": 119.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-B-09",
+    "price": 2373000,
+    "excelLot": "B 9",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-B-01",
+    "price": 1242000,
+    "excelLot": "B 1 01",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-B-02",
+    "price": 1332000,
+    "excelLot": "B 1 02",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-B-03",
+    "price": 1332000,
+    "excelLot": "B 1 03",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-B-04",
+    "price": 1242000,
+    "excelLot": "B 1 04",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-B-05",
+    "price": 648000,
+    "excelLot": "B 1 05",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A1-B-06",
+    "price": 1242000,
+    "excelLot": "B 1 06",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-B-07",
+    "price": 1332000,
+    "excelLot": "B 1 07",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-B-08",
+    "price": 1332000,
+    "excelLot": "B 1 08",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-B-09",
+    "price": 1242000,
+    "excelLot": "B 1 09",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-B-01",
+    "price": 1276500,
+    "excelLot": "B 2 10",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-B-02",
+    "price": 1369000,
+    "excelLot": "B 2 11",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-B-03",
+    "price": 1369000,
+    "excelLot": "B 2 12",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-B-04",
+    "price": 1276500,
+    "excelLot": "B 2 13",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-B-05",
+    "price": 648000,
+    "excelLot": "B 2 14",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A2-B-06",
+    "price": 1276500,
+    "excelLot": "B 2 15",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-B-07",
+    "price": 1369000,
+    "excelLot": "B 2 16",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-B-08",
+    "price": 1369000,
+    "excelLot": "B 2 17",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-B-09",
+    "price": 1276500,
+    "excelLot": "B 2 18",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-C-01",
+    "price": 2203500,
+    "excelLot": "C 1",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-C-02",
+    "price": 2203500,
+    "excelLot": "C 2",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-C-03",
+    "price": 2203500,
+    "excelLot": "C 3",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-C-04",
+    "price": 2262000,
+    "excelLot": "C 4",
+    "interiorSurface": 111.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-C-05",
+    "price": 3140000,
+    "excelLot": "C 5",
+    "interiorSurface": 144.0,
+    "terraceSurface": 26.0
+  },
+  {
+    "unitNumber": "DUP-C-06",
+    "price": 2203500,
+    "excelLot": "C 6",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-C-07",
+    "price": 2373000,
+    "excelLot": "C 7",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-C-08",
+    "price": 1102000,
+    "excelLot": "C 8",
+    "interiorSurface": 53.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-C-09",
+    "price": 2373000,
+    "excelLot": "C 9",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-C-10",
+    "price": 2418000,
+    "excelLot": "C 10",
+    "interiorSurface": 119.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-C-11",
+    "price": 2418000,
+    "excelLot": "C 11",
+    "interiorSurface": 119.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-C-12",
+    "price": 2373000,
+    "excelLot": "C 12",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-C-13",
+    "price": 1064000,
+    "excelLot": "C 13",
+    "interiorSurface": 53.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "DUP-C-14",
+    "price": 2720000,
+    "excelLot": "C 14",
+    "interiorSurface": 136.0,
+    "terraceSurface": 0.0
+  },
+  {
+    "unitNumber": "DUP-C-15",
+    "price": 2203500,
+    "excelLot": "C 15",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-C-16",
+    "price": 2203500,
+    "excelLot": "C 16",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-C-17",
+    "price": 2203500,
+    "excelLot": "C 17",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-C-01",
+    "price": 1242000,
+    "excelLot": "C 1 01",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-C-02",
+    "price": 1242000,
+    "excelLot": "C 1 02",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-C-03",
+    "price": 1242000,
+    "excelLot": "C 1 03",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-C-04",
+    "price": 1404000,
+    "excelLot": "C 1 04",
+    "interiorSurface": 73.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-C-05",
+    "price": 1942500,
+    "excelLot": "C 1 05",
+    "interiorSurface": 92.0,
+    "terraceSurface": 26.0
+  },
+  {
+    "unitNumber": "A1-C-06",
+    "price": 1242000,
+    "excelLot": "C 1 06",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-C-07",
+    "price": 1242000,
+    "excelLot": "C 1 07",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-C-08",
+    "price": 648000,
+    "excelLot": "C 1 08",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A1-C-09",
+    "price": 1242000,
+    "excelLot": "C 1 09",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-C-10",
+    "price": 1332000,
+    "excelLot": "C 1 10",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-C-11",
+    "price": 1332000,
+    "excelLot": "C 1 11",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-C-12",
+    "price": 2090500,
+    "excelLot": "C 1 12",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-C-13",
+    "price": 648000,
+    "excelLot": "C 1 13",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A1-C-14",
+    "price": 1813000,
+    "excelLot": "C 1 14",
+    "interiorSurface": 98.0,
+    "terraceSurface": 0.0
+  },
+  {
+    "unitNumber": "A1-C-15",
+    "price": 2090500,
+    "excelLot": "C 1 15",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-C-16",
+    "price": 2090500,
+    "excelLot": "C 1 16",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-C-17",
+    "price": 2090500,
+    "excelLot": "C 1 17",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-C-01",
+    "price": 1276500,
+    "excelLot": "C 2 18",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-C-02",
+    "price": 1276500,
+    "excelLot": "C 2 19",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-C-03",
+    "price": 1276500,
+    "excelLot": "C 2 20",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-C-04",
+    "price": 1443000,
+    "excelLot": "C 2 21",
+    "interiorSurface": 73.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-C-05",
+    "price": 1995000,
+    "excelLot": "C 2 22",
+    "interiorSurface": 92.0,
+    "terraceSurface": 26.0
+  },
+  {
+    "unitNumber": "A2-C-06",
+    "price": 1276500,
+    "excelLot": "C 2 23",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-C-07",
+    "price": 1276500,
+    "excelLot": "C 2 24",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-C-08",
+    "price": 648000,
+    "excelLot": "C 2 25",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A2-C-09",
+    "price": 1276500,
+    "excelLot": "C 2 26",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-C-10",
+    "price": 1369000,
+    "excelLot": "C 2 27",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-C-11",
+    "price": 1369000,
+    "excelLot": "C 2 28",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-C-12",
+    "price": 2147000,
+    "excelLot": "C 2 29",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-C-13",
+    "price": 648000,
+    "excelLot": "C 2 30",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A2-C-14",
+    "price": 1862000,
+    "excelLot": "C 2 31",
+    "interiorSurface": 98.0,
+    "terraceSurface": 0.0
+  },
+  {
+    "unitNumber": "A2-C-15",
+    "price": 2147000,
+    "excelLot": "C 2 32",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-C-16",
+    "price": 2147000,
+    "excelLot": "C 2 33",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-C-17",
+    "price": 2147000,
+    "excelLot": "C 2 34",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-D-01",
+    "price": 2203500,
+    "excelLot": "D 1",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-D-02",
+    "price": 2203500,
+    "excelLot": "D 2",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-D-03",
+    "price": 2203500,
+    "excelLot": "D 3",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-D-04",
+    "price": 2262000,
+    "excelLot": "D 4",
+    "interiorSurface": 111.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-D-05",
+    "price": 3140000,
+    "excelLot": "D 5",
+    "interiorSurface": 144.0,
+    "terraceSurface": 26.0
+  },
+  {
+    "unitNumber": "DUP-D-06",
+    "price": 2203500,
+    "excelLot": "D 6",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-D-07",
+    "price": 2373000,
+    "excelLot": "D 7",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-D-08",
+    "price": 1064000,
+    "excelLot": "D 8",
+    "interiorSurface": 53.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "DUP-D-09",
+    "price": 2373000,
+    "excelLot": "D 9",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-D-10",
+    "price": 2418000,
+    "excelLot": "D 10",
+    "interiorSurface": 119.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-D-11",
+    "price": 2418000,
+    "excelLot": "D 11",
+    "interiorSurface": 119.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-D-12",
+    "price": 2373000,
+    "excelLot": "D 12",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-D-13",
+    "price": 1064000,
+    "excelLot": "D 13",
+    "interiorSurface": 53.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "DUP-D-14",
+    "price": 2720000,
+    "excelLot": "D 14",
+    "interiorSurface": 136.0,
+    "terraceSurface": 0.0
+  },
+  {
+    "unitNumber": "DUP-D-15",
+    "price": 2203500,
+    "excelLot": "D 15",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-D-16",
+    "price": 2203500,
+    "excelLot": "D 16",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-D-17",
+    "price": 2203500,
+    "excelLot": "D 17",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-D-01",
+    "price": 1242000,
+    "excelLot": "D 1 01",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-D-02",
+    "price": 1242000,
+    "excelLot": "D 1 02",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-D-03",
+    "price": 1242000,
+    "excelLot": "D 1 03",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-D-04",
+    "price": 1404000,
+    "excelLot": "D 1 04",
+    "interiorSurface": 73.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-D-05",
+    "price": 1942500,
+    "excelLot": "D 1 05",
+    "interiorSurface": 92.0,
+    "terraceSurface": 26.0
+  },
+  {
+    "unitNumber": "A1-D-06",
+    "price": 1242000,
+    "excelLot": "D 1 06",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-D-07",
+    "price": 1242000,
+    "excelLot": "D 1 07",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-D-08",
+    "price": 648000,
+    "excelLot": "D 1 08",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A1-D-09",
+    "price": 1242000,
+    "excelLot": "D 1 09",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-D-10",
+    "price": 1332000,
+    "excelLot": "D 1 10",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-D-11",
+    "price": 1332000,
+    "excelLot": "D 1 11",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-D-12",
+    "price": 2090500,
+    "excelLot": "D 1 12",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-D-13",
+    "price": 648000,
+    "excelLot": "D 1 13",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A1-D-14",
+    "price": 1813000,
+    "excelLot": "D 1 14",
+    "interiorSurface": 98.0,
+    "terraceSurface": 0.0
+  },
+  {
+    "unitNumber": "A1-D-15",
+    "price": 2090500,
+    "excelLot": "D 1 15",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-D-16",
+    "price": 2090500,
+    "excelLot": "D 1 16",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-D-17",
+    "price": 2090500,
+    "excelLot": "D 1 17",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-D-18",
+    "price": 648000,
+    "excelLot": "D 1 18",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A1-D-19",
+    "price": 648000,
+    "excelLot": "D 1 19",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A2-D-01",
+    "price": 1276500,
+    "excelLot": "D 2 20",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-D-02",
+    "price": 1276500,
+    "excelLot": "D 2 21",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-D-03",
+    "price": 1276500,
+    "excelLot": "D 2 22",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-D-04",
+    "price": 1443000,
+    "excelLot": "D 2 23",
+    "interiorSurface": 73.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-D-05",
+    "price": 1995000,
+    "excelLot": "D 2 24",
+    "interiorSurface": 92.0,
+    "terraceSurface": 26.0
+  },
+  {
+    "unitNumber": "A2-D-06",
+    "price": 1276500,
+    "excelLot": "D 2 25",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-D-07",
+    "price": 1276500,
+    "excelLot": "D 2 26",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-D-08",
+    "price": 648000,
+    "excelLot": "D 2 27",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A2-D-09",
+    "price": 1276500,
+    "excelLot": "D 2 28",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-D-10",
+    "price": 1369000,
+    "excelLot": "D 2 29",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-D-11",
+    "price": 1369000,
+    "excelLot": "D 2 30",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-D-12",
+    "price": 2147000,
+    "excelLot": "D 2 31",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-D-13",
+    "price": 648000,
+    "excelLot": "D 2 32",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A2-D-14",
+    "price": 1862000,
+    "excelLot": "D 2 33",
+    "interiorSurface": 98.0,
+    "terraceSurface": 0.0
+  },
+  {
+    "unitNumber": "A2-D-15",
+    "price": 2147000,
+    "excelLot": "D 2 34",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-D-16",
+    "price": 2147000,
+    "excelLot": "D 2 35",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-D-17",
+    "price": 2147000,
+    "excelLot": "D 2 36",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-D-18",
+    "price": 648000,
+    "excelLot": "D 2 37",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A2-D-19",
+    "price": 648000,
+    "excelLot": "D 2 38",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "DUP-E-01",
+    "price": 2373000,
+    "excelLot": "E 1",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-E-02",
+    "price": 2418000,
+    "excelLot": "E 2",
+    "interiorSurface": 119.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-E-03",
+    "price": 2418000,
+    "excelLot": "E 3",
+    "interiorSurface": 119.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-E-04",
+    "price": 2436000,
+    "excelLot": "E 4",
+    "interiorSurface": 111.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-E-05",
+    "price": 1064000,
+    "excelLot": "E 5",
+    "interiorSurface": 53.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "DUP-E-06",
+    "price": 2373000,
+    "excelLot": "E 6",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-E-07",
+    "price": 2418000,
+    "excelLot": "E 7",
+    "interiorSurface": 119.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-E-08",
+    "price": 2418000,
+    "excelLot": "E 8",
+    "interiorSurface": 119.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-E-09",
+    "price": 2373000,
+    "excelLot": "E 9",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-E-01",
+    "price": 1242000,
+    "excelLot": "E 1 01",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-E-02",
+    "price": 1332000,
+    "excelLot": "E 1 02",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-E-03",
+    "price": 1332000,
+    "excelLot": "E 1 03",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-E-04",
+    "price": 1242000,
+    "excelLot": "E 1 04",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-E-05",
+    "price": 648000,
+    "excelLot": "E 1 05",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A1-E-06",
+    "price": 1242000,
+    "excelLot": "E 1 06",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-E-07",
+    "price": 1332000,
+    "excelLot": "E 1 07",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-E-08",
+    "price": 1332000,
+    "excelLot": "E 1 08",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-E-09",
+    "price": 1242000,
+    "excelLot": "E 1 09",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-E-01",
+    "price": 1276500,
+    "excelLot": "E 2 10",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-E-02",
+    "price": 1369000,
+    "excelLot": "E 2 11",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-E-03",
+    "price": 1369000,
+    "excelLot": "E 2 12",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-E-04",
+    "price": 1276500,
+    "excelLot": "E 2 13",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-E-05",
+    "price": 648000,
+    "excelLot": "E 2 14",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A2-E-06",
+    "price": 1276500,
+    "excelLot": "E 2 15",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-E-07",
+    "price": 1369000,
+    "excelLot": "E 2 16",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-E-08",
+    "price": 1369000,
+    "excelLot": "E 2 17",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-E-09",
+    "price": 1276500,
+    "excelLot": "E 2 18",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-F-01",
+    "price": 2203500,
+    "excelLot": "F 1",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-F-02",
+    "price": 2203500,
+    "excelLot": "F 2",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-F-03",
+    "price": 2203500,
+    "excelLot": "F 3",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-F-04",
+    "price": 2262000,
+    "excelLot": "F 4",
+    "interiorSurface": 111.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-F-05",
+    "price": 3532500,
+    "excelLot": "F 5",
+    "interiorSurface": 144.0,
+    "terraceSurface": 26.0
+  },
+  {
+    "unitNumber": "DUP-F-06",
+    "price": 2542500,
+    "excelLot": "F 6",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-F-07",
+    "price": 2655500,
+    "excelLot": "F 7",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-F-08",
+    "price": 1064000,
+    "excelLot": "F 8",
+    "interiorSurface": 53.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "DUP-F-09",
+    "price": 2373000,
+    "excelLot": "F 9",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-F-10",
+    "price": 2418000,
+    "excelLot": "F 10",
+    "interiorSurface": 119.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-F-11",
+    "price": 2418000,
+    "excelLot": "F 11",
+    "interiorSurface": 119.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-F-12",
+    "price": 2373000,
+    "excelLot": "F 12",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-F-13",
+    "price": 1064000,
+    "excelLot": "F 13",
+    "interiorSurface": 53.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "DUP-F-14",
+    "price": 2720000,
+    "excelLot": "F 14",
+    "interiorSurface": 136.0,
+    "terraceSurface": 0.0
+  },
+  {
+    "unitNumber": "DUP-F-15",
+    "price": 2203500,
+    "excelLot": "F 15",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-F-16",
+    "price": 2203500,
+    "excelLot": "F 16",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "DUP-F-17",
+    "price": 2203500,
+    "excelLot": "F 17",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-F-01",
+    "price": 1242000,
+    "excelLot": "F 1 01",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-F-02",
+    "price": 1242000,
+    "excelLot": "F 1 02",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-F-03",
+    "price": 1242000,
+    "excelLot": "F 1 03",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-F-04",
+    "price": 1404000,
+    "excelLot": "F 1 04",
+    "interiorSurface": 73.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-F-05",
+    "price": 1942500,
+    "excelLot": "F 1 05",
+    "interiorSurface": 92.0,
+    "terraceSurface": 26.0
+  },
+  {
+    "unitNumber": "A1-F-06",
+    "price": 1242000,
+    "excelLot": "F 1 06",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-F-07",
+    "price": 1242000,
+    "excelLot": "F 1 07",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-F-08",
+    "price": 648000,
+    "excelLot": "F 1 08",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A1-F-09",
+    "price": 1242000,
+    "excelLot": "F 1 09",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-F-10",
+    "price": 1332000,
+    "excelLot": "F 1 10",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-F-11",
+    "price": 1332000,
+    "excelLot": "F 1 11",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-F-12",
+    "price": 2090500,
+    "excelLot": "F 1 12",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-F-13",
+    "price": 648000,
+    "excelLot": "F 1 13",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A1-F-14",
+    "price": 1813000,
+    "excelLot": "F 1 14",
+    "interiorSurface": 98.0,
+    "terraceSurface": 0.0
+  },
+  {
+    "unitNumber": "A1-F-15",
+    "price": 2090500,
+    "excelLot": "F 1 15",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-F-16",
+    "price": 2090500,
+    "excelLot": "F 1 16",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A1-F-17",
+    "price": 2090500,
+    "excelLot": "F 1 17",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-F-01",
+    "price": 1276500,
+    "excelLot": "F 2 18",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-F-02",
+    "price": 1276500,
+    "excelLot": "F 2 19",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-F-03",
+    "price": 1276500,
+    "excelLot": "F 2 20",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-F-04",
+    "price": 1443000,
+    "excelLot": "F 2 21",
+    "interiorSurface": 73.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-F-05",
+    "price": 1995000,
+    "excelLot": "F 2 22",
+    "interiorSurface": 92.0,
+    "terraceSurface": 26.0
+  },
+  {
+    "unitNumber": "A2-F-06",
+    "price": 1276500,
+    "excelLot": "F 2 23",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-F-07",
+    "price": 1276500,
+    "excelLot": "F 2 24",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-F-08",
+    "price": 648000,
+    "excelLot": "F 2 25",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A2-F-09",
+    "price": 1276500,
+    "excelLot": "F 2 26",
+    "interiorSurface": 64.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-F-10",
+    "price": 1369000,
+    "excelLot": "F 2 27",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-F-11",
+    "price": 1369000,
+    "excelLot": "F 2 28",
+    "interiorSurface": 69.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-F-12",
+    "price": 2147000,
+    "excelLot": "F 2 29",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-F-13",
+    "price": 648000,
+    "excelLot": "F 2 30",
+    "interiorSurface": 33.0,
+    "terraceSurface": 6.0
+  },
+  {
+    "unitNumber": "A2-F-14",
+    "price": 1862000,
+    "excelLot": "F 2 31",
+    "interiorSurface": 98.0,
+    "terraceSurface": 0.0
+  },
+  {
+    "unitNumber": "A2-F-15",
+    "price": 2147000,
+    "excelLot": "F 2 32",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-F-16",
+    "price": 2147000,
+    "excelLot": "F 2 33",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  },
+  {
+    "unitNumber": "A2-F-17",
+    "price": 2147000,
+    "excelLot": "F 2 34",
+    "interiorSurface": 108.0,
+    "terraceSurface": 10.0
+  }
+]

@@ -1,0 +1,188 @@
+{
+  "models": {
+    "/api/media/uploads/1788868752794-f65085f2-e969-4324-aa52-43357ad40c32-residence_targa_final_v40_open_glass_balconies_side_panels.glb": {
+      "compressed": "/models/targa-refined-v41.glb.gz",
+      "optimized": "/models/targa-refined-v41.glb.gz",
+      "registered": true
+    },
+    "/api/media/uploads/1789388911857-781f157a-2b33-4162-a095-045f7397de7b-villasmiraya.glb": {
+      "compressed": "/models/miraya-v1.glb.gz"
+    },
+    "/api/media/uploads/1789656578669-b9af7dcd-8ec2-4e32-a747-73c9c1836f7e-residence_targa_final_v40_web_premium_client.glb.gltf": {
+      "compressed": "/models/targa-refined-v41.glb.gz",
+      "optimized": "/models/targa-refined-v41.glb.gz",
+      "registered": true
+    },
+    "/models/miraya-residence-v12.glb": {
+      "compressed": "/models/miraya-residence-v12-garden.glb.gz",
+      "optimized": "/models/miraya-residence-v12-garden.glb.gz",
+      "registered": true
+    }
+  },
+  "panoramas": {
+    "/api/media/uploads/1787702483617-431fcaa4-2c57-49f7-8b93-bb1670e700f1-chatgpt-image-18-aou-t-2026-23_28_13.png": {
+      "preview": "/panoramas/targa-living-preview.webp",
+      "full": "/api/media/uploads/1787702483617-431fcaa4-2c57-49f7-8b93-bb1670e700f1-chatgpt-image-18-aou-t-2026-23_28_13.png"
+    },
+    "/api/media/uploads/1787702889047-12966129-25a5-4325-ad92-181170a750bd-chatgpt-image-18-aou-t-2026-23_28_13.png": {
+      "preview": "/panoramas/targa-living-preview.webp",
+      "full": "/api/media/uploads/1787702889047-12966129-25a5-4325-ad92-181170a750bd-chatgpt-image-18-aou-t-2026-23_28_13.png"
+    },
+    "/miraya/exterior/allee.webp": {
+      "preview": "/panoramas/repaired-v1/miraya/exterior/allee.webp",
+      "full": "/panoramas/repaired-v1/miraya/exterior/allee.webp"
+    },
+    "/miraya/exterior/pavillon.webp": {
+      "preview": "/miraya/exterior/pavillon-preview.webp",
+      "full": "/miraya/exterior/pavillon.webp"
+    },
+    "/miraya/exterior/jeux.webp": {
+      "preview": "/panoramas/repaired-v2/miraya/exterior/jeux.webp",
+      "full": "/panoramas/repaired-v2/miraya/exterior/jeux.webp"
+    },
+    "/miraya/exterior/facade.webp": {
+      "preview": "/miraya/exterior/facade-preview.webp",
+      "full": "/miraya/exterior/facade.webp"
+    },
+    "/miraya/exterior/piscine.webp": {
+      "preview": "/panoramas/repaired-v1/miraya/exterior/piscine.webp",
+      "full": "/panoramas/repaired-v1/miraya/exterior/piscine.webp"
+    },
+    "/miraya/exterior/promenade.webp": {
+      "preview": "/panoramas/repaired-v1/miraya/exterior/promenade.webp",
+      "full": "/panoramas/repaired-v1/miraya/exterior/promenade.webp"
+    },
+    "/miraya/exterior/terrasse.webp": {
+      "preview": "/miraya/exterior/terrasse-preview.webp",
+      "full": "/miraya/exterior/terrasse.webp"
+    },
+    "/miraya/exterior/facade-v2.webp": {
+      "preview": "/panoramas/repaired-v1/miraya/exterior/facade-v2.webp",
+      "full": "/panoramas/repaired-v1/miraya/exterior/facade-v2.webp"
+    },
+    "/panoramas/targa-duplex-4-upload-v1/mezzanine/04-salle-de-bain-privee.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-4-upload-v1/mezzanine/04-salle-de-bain-privee.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-4-upload-v1/mezzanine/04-salle-de-bain-privee.webp"
+    },
+    "/panoramas/targa-duplex-1-upload-v1/rdc/03-cuisine-360.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-1-upload-v1/rdc/03-cuisine-360.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-1-upload-v1/rdc/03-cuisine-360.webp"
+    },
+    "/panoramas/targa-duplex-1-upload-v1/rdc/02-salle-a-manger-360.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-1-upload-v1/rdc/02-salle-a-manger-360.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-1-upload-v1/rdc/02-salle-a-manger-360.webp"
+    },
+    "/panoramas/targa-duplex-1-upload-v1/rdc/06-wc-invites-360.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-1-upload-v1/rdc/06-wc-invites-360.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-1-upload-v1/rdc/06-wc-invites-360.webp"
+    },
+    "/panoramas/targa-duplex-4-upload-v1/rdc/07-salle-de-bain-privee.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-4-upload-v1/rdc/07-salle-de-bain-privee.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-4-upload-v1/rdc/07-salle-de-bain-privee.webp"
+    },
+    "/panoramas/targa-duplex-5-upload-v1/rdc/08-entree-et-escalier.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-5-upload-v1/rdc/08-entree-et-escalier.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-5-upload-v1/rdc/08-entree-et-escalier.webp"
+    },
+    "/panoramas/targa-duplex-6-upload-v1/rdc/03-cuisine-en-l.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-6-upload-v1/rdc/03-cuisine-en-l.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-6-upload-v1/rdc/03-cuisine-en-l.webp"
+    },
+    "/panoramas/targa-duplex-4-upload-v1/mezzanine/01-chambre-1.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-4-upload-v1/mezzanine/01-chambre-1.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-4-upload-v1/mezzanine/01-chambre-1.webp"
+    },
+    "/panoramas/targa-duplex-6-upload-v1/rdc/02-salle-a-manger.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-6-upload-v1/rdc/02-salle-a-manger.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-6-upload-v1/rdc/02-salle-a-manger.webp"
+    },
+    "/panoramas/targa-duplex-4-upload-v1/rdc/08-entree-escalier.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-4-upload-v1/rdc/08-entree-escalier.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-4-upload-v1/rdc/08-entree-escalier.webp"
+    },
+    "/panoramas/targa-duplex-4-upload-v1/mezzanine/02-chambre-2.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-4-upload-v1/mezzanine/02-chambre-2.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-4-upload-v1/mezzanine/02-chambre-2.webp"
+    },
+    "/panoramas/targa-duplex-3-upload-v1/rdc/07-entree-escalier.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-3-upload-v1/rdc/07-entree-escalier.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-3-upload-v1/rdc/07-entree-escalier.webp"
+    },
+    "/panoramas/targa-duplex-2-upload-v1/rdc/04-entree-escalier.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-2-upload-v1/rdc/04-entree-escalier.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-2-upload-v1/rdc/04-entree-escalier.webp"
+    },
+    "/panoramas/targa-duplex-1-upload-v1/rdc/01-salon-360.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-1-upload-v1/rdc/01-salon-360.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-1-upload-v1/rdc/01-salon-360.webp"
+    },
+    "/panoramas/targa-duplex-4-upload-v1/rdc/01-salon-double-hauteur.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-4-upload-v1/rdc/01-salon-double-hauteur.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-4-upload-v1/rdc/01-salon-double-hauteur.webp"
+    },
+    "/panoramas/targa-duplex-3-upload-v1/rdc/01-salon-double-hauteur.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-3-upload-v1/rdc/01-salon-double-hauteur.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-3-upload-v1/rdc/01-salon-double-hauteur.webp"
+    },
+    "/panoramas/targa-type-6-upload-v1/02-cuisine.webp": {
+      "preview": "/panoramas/repaired-v1/targa-type-6-upload-v1/02-cuisine.webp",
+      "full": "/panoramas/repaired-v1/targa-type-6-upload-v1/02-cuisine.webp"
+    },
+    "/panoramas/targa-type-6-upload-v1/01-salon-salle-a-manger.webp": {
+      "preview": "/panoramas/repaired-v1/targa-type-6-upload-v1/01-salon-salle-a-manger.webp",
+      "full": "/panoramas/repaired-v1/targa-type-6-upload-v1/01-salon-salle-a-manger.webp"
+    },
+    "/panoramas/targa-type-1-lux-v3/cuisine.webp": {
+      "preview": "/panoramas/repaired-v1/targa-type-1-lux-v3/cuisine.webp",
+      "full": "/panoramas/repaired-v1/targa-type-1-lux-v3/cuisine.webp"
+    },
+    "/panoramas/targa-duplex-6-upload-v1/mezzanine/06-palier-sur-salon.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-6-upload-v1/mezzanine/06-palier-sur-salon.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-6-upload-v1/mezzanine/06-palier-sur-salon.webp"
+    },
+    "/panoramas/targa-duplex-4-upload-v1/rdc/03-cuisine.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-4-upload-v1/rdc/03-cuisine.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-4-upload-v1/rdc/03-cuisine.webp"
+    },
+    "/panoramas/targa-duplex-2-upload-v1/rdc/02-cuisine.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-2-upload-v1/rdc/02-cuisine.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-2-upload-v1/rdc/02-cuisine.webp"
+    },
+    "/panoramas/targa-duplex-7-upload-v1/rdc/03-cuisine.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-7-upload-v1/rdc/03-cuisine.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-7-upload-v1/rdc/03-cuisine.webp"
+    },
+    "/panoramas/targa-duplex-7-upload-v1/rdc/02-salle-a-manger.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-7-upload-v1/rdc/02-salle-a-manger.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-7-upload-v1/rdc/02-salle-a-manger.webp"
+    },
+    "/panoramas/targa-type-2-lux-v1/cuisine.webp": {
+      "preview": "/panoramas/repaired-v1/targa-type-2-lux-v1/cuisine.webp",
+      "full": "/panoramas/repaired-v1/targa-type-2-lux-v1/cuisine.webp"
+    },
+    "/panoramas/targa-duplex-5-upload-v1/rdc/01-salon-double-hauteur.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-5-upload-v1/rdc/01-salon-double-hauteur.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-5-upload-v1/rdc/01-salon-double-hauteur.webp"
+    },
+    "/panoramas/targa-duplex-3-upload-v1/rdc/02-salle-a-manger.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-3-upload-v1/rdc/02-salle-a-manger.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-3-upload-v1/rdc/02-salle-a-manger.webp"
+    },
+    "/panoramas/targa-duplex-4-upload-v1/rdc/02-salle-a-manger.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-4-upload-v1/rdc/02-salle-a-manger.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-4-upload-v1/rdc/02-salle-a-manger.webp"
+    },
+    "/panoramas/targa-duplex-5-upload-v1/rdc/02-salle-a-manger.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-5-upload-v1/rdc/02-salle-a-manger.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-5-upload-v1/rdc/02-salle-a-manger.webp"
+    },
+    "/panoramas/targa-duplex-3-upload-v1/rdc/03-cuisine.webp": {
+      "preview": "/panoramas/repaired-v1/targa-duplex-3-upload-v1/rdc/03-cuisine.webp",
+      "full": "/panoramas/repaired-v1/targa-duplex-3-upload-v1/rdc/03-cuisine.webp"
+    },
+    "/panoramas/targa-type-1-lux-v3/terrasse.webp": {
+      "preview": "/panoramas/repaired-v2/targa-type-1-lux-v3/terrasse.webp",
+      "full": "/panoramas/repaired-v2/targa-type-1-lux-v3/terrasse.webp"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "altarys-group",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-05-15",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "altarys-production",
+      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID",
+      "migrations_dir": "drizzle"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "BUCKET",
+      "bucket_name": "REPLACE_WITH_YOUR_R2_BUCKET_NAME"
+    }
+  ],
+  "assets": {
+    "binding": "ASSETS"
+  },
+  "vars": {
+    "ALTARYS_SITE_ORIGIN": "https://REPLACE_WITH_YOUR_DOMAIN"
+  },
+  "images": {
+    "binding": "IMAGES"
+  }
+}

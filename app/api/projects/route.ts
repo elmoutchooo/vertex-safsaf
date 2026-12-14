@@ -1,0 +1,10 @@
+import { desc, eq } from "drizzle-orm";
+import { getDb } from "@/db";
+import { projects, units } from "@/db/schema";
+import { requireAdminApi } from "@/lib/authz";
+import { cleanText, clampNumber, isOneOf, isSafeAssetUrl, safeNumber, slugify } from "@/lib/validation";
+
+const projectStatuses=["COMING_SOON","UNDER_CONSTRUCTION","DELIVERED"] as const;
+
+export async function GET() { const db=getDb(); const rows=await db.select().from(projects).where(eq(projects.published,true)).orderBy(desc(projects.featured)); return Response.json({projects:rows}); }
+export async function POST(request:Request){try{await requireAdminApi();const body=await request.json() as Record<string,unknown>;const name=cleanText(body.name,120),slug=slugify(cleanText(body.slug,100)||name),location=cleanText(body.location,180),status=cleanText(body.projectStatus,40)||"UNDER_CONSTRUCTION",coverImage=cleanText(body.coverImage,1000);if(!name||!slug||!location)return Response.json({error:"Name, slug and location are required."},{status:400});if(!isOneOf(status,projectStatuses))return Response.json({error:"Invalid project status."},{status:400});if(coverImage&&!isSafeAssetUrl(coverImage))return Response.json({error:"Use an uploaded image or a secure HTTPS image URL."},{status:400});const db=getDb();const [project]=await db.insert(projects).values({name,slug,location,shortDescription:cleanText(body.shortDescription,500),description:cleanText(body.description),startingPrice:Math.max(0,Math.trunc(safeNumber(body.startingPrice))),propertyType:cleanText(body.propertyType,80)||"Residence",projectStatus:status,coverImage:coverImage||null,latitude:body.latitude?clampNumber(body.latitude,-90,90):null,longitude:body.longitude?clampNumber(body.longitude,-180,180):null,seoTitle:cleanText(body.seoTitle,180)||null,seoDescription:cleanText(body.seoDescription,320)||null,published:Boolean(body.published),featured:Boolean(body.featured)}).returning();return Response.json({project},{status:201});}catch(error){if(error instanceof Response)return error;return Response.json({error:"Unable to create project. The slug may already exist."},{status:400});}}

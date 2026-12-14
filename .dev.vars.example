@@ -1,0 +1,5 @@
+# INFORMATION UNIQUEMENT. npm run setup:local crée .dev.vars automatiquement.
+# Ne copiez pas des mots de passe de production dans ce fichier d'exemple.
+# ALTARYS_ADMIN_SESSION_SECRET est généré aléatoirement sur votre ordinateur.
+# ALTARYS_ADMIN_PASSWORD_HASH est calculé avec le même secret.
+ALTARYS_SITE_ORIGIN="http://localhost:5173"

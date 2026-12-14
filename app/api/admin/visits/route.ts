@@ -1,0 +1,5 @@
+import {requireAdminApi} from '@/lib/authz';
+import {sameOrigin,json} from '@/lib/gmail-connection';
+import {visitDb} from '@/lib/site-visits';
+export async function GET(request:Request){try{await requireAdminApi();const id=Number(new URL(request.url).searchParams.get('leadId'));const visit=await visitDb().prepare('SELECT id,date,time,status FROM site_visits WHERE lead_id=?').bind(id||0).first();return json({visit});}catch(e){return e instanceof Response?e:json({error:'Chargement impossible.'},503);}}
+export async function POST(request:Request){try{await requireAdminApi();sameOrigin(request);const body=await request.json() as {leadId:number;action:string};if(body.action!=='reject')return json({error:'Action invalide.'},400);const visit=await visitDb().prepare("UPDATE site_visits SET status='REJECTED' WHERE lead_id=? AND status='PENDING' RETURNING id").bind(Number(body.leadId)||0).first();return visit?json({ok:true}):json({error:'Ce rendez-vous a déjà été traité. Rechargez la page.'},409);}catch(e){return e instanceof Response?e:json({error:'Modification impossible.'},503);}}

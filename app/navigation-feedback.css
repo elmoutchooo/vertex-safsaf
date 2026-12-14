@@ -1,0 +1,43 @@
+/* Shared feedback for project, model and 360 return controls, including touch. */
+.site-back-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  min-width: 100px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(179,138,95,.3);
+  transition: background-color .12s ease, color .12s ease, box-shadow .12s ease, transform .12s ease;
+}
+.site-back-link span { white-space: nowrap; }
+.site-back-link svg, .site-back-link .back-link-spinner { flex-shrink: 0; }
+.site-back-link.site-back-link:active,
+.site-back-link.site-back-link[data-pending] {
+  background: #775435;
+  color: #fff;
+  border-color: #b99b75;
+  box-shadow: 0 0 0 3px rgba(185,155,117,.3), inset 0 2px 5px rgba(0,0,0,.18);
+  transform: scale(.96);
+}
+.site-back-link[data-pending] { cursor: progress; }
+.site-back-link:focus-visible { outline: 2px solid #b38a5f; outline-offset: 4px; }
+/* These controls close a local overlay immediately, so only press feedback is needed. */
+.unit-tour-return:active,
+.pano-head-controls button:active,
+.pano-zoom-rail button:active {
+  background: #775435;
+  color: #fff;
+  box-shadow: 0 0 0 3px rgba(185,155,117,.3);
+  transform: scale(.96);
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-back-link { transition: none; }
+  .site-back-link.site-back-link:active,
+  .site-back-link.site-back-link[data-pending],
+  .unit-tour-return:active,
+  .pano-head-controls button:active,
+  .pano-zoom-rail button:active { transform: none; }
+}

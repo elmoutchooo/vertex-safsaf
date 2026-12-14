@@ -1,0 +1,112 @@
+[
+  {
+    "type": 1,
+    "room": "terrasse",
+    "source": "Salon de Marrakech, noyer et travertin.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "url": "/interiors/targa-type-1/terrasse.webp"
+  },
+  {
+    "type": 1,
+    "room": "salon",
+    "source": "Écrin marrakchi, travertin et noyer.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "url": "/interiors/targa-type-1/salon.webp"
+  },
+  {
+    "type": 1,
+    "room": "cuisine",
+    "source": "Cuisine marrakchie, noyer et bronze.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "url": "/interiors/targa-type-1/cuisine.webp"
+  },
+  {
+    "type": 1,
+    "room": "chambre",
+    "source": "Écrin marrakchi en travertin et noyer.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "url": "/interiors/targa-type-1/chambre.webp"
+  },
+  {
+    "type": 1,
+    "room": "salle-de-bain",
+    "source": "Écrin spa marocain en travertin et noyer.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "url": "/interiors/targa-type-1/salle-de-bain.webp"
+  },
+  {
+    "type": 2,
+    "room": "salon",
+    "source": "Salon sculptural, travertin et noyer.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "url": "/interiors/targa-type-2/salon.webp"
+  },
+  {
+    "type": 2,
+    "room": "cuisine",
+    "source": "Cuisine compacte en noyer et bronze.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "url": "/interiors/targa-type-2/cuisine.webp"
+  },
+  {
+    "type": 2,
+    "room": "chambre",
+    "source": "Chambre raffinée en travertin et noyer.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "url": "/interiors/targa-type-2/chambre.webp"
+  },
+  {
+    "type": 2,
+    "room": "salle-de-bain",
+    "source": "Salle de bains en travertin bronze.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "url": "/interiors/targa-type-2/salle-de-bain.webp"
+  },
+  {
+    "type": 2,
+    "room": "terrasse-salon",
+    "source": "Salon luxueux en noyer et travertin.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "url": "/interiors/targa-type-2/terrasse-salon.webp"
+  },
+  {
+    "type": 2,
+    "room": "terrasse-chambre",
+    "source": "Balcon étroit en travertin et bronze.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "url": "/interiors/targa-type-2/terrasse-chambre.webp"
+  }
+]

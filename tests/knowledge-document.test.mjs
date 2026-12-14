@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {extractDocument,DOCUMENT_LIMIT} from '../lib/knowledge-document.ts';
+test('reads UTF-8 text, markdown, CSV and JSON without truncation',async()=>{for(const ext of ['txt','md','csv']){const {text}=await extractDocument(new File(['Piscine : 09h00\nSécurité 24h/24'],'guide.'+ext));assert.match(text,/Sécurité/);}const result=await extractDocument(new File(['{"horaire":"09h00"}'],'guide.json'));assert.match(result.text,/09h00/);});
+test('rejects unsupported, empty, invalid and oversized files',async()=>{await assert.rejects(extractDocument(new File(['image'],'photo.jpg')),/Format/);await assert.rejects(extractDocument(new File([],'empty.txt')),/non vide/);await assert.rejects(extractDocument(new File(['{broken'],'guide.json')),/JSON/);await assert.rejects(extractDocument(new File(['x'.repeat(120001)],'long.txt')),/120 000/);await assert.rejects(extractDocument(new File([new Uint8Array(DOCUMENT_LIMIT+1)],'large.txt')),/10 Mo/);});

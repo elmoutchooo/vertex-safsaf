@@ -1,0 +1,59 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+next-env.d.ts
+/dist/
+/.wrangler/
+/.sites-runtime/
+/outputs/
+/work/
+
+# Original PNGs archived in source-assets; publish lossless WebP equivalents.
+/public/panoramas/targa-type-1-lux-v3/*.png
+/public/panoramas/targa-type-2-lux-v1/*.png
+
+/public/panoramas/targa-type-1-render-v1/
+/public/panoramas/targa-type-2-render-v1/
+
+# Portable local runtime and credentials
+.dev.vars*
+!.dev.vars.example
+/.local/
+/LOCAL-ADMIN.txt
+/ADMIN-PRODUCTION.txt
+/.secrets.production.json
+/wrangler.deploy.json
+*.tsbuildinfo

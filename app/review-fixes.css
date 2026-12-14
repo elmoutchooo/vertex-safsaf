@@ -1,0 +1,435 @@
+/* Shared usability refinements without changing the ALTARYS visual identity. */
+html:has(dialog[open]){overflow:hidden}
+.lead-form label,.lead-form-note{min-width:0}.lead-form input,.lead-form textarea,.lead-form select{max-width:100%;box-sizing:border-box}
+.lead-form .form-error{grid-column:1/-1;font-size:14px;line-height:1.6}
+.unit-tour-overlay{padding:0;margin:0;border:0;width:100vw;max-width:none;height:100dvh;max-height:none;overflow:hidden;color:#fff}
+.unit-tour-overlay::backdrop{background:#17130e}
+.unit-tour-return{top:calc(84px + env(safe-area-inset-top));left:max(14px,env(safe-area-inset-left));max-width:calc(100% - 90px);min-height:44px;font-size:14px}
+.model-premium:has(.model-block-navigation) .home-journey-launch{display:none}
+.pano-lux-back{font-size:12px;letter-spacing:.04em;min-height:44px}
+.pano-head-controls:before,.pano-zoom-rail>small{display:none}
+.pano-head-controls button small{font-size:12px!important;letter-spacing:0}
+.pano-zoom-rail button>small{font-size:12px;letter-spacing:0}
+.pano-head-controls button{width:68px}
+.model-unit-details dt,.model-selection-actions small,.model-unit-card>small{font-size:14px}
+.model-block-marker span{font-size:12px}
+.home-comparison-title,.home-card-title{overflow-wrap:anywhere}
+@media(max-width:800px){
+ .model-premium .home-journey-launch{top:calc(184px + env(safe-area-inset-top));left:14px;right:14px}
+ .model-premium .home-journey-launch button{min-height:44px}
+ .model-premium .model-block-navigation{top:calc(184px + env(safe-area-inset-top))}
+ .architect-plan{top:calc(246px + env(safe-area-inset-top))}
+ .model-block-marker span{font-size:12px}
+ .model-premium .model-layer-switch button{min-width:58px;font-size:13px}
+ .model-premium .model-unit-details{grid-template-columns:1fr 1fr}
+ .model-premium .model-unit-details>div:last-child{grid-column:1/-1}
+ .pano-head-controls{left:auto;right:12px;top:calc(86px + env(safe-area-inset-top))}
+ .pano-head-controls button,.pano-zoom-rail button{width:44px!important;height:44px!important}
+ .unit-tour-page{padding:calc(24px + env(safe-area-inset-top)) 20px calc(32px + env(safe-area-inset-bottom))}
+ .unit-tour-page>a:first-child{display:inline-flex;align-items:center;min-height:44px;font-size:14px}
+ .mobile-menu-panel{max-height:calc(100dvh - 140px);overflow:auto;overscroll-behavior:contain}
+ .mobile-menu-panel a{min-height:44px;display:flex;align-items:center;font-size:16px}
+ .filters input,.filters select,.admin-login-card input,.ai-panel textarea{font-size:16px}
+ .footer{padding-bottom:calc(105px + env(safe-area-inset-bottom))}
+}
+@media(max-height:520px) and (orientation:landscape){
+ .model-premium .home-journey-launch{display:none}
+ .model-premium .model-block-navigation{top:76px;left:14px;right:auto;transform:none;width:min(420px,calc(100% - 28px))}
+ .architect-plan{top:110px}
+ .unit-tour-return{top:12px;left:14px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+@media(max-width:800px){
+ .alt-home .alt-era-heading{left:20px;right:20px;width:auto;max-width:calc(100% - 40px)}
+ .alt-home .alt-era-heading h1{font-size:clamp(30px,9.6vw,72px);line-height:1.08;letter-spacing:-.045em;white-space:normal;overflow-wrap:anywhere}
+ .alt-home .alt-era-heading em{font-size:clamp(32px,10.5vw,62px);line-height:1.05}
+ .alt-home .alt-era-heading>p{font-size:12px;line-height:1.5;letter-spacing:.1em;white-space:normal}
+ .alt-era-menu summary{min-width:64px;min-height:44px;font-size:14px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+ .alt-era-side-action a{font-size:12px;line-height:1.5;letter-spacing:.06em}
+ .ai-concierge{left:12px;bottom:calc(88px + env(safe-area-inset-bottom))}
+ .ai-launcher{min-width:0;width:52px;height:52px;padding:5px;justify-content:center}
+ .ai-launcher>span:last-child{display:none}.ai-launcher>b{left:6px}
+ .ai-panel{bottom:64px;max-height:calc(100dvh - 180px - env(safe-area-inset-bottom))}
+ .ai-message span,.ai-suggestions button{font-size:14px}
+}
+/* Mobile admin drawer: override the older horizontal navigation and compact rail rules. */
+@media(max-width:1050px){
+ .admin-shell .admin-sidebar{position:fixed;z-index:1001;inset:0 auto 0 0;width:min(320px,88vw);height:100dvh;max-height:100dvh;padding:calc(14px + env(safe-area-inset-top)) 14px calc(16px + env(safe-area-inset-bottom));border:0;border-right:1px solid #ffffff1a;border-radius:0;display:flex;flex-direction:column;overflow:auto;overscroll-behavior:contain;transform:translateX(-105%);visibility:hidden;pointer-events:none;transition:transform .2s ease,visibility .2s}
+ .admin-shell .admin-sidebar.open{transform:translateX(0);visibility:visible;pointer-events:auto}
+ .admin-shell .admin-sidebar>*{flex-shrink:0}
+ .admin-shell .admin-sidebar-backdrop.open{position:fixed;inset:0;z-index:1000;width:100%;height:100dvh;margin:0;border:0;padding:0;background:#0009;opacity:1;pointer-events:auto;touch-action:none}
+ .admin-shell .admin-sidebar-head{position:sticky;top:-14px;z-index:3;display:flex;align-items:center;gap:12px;background:#090a0c;padding:8px 0}
+ .admin-shell .admin-logo{flex:1;min-width:0;padding:4px;height:auto}
+ .admin-shell .admin-sidebar-close{display:grid;place-items:center;flex:none;margin:0;width:44px;height:44px;border:1px solid #ffffff30;border-radius:10px;font-size:28px}
+ .admin-shell .admin-sidebar nav{display:flex;flex-direction:column;overflow:visible;gap:5px;margin:10px 0}
+ .admin-shell .admin-sidebar nav button{display:grid;grid-template-columns:34px minmax(0,1fr) auto;min-height:56px;white-space:normal;transform:none}
+ .admin-shell .admin-sidebar nav button>span,.admin-shell .admin-sidebar nav button:hover>span{display:flex;flex-direction:column;gap:4px;position:static}
+ .admin-shell .admin-sidebar nav button>span strong{font-size:15px}
+ .admin-shell .admin-sidebar nav button>span small{font-size:12px;color:#b0b3b8;white-space:normal;line-height:1.4}
+ .admin-shell .admin-sidebar nav i{display:grid;font-size:12px}
+ .admin-shell .admin-sidebar nav button>b{font-size:12px;min-width:22px;height:22px}
+ .admin-shell .admin-system-status{display:none}.admin-shell .admin-user{margin-top:12px}
+ .admin-shell .admin-main{min-width:0;width:100%;margin:0;overflow:clip}
+ .admin-shell .admin-top{position:relative;display:grid;grid-template-columns:1fr;gap:16px;padding:20px 16px 20px 82px;min-height:96px}
+ .admin-shell .admin-menu-toggle{left:16px;top:20px;min-width:52px;min-height:44px;padding:8px!important;font-size:12px}
+ .admin-shell .admin-page-title{min-width:0}.admin-shell .admin-page-title h1{font-size:28px;overflow-wrap:anywhere}
+ .admin-shell .admin-page-title>span{display:block;font-size:14px;line-height:1.5;color:#b0b3b8}
+ .admin-shell .admin-top-actions{grid-column:1/-1;display:flex;flex-wrap:wrap;width:calc(100% + 66px);max-width:none;margin:0 0 0 -66px;overflow:visible;gap:10px;justify-content:flex-start}
+ .admin-shell .admin-top-actions .admin-search{display:flex;flex:1 1 180px;min-width:0;max-width:100%;height:46px}
+ .admin-shell .admin-search input{min-width:0;width:100%;font-size:16px}
+ .admin-shell .admin-top-actions>button{min-height:44px;font-size:13px;white-space:normal}
+ .admin-shell .admin-view{padding:16px 12px 32px}
+ .admin-shell .admin-split,.admin-shell .admin-two,.admin-shell .tour-admin-grid{grid-template-columns:minmax(0,1fr)}
+ .admin-shell .admin-panel,.admin-shell .editor,.admin-shell .admin-split>*{min-width:0;max-width:100%}
+ .admin-shell .editor{position:static;max-height:none}
+ .admin-shell .editor input,.admin-shell .editor select,.admin-shell .editor textarea{font-size:16px;min-width:0;max-width:100%}
+ .admin-shell .admin-command-tabs button{font-size:13px;min-height:44px}
+ .admin-shell .admin-quick-actions strong{font-size:14px}.admin-shell .admin-quick-actions small{font-size:12px}
+ .admin-shell .admin-table{max-width:100%;overflow:auto;overscroll-behavior-x:contain}
+}
+@media(max-width:560px){.admin-shell .admin-welcome{padding:24px 18px}.admin-shell .admin-welcome h2{font-size:36px;line-height:1.1;overflow-wrap:anywhere}.admin-shell .admin-welcome p{font-size:14px}.admin-shell .admin-quick-actions{grid-template-columns:1fr}.admin-shell .admin-quick-actions>button{min-height:80px}.admin-shell .form-row{grid-template-columns:minmax(0,1fr)}}
+.mobile-menu-backdrop{display:none}
+@media(max-width:1050px){
+ header:has(details[open]){z-index:1100!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+ :is(.mobile-menu,.alt-era-menu)[open]>.mobile-menu-backdrop{display:block;position:fixed;inset:0;z-index:0;width:100vw;height:100dvh;border:0;padding:0;background:#110c09a6;touch-action:none}
+ :is(.mobile-menu,.alt-era-menu)[open]>summary{position:relative;z-index:2}
+ :is(.mobile-menu,.alt-era-menu)[open]>.mobile-menu-panel{position:fixed;z-index:3;left:12px;right:12px;top:calc(82px + env(safe-area-inset-top));width:auto;max-height:calc(100dvh - 106px - env(safe-area-inset-top) - env(safe-area-inset-bottom));overflow:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:0;padding:12px;background:#302218;color:#fff8ed;border:1px solid #b69c744d;border-radius:14px;box-shadow:0 18px 50px #0005}
+ :is(.mobile-menu,.alt-era-menu)[open]>.mobile-menu-panel a{display:flex;align-items:center;flex:none;padding:14px 12px;min-height:50px;font-size:16px;line-height:1.4;letter-spacing:.02em;text-transform:none;border-bottom:1px solid #ffffff1f}
+ .mobile-menu-close{display:flex;align-items:center;justify-content:space-between;flex:none;min-height:44px;padding:10px 12px;background:transparent;border:0;color:#d9bd91;font-size:14px}
+ .mobile-menu-close span{font-size:26px}
+ body:has(:is(.mobile-menu,.alt-era-menu)[open]) :is(.floating-contact,.ai-concierge){visibility:hidden;pointer-events:none}
+}
+/* Consistent, readable administration beyond the navigation drawer. */
+.admin-shell .admin-view{font-size:14px;line-height:1.5}
+.admin-shell :is(.editor,.scene-form,.hotspot-form,.media-linker,.model-linker) label{font-size:13px;letter-spacing:.02em;color:#c3c5c9}
+.admin-shell :is(.editor-hint,.unit-edit-note,.model-edit-note,.scene-edit-note,.knowledge-editor-note){font-size:13px;line-height:1.6;color:#adb1b8}
+.admin-shell .panel-head>div>span{font-size:11px;letter-spacing:.1em;color:#bda98e}
+.admin-shell :is(.panel-head button,.panel-head a,.admin-primary,.admin-secondary){font-size:13px;min-height:44px}
+.admin-shell :is(.public-sync-note small,.admin-empty span,.dropzone span){font-size:13px;line-height:1.6}
+.admin-shell :is(.public-sync-note strong,.admin-empty strong,.dropzone strong){font-size:15px}
+.admin-shell .table-row{font-size:14px}.admin-shell .table-head{font-size:12px}
+.admin-shell .table-row small{font-size:12px}.admin-shell .table-row button{min-height:44px;font-size:13px}
+.admin-shell :is(.units-admin select,.lead-status){min-height:44px;font-size:14px!important}
+.admin-shell .metric-grid article>span{font-size:12px;letter-spacing:.03em}.admin-shell .metric-grid article>small{font-size:12px;opacity:.8}
+.admin-shell :is(.legend span,.mini-project span,.media-grid small,.lead-list small){font-size:12px}
+.admin-shell :is(.mini-project strong,.media-grid strong,.lead-list strong){font-size:15px}
+.admin-shell :is(.lead-list a,.lead-list p,.lead-list span){font-size:14px;overflow-wrap:anywhere}
+.admin-shell .checks label{letter-spacing:0}.admin-shell .checks small{font-size:12px;line-height:1.5}
+@media(max-width:1050px){
+ .admin-shell .admin-panel{padding:18px;border-radius:14px}
+ .admin-shell .panel-head{height:auto;flex-wrap:wrap;align-items:flex-start;gap:12px}
+ .admin-shell .panel-head>div{min-width:0}.admin-shell .panel-head strong{font-size:22px;overflow-wrap:anywhere}
+ .admin-shell :is(input:not([type=checkbox]):not([type=radio]),select,textarea){max-width:100%;min-width:0;font-size:16px;min-height:44px}
+ .admin-shell :is(.media-linker,.model-linker,.hotspot-form,.scene-form,.upload-result){display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+ .admin-shell .upload-result code{overflow-wrap:anywhere;white-space:normal}
+ .admin-shell :is(.scene-head-actions,.unit-panel-actions,.inventory-summary){display:flex;flex-wrap:wrap;gap:10px}
+ .admin-shell .inventory-summary span{font-size:12px}
+ .admin-shell .unit-template-rooms{grid-template-columns:minmax(0,1fr)}
+ .admin-shell .unit-template-list{flex-wrap:nowrap;overflow:auto;max-height:none;padding-bottom:8px}
+ .admin-shell .unit-template-list button{flex:0 0 auto;max-width:260px;white-space:normal}
+ .admin-shell .unit-template-units{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .admin-shell .unit-template-units label{min-height:44px;font-size:13px}
+ .admin-shell .unit-tour-admin{padding:18px;margin-bottom:18px}
+ .admin-shell .tour-list{max-height:360px}.admin-shell .tour-group button{min-height:44px;font-size:14px}
+ .admin-shell .model-admin-list>div{display:flex;flex-wrap:wrap;gap:12px;padding:16px 0}
+ .admin-shell .model-admin-list>div>div{flex:1 1 160px;min-width:0}
+ .admin-shell .model-admin-list small{font-size:13px;overflow-wrap:anywhere}
+ .admin-shell .model-admin-list a,.admin-shell .model-admin-list button{min-height:44px;font-size:13px}
+ .admin-shell .lead-list>div{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:20px 0}
+ .admin-shell .lead-list>div>div:nth-of-type(2){grid-column:1/-1}
+ .admin-shell .lead-list>div>select{grid-column:1/-1;width:100%}
+ .admin-shell .knowledge-row{display:flex;flex-wrap:wrap;gap:12px}.admin-shell .knowledge-row>div{min-width:0;flex:1 1 180px}
+ .admin-shell .knowledge-row p{font-size:14px;overflow-wrap:anywhere}
+ .admin-shell .ai-admin-intro{display:flex;flex-wrap:wrap;gap:20px;padding:20px}.admin-shell .ai-admin-intro h2{font-size:32px}
+ .admin-shell .settings-card dl div{flex-wrap:wrap;gap:8px}.admin-shell .settings-card dd{overflow-wrap:anywhere}
+ .admin-shell .admin-notice{left:12px;right:12px;top:12px;transform:none;min-width:0;max-width:none;font-size:14px}
+ body:has(.admin-shell) .ai-concierge{display:none}
+}
+@media(max-width:650px){
+ .admin-shell .admin-table{border:0;background:transparent;max-height:none;overflow:visible}
+ .admin-shell .table-head{display:none}
+ .admin-shell .admin-table .table-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));min-width:0;width:100%;gap:14px;margin:0 0 14px;padding:16px;border:1px solid #30343a;border-radius:12px;background:#15171b}
+ .admin-shell .table-row>span{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:5px;min-width:0;overflow-wrap:anywhere}
+ .admin-shell .table-row>span:first-child{grid-column:1/-1;font-size:17px;flex-direction:row;justify-content:flex-start;align-items:center;flex-wrap:wrap}
+ .admin-shell .table-row>span:first-child small{flex-basis:100%}
+ .admin-shell .table-row>span[data-label]:before{content:attr(data-label);font-size:12px;color:#a5a9b0}
+ .admin-shell .table-row>span:last-child{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;justify-content:flex-start;padding-top:12px;border-top:1px solid #30343a}
+ .admin-shell .table-row>span:last-child>*{flex:1;min-height:44px;display:flex;align-items:center;justify-content:center;font-size:13px}
+ .admin-shell .metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-shell .metric-grid article{padding:16px;min-height:150px}
+ .admin-shell .metric-grid article>i{display:none}
+ .admin-shell .media-grid{grid-template-columns:minmax(0,1fr)}
+ .admin-shell .admin-top-actions>a{display:flex;align-items:center;min-height:44px;font-size:12px}
+}
+.admin-shell .unit-tour-admin h2{font-family:var(--sans);font-size:26px;line-height:1.2;letter-spacing:-.03em;margin-bottom:14px}
+.admin-shell .unit-tour-admin label{display:flex;flex-direction:column;gap:8px;margin:16px 0;font-size:13px;color:#bec2c8}
+.admin-shell .unit-tour-admin :is(input:not([type=checkbox]),select){display:block;width:100%;min-height:46px;padding:11px 12px;border:1px solid #383c42;border-radius:8px;background:#1a1c20;color:#f4f2ee;font-size:16px}
+.admin-shell .unit-template-rooms>div{background:#17191d;border-color:#353940;border-radius:12px}
+.admin-shell .unit-template-rooms small{font-size:12px;color:#aeb2b8}
+.admin-shell .unit-template-rooms input[type=file]{font-size:13px;padding:10px}
+.admin-shell .unit-template-rooms input::file-selector-button{border:0;border-radius:5px;background:#d7b57e;color:#211a13;padding:9px;margin-right:8px}
+.admin-shell .unit-template-units label{flex-direction:row;margin:0}
+.admin-shell .editor{scroll-margin-top:20px}
+/* A dedicated mobile viewport keeps the model clear of navigation and actions. */
+@media(max-width:800px) and (orientation:portrait){
+ .model-premium{height:100dvh;min-height:0}
+ .model-premium .model-viewer-head{padding:8px 12px;height:66px;grid-template-columns:44px minmax(0,1fr) 44px}
+ .model-premium .viewer-brand strong{font-size:20px}.model-premium .viewer-brand small{font-size:10px}
+ .model-premium .model-availability-legend{top:68px;left:12px;right:12px;padding:6px 10px;gap:12px;min-height:30px;font-size:12px;border-radius:8px;max-width:none;width:auto;justify-content:center;flex-wrap:nowrap}
+ .model-premium .model-presentation-switch{top:106px;left:12px;right:auto;padding:3px}
+ .model-premium .model-presentation-switch button{min-height:44px;font-size:13px;padding:0 12px}
+ .model-premium .model-stage,.model-premium .model-image-stage{inset:160px 0 calc(184px + env(safe-area-inset-bottom))}
+ .model-premium .model-viewer-info{left:14px;bottom:calc(135px + env(safe-area-inset-bottom));max-width:calc(100% - 166px)}
+ .model-premium .model-viewer-info h1{font-size:22px;margin:0 0 4px}
+ .model-premium .model-viewer-info p{font-size:12px;line-height:1.35;margin:0;max-height:48px;overflow:auto}
+ .model-premium .model-viewer-tools{left:auto;right:12px;bottom:calc(142px + env(safe-area-inset-bottom));gap:5px}
+ .model-premium .model-viewer-tools button{width:44px;height:44px}
+ .model-premium .model-viewer-tools button:nth-child(3):not(:last-child){display:none}
+ .model-premium .home-journey-launch{top:auto;bottom:calc(78px + env(safe-area-inset-bottom));left:12px;right:12px;gap:8px}
+ .model-premium .home-journey-launch button{font-size:14px;min-height:46px;box-shadow:none}
+ .model-premium .home-journey-launch button:first-child{flex:1}
+ .model-premium .home-journey-launch button:last-child{padding:10px 16px}
+ .model-premium .model-layer-switch{bottom:calc(10px + env(safe-area-inset-bottom));left:10px;right:10px;padding:4px;border-radius:12px}
+ .model-premium .model-layer-switch button{min-width:54px;min-height:48px;font-size:13px;padding:6px;gap:2px}
+ .model-premium .model-layer-switch button small{font-size:11px;height:14px}
+ .model-premium .model-block-navigation{top:auto;bottom:calc(77px + env(safe-area-inset-bottom));max-height:110px}
+ .model-premium .model-unit-card{top:auto;bottom:calc(76px + env(safe-area-inset-bottom));left:10px;right:10px;max-height:55dvh;padding:20px;border-radius:18px;z-index:40;box-shadow:0 -12px 40px #30282022}
+ .model-premium.has-unit-selection .model-viewer-info,.model-premium.has-unit-selection .model-viewer-tools{visibility:hidden}
+ .model-premium .architect-plan{top:160px;bottom:calc(184px + env(safe-area-inset-bottom));left:10px;right:10px}
+ .model-premium .model-floor-notice{top:155px;font-size:13px;padding:8px 12px;max-width:calc(100% - 24px)}
+}
+
+/* Fit the architecture to the clear area between navigation and floor controls. */
+@media (min-width:801px) {
+ .model-premium .model-stage,.model-premium .model-image-stage{inset:120px 16px 148px}
+}
+@media (max-width:800px) and (orientation:landscape) {
+ .model-premium .model-stage,.model-premium .model-image-stage{inset:72px 8px 80px}
+}
+
+/* Light appointment forms must not inherit the dark enquiry field palette. */
+.visit-booking .lead-form label>span,
+.visit-request-dialog .lead-form label>span{color:#554535;font-size:14px;letter-spacing:.02em;line-height:1.5;opacity:1}
+.visit-booking .lead-form .lead-appointment input,
+.visit-booking .lead-form .lead-appointment select,
+.visit-booking .lead-form .lead-unit-choice select,
+.visit-request-dialog .lead-form .lead-appointment input,
+.visit-request-dialog .lead-form .lead-appointment select,
+.visit-request-dialog .lead-form .lead-unit-choice select{color:#30271f;background:#fffdf8;border:1px solid #cbb9a2;padding:12px;min-height:48px;font-size:16px;opacity:1;color-scheme:light;-webkit-text-fill-color:#30271f}
+.visit-booking .lead-form select option,.visit-request-dialog .lead-form select option{background:#fffdf8;color:#30271f}
+.visit-booking .lead-form .lead-appointment select:disabled,
+.visit-request-dialog .lead-form .lead-appointment select:disabled{background:#eee8df;color:#6b5b4c;-webkit-text-fill-color:#6b5b4c;opacity:1}
+.visit-booking input[type=date]::-webkit-datetime-edit,
+.visit-request-dialog input[type=date]::-webkit-datetime-edit{color:#30271f;-webkit-text-fill-color:#30271f}
+.visit-booking input[type=date]::-webkit-calendar-picker-indicator,
+.visit-request-dialog input[type=date]::-webkit-calendar-picker-indicator{opacity:1;filter:none;cursor:pointer}
+/* Match both sides of the appointment section rather than the old contact boundary. */
+.architectural-divider.divider-paper-booking{--divider-from:var(--client-paper,#f8f4ed);--divider-to:#f5f0e8;--divider-bg:#f5f0e8;--divider-line:#80573730}
+.architectural-divider.divider-booking-contact{--divider-from:#f5f0e8;--divider-to:#201511;--divider-bg:#201511;--divider-line:#a7744e45}
+.architectural-divider.divider-location-booking{--divider-from:#17120f;--divider-to:#f5f0e8;--divider-bg:#f5f0e8;--divider-line:#80573730}
+.architectural-divider.divider-booking-footer{--divider-from:#f5f0e8;--divider-to:#0e0c0b;--divider-bg:#0e0c0b;--divider-line:#a7744e45}
+.architectural-divider.compact{opacity:1}
+.architectural-divider>svg{width:calc(100% + 2px);max-width:none;margin-left:-1px;height:calc(100% + 2px)}
+/* Consistent vector icons and responsive navigation. */
+.icon-arrow{display:inline-block;width:20px;height:20px;min-width:20px;flex-shrink:0;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.language-switch a,.alt-lang a{position:relative;display:inline-flex;align-items:center;justify-content:center;min-width:36px;min-height:44px}
+.language-pending{opacity:1!important;cursor:progress}
+.language-pending>span:first-child{border-bottom:2px solid currentColor}
+.language-feedback{position:fixed;z-index:300;top:18px;left:50%;transform:translateX(-50%);padding:10px 18px;border:1px solid #b99a76;border-radius:4px;background:#241b15;color:#fffaf3;font-size:14px;line-height:1.4;letter-spacing:0;text-transform:none;white-space:nowrap;box-shadow:0 4px 18px #0002}
+.route-curtain{display:none!important}
+.architectural-divider{height:clamp(24px,3.5vw,50px);isolation:isolate}
+.architectural-divider .divider-base{stroke:none}
+.architectural-divider>svg{display:block;width:100%;height:100%;margin:0;overflow:hidden}
+.divider-paper-signature{margin-bottom:calc(clamp(24px,3.5vw,50px) * -1)}
+:is(a,button,input,select,textarea,summary):focus-visible{outline:2px solid #a87d4a;outline-offset:4px}
+@media(max-width:800px){
+ .architectural-divider,.architectural-divider.compact{height:24px}
+ .divider-paper-signature{margin-bottom:-24px}
+ .alt-era-nav{padding-left:18px;padding-right:18px;gap:12px}
+ .alt-era-nav-end{min-width:0}
+ .section,.detail-intro,.project-facts,.visit-booking{min-width:0}
+ .lead-form input,.lead-form select,.lead-form textarea{font-size:16px}
+ .detail-actions{flex-wrap:wrap}
+ .detail-actions>*{max-width:100%}
+ .visit-booking-form,.visit-booking-story{min-width:0}
+ .model-topbar a,.model-topbar button,.pano-lux-back{min-height:44px;display:inline-flex;align-items:center;gap:8px}
+ .pano-lux-back{max-width:calc(100vw - 140px)}
+ .pano-lux-back span{white-space:nowrap}
+ .model-unit-card,.home-journey-panel{max-width:calc(100vw - 24px)}
+ .floating-contact{bottom:calc(12px + env(safe-area-inset-bottom))}
+ .button,.header-cta{min-height:44px}
+}
+
+.alt-philosophy>div:last-child span:after{content:none}
+.icon-control{display:inline-block;flex:none;vertical-align:middle;width:20px;height:20px}
+.model-viewer-head>a{display:inline-flex;gap:8px;align-items:center;min-height:44px}
+@media(max-width:800px){
+ .model-viewer-head{padding-left:12px;padding-right:12px;gap:8px}
+ .model-viewer-head>a{font-size:14px;letter-spacing:0;white-space:nowrap}
+ .model-viewer-head .viewer-brand{min-width:0}
+ .model-viewer-head .viewer-brand strong{font-size:14px;max-width:42vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .model-viewer-head .viewer-brand small{font-size:10px;letter-spacing:.08em}
+ .pano-head-controls button>span,.pano-zoom-rail button>span{display:grid;place-items:center}
+ .visit-booking-form{padding:24px 18px}
+ .visit-booking-projects>div{grid-template-columns:1fr}
+ .visit-booking-projects label{min-height:48px}
+ .lead-form .lead-appointment{min-width:0}
+}
+@media(max-width:800px){.model-viewer-head>a>span{display:inline!important}.model-viewer-head>a{width:auto;min-width:80px}.visit-booking{scroll-margin-top:24px}}
+@media(max-width:800px){body:has(.lead-form :is(input,select,textarea):focus) :is(.floating-contact,.ai-concierge){visibility:hidden;pointer-events:none}}
+
+/* Loading failures remain recoverable without leaving the tour. */
+.pano-retry{pointer-events:auto;font-size:14px;letter-spacing:0;text-transform:none;text-align:center;max-width:calc(100% - 32px)}
+.pano-retry button,.pano-detail-notice button{min-height:44px;padding:8px 16px;border:1px solid #d9cbb8;border-radius:6px;background:#f5f0e7;color:#342b20;cursor:pointer;font-size:14px;flex-shrink:0}
+.pano-detail-notice{position:absolute;z-index:15;left:50%;top:90px;transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);display:flex;align-items:center;gap:12px;padding:12px;background:#211b16ed;border:1px solid #d9cbb866;border-radius:8px;color:#fff;font-size:14px;line-height:1.5}
+@media(max-width:600px){.pano-detail-notice{top:120px;flex-direction:column;text-align:center}.unit-room-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Type 1: room photographs lead into the full spherical visit. */
+.unit-room-grid button:has(.unit-room-photo){padding:0 0 24px;overflow:hidden;border-radius:12px;transition:box-shadow .2s,transform .2s}
+.unit-room-photo{display:block;width:100%;height:190px;object-fit:cover;margin-bottom:20px}
+.unit-room-grid button:has(.unit-room-photo)>span,.unit-room-grid button:has(.unit-room-photo)>h3,.unit-room-grid button:has(.unit-room-photo)>small{display:block;margin-left:22px;margin-right:22px}
+.unit-room-grid button:has(.unit-room-photo)>h3{margin-top:12px}
+.unit-room-grid button:has(.unit-room-photo):hover{box-shadow:0 12px 28px #342b201c;transform:translateY(-2px)}
+.unit-room-grid button:focus-visible{outline:3px solid #8c603e;outline-offset:4px}
+.unit-room-grid small{font-size:14px}
+@media(prefers-reduced-motion:reduce){.unit-room-grid button:has(.unit-room-photo){transition:none;transform:none}}
+
+/* Keep the panorama visible: a room label, compact controls and an opt-in room menu. */
+.pano-compact .pano-info-card{left:166px;top:16px;width:max-content;max-width:calc(100% - 350px);display:block;padding:10px 16px;border-radius:24px;box-shadow:none;background:rgba(20,20,18,.76)}
+.pano-compact .pano-info-kicker,.pano-compact .pano-info-card>p{display:none}
+.pano-compact .pano-info-card>strong{display:block;font-size:20px;line-height:24px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pano-compact .pano-lux-back{top:16px;left:16px;min-height:44px}
+.pano-compact .pano-head-controls{top:16px;right:16px;left:auto;display:flex;flex-direction:row;gap:4px;padding:0;background:none;border:0;box-shadow:none}
+.pano-compact .pano-head-controls button{width:44px!important;height:44px!important;border-radius:50%!important}
+.pano-compact .pano-head-controls button small,.pano-compact .pano-head-controls button:before{display:none}
+.pano-compact .pano-instruction{bottom:22px;left:20px;transform:none;max-width:calc(100% - 180px);padding:8px 12px;font-size:12px;white-space:normal;pointer-events:none}
+.pano-compact .pano-scene-panel{left:16px;right:16px;bottom:16px;padding:12px;border-radius:14px;max-height:40vh}
+.pano-compact .pano-scene-panel:not(.open){transform:translateY(calc(100% + 16px))}
+.pano-compact .pano-scene-toggle{top:-52px;right:0;height:44px;min-width:106px;border-radius:22px;font-size:14px;letter-spacing:0;text-transform:none}
+.pano-compact .pano-scene-tabs,.pano-compact .pano-progress{display:none}
+.pano-compact .pano-scene-list>button{min-width:160px;min-height:52px;display:flex;align-items:center;padding:12px}
+.pano-compact .pano-scene-list>button>span,.pano-compact .pano-scene-list small{display:none}
+.pano-compact .pano-scene-list strong{font-size:14px}
+.pano-compact .pano-shell:has(.pano-scene-panel.open) .pano-instruction{display:none}
+.pano-compact .pano-showcase-footer{display:none}
+.unit-tour-overlay .pano-compact{padding:0;background:#17130e}
+.unit-tour-overlay .pano-compact .pano-showcase{width:100%;padding:0;border:0;border-radius:0}
+.unit-tour-overlay .pano-compact .pano-shell{height:100dvh;min-height:0;border-radius:0}
+.unit-tour-overlay:has(.pano-compact)>.unit-tour-return{display:none}
+@media(max-width:600px){
+ .pano-compact .pano-info-card{left:16px;top:70px;max-width:calc(100% - 32px);padding:7px 12px}
+ .pano-compact .pano-info-card>strong{font-size:18px;line-height:24px}
+ .pano-compact .pano-head-controls{top:16px;right:12px}
+ .pano-compact .pano-instruction{display:none}
+}
+.pano-compact .pano-head-controls button{background:rgba(20,20,18,.76)!important}
+.interior-tour{position:relative;width:100%;height:100dvh;background:#d5d2c9;color:#fff}.interior-canvas{position:absolute;inset:0}.interior-canvas canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}.interior-tour header{position:absolute;top:max(16px,env(safe-area-inset-top));left:16px;right:16px;display:flex;align-items:center;gap:10px;pointer-events:none}.interior-tour header button,.interior-tour header span,.interior-tour nav button{background:#24211dd9;color:#fff;padding:12px 16px;border:1px solid #d4b88b55;border-radius:24px;font-size:14px;pointer-events:auto}.interior-tour header button:last-child{margin-left:auto}.interior-tour nav{position:absolute;bottom:max(16px,env(safe-area-inset-bottom));left:16px;right:16px;display:flex;gap:8px;overflow-x:auto;padding:5px 0}.interior-tour nav button{flex-shrink:0;min-height:44px}.interior-tour nav button[aria-pressed=true]{background:#c9a36d;color:#221b12}.interior-note{position:absolute;top:76px;left:18px;padding:7px 12px;border-radius:16px;background:#24211dbd;font-size:12px;pointer-events:none}.interior-error{position:absolute;inset:30% 10%;padding:30px;background:#28231d;color:#fff}.interior-tour button:focus-visible{outline:3px solid #d3ab75;outline-offset:3px}@media(max-width:600px){.interior-tour header{gap:6px;left:10px;right:10px}.interior-tour header button,.interior-tour header span{padding:10px 12px}.interior-tour header span{max-width:42%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
+
+/* Keep 360 controls clear of phone cutouts and keyboard focus inside the view. */
+.pano-compact .pano-lux-back{top:calc(16px + env(safe-area-inset-top));left:calc(16px + env(safe-area-inset-left))}
+.pano-compact .pano-head-controls{top:calc(16px + env(safe-area-inset-top));right:calc(16px + env(safe-area-inset-right))}
+.pano-compact .pano-info-card{top:calc(16px + env(safe-area-inset-top));max-width:calc(100% - 350px - env(safe-area-inset-right))}
+.pano-compact .pano-scene-panel{bottom:calc(16px + env(safe-area-inset-bottom));left:calc(16px + env(safe-area-inset-left));right:calc(16px + env(safe-area-inset-right))}
+.pano-compact .pano-scene-panel:not(.open){transform:translateY(calc(100% + 16px))}
+.pano-compact .pano-scene-content{min-width:0}
+.pano-compact button:focus-visible,.pano-compact a:focus-visible,.pano-compact canvas:focus-visible{outline:2px solid #e3c691;outline-offset:3px}
+@media(max-width:600px){
+ .pano-compact .pano-info-card{top:calc(70px + env(safe-area-inset-top));left:calc(16px + env(safe-area-inset-left));max-width:calc(100% - 32px - env(safe-area-inset-left) - env(safe-area-inset-right))}
+ .pano-compact .pano-zoom-rail{right:calc(12px + env(safe-area-inset-right))}
+}
+
+/* Realistic interior photographs: retain the image geometry. */
+.interior-note{max-width:800px;color:#796b5b;font-size:14px;line-height:1.7;margin-top:20px}
+.interior-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.interior-grid .unit-room-photo{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.interior-grid small{display:flex!important;align-items:center;justify-content:space-between;gap:12px}
+.interior-grid small svg{width:20px;height:20px}
+.interior-dialog{position:fixed;inset:0;width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;padding:0;border:0;background:#171614;color:#f8f3eb;overflow:hidden}
+.interior-dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.interior-dialog::backdrop{background:#171614}
+.interior-dialog header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px max(20px,env(safe-area-inset-right)) 16px max(20px,env(safe-area-inset-left));border-bottom:1px solid #ffffff20}
+.interior-dialog header span{font-size:12px;color:#c5b8a7;letter-spacing:.04em}
+.interior-dialog header h2{font:26px Georgia,serif;margin:4px 0 0;color:inherit}
+.interior-tools{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.interior-dialog button{color:inherit;background:transparent;border:1px solid #ffffff30;border-radius:6px;min-width:44px;min-height:44px;cursor:pointer}
+.interior-tools button{padding:10px 14px;font-size:14px;display:flex;align-items:center;justify-content:center}
+.interior-dialog button:focus-visible{outline:2px solid #dfbf8b;outline-offset:3px}
+.interior-stage{min-height:0;overflow:auto;display:flex;align-items:center;justify-content:center;padding:12px}
+.interior-stage>img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;cursor:zoom-in}
+.interior-stage.is-zoomed{display:block}
+.interior-stage.is-zoomed>img{max-width:none;max-height:none;width:max(150%,1200px);height:auto;cursor:zoom-out}
+.interior-dialog footer{display:flex;align-items:center;gap:12px;padding:12px 20px max(12px,env(safe-area-inset-bottom));border-top:1px solid #ffffff20}
+.interior-dialog nav{display:flex;gap:10px;overflow-x:auto;flex:1;min-width:0;padding:3px;scrollbar-width:thin}
+.interior-dialog nav button{display:flex;align-items:center;gap:10px;padding:5px 12px 5px 5px;white-space:nowrap;font-size:14px}
+.interior-dialog nav button[aria-current=true]{border-color:#d7b582;background:#30291f}
+.interior-dialog nav img{width:60px;height:42px;object-fit:cover;border-radius:3px}
+.interior-step{display:grid;place-items:center;flex-shrink:0}
+.interior-step svg{width:20px;height:20px}
+@media(max-width:640px){.interior-grid{grid-template-columns:1fr;gap:18px}.interior-dialog header{padding:12px}.interior-dialog header h2{font-size:22px}.interior-dialog header span{font-size:12px}.interior-tools{gap:6px}.interior-tools button{padding:8px}.interior-dialog footer{padding:10px 8px max(10px,env(safe-area-inset-bottom));gap:6px}.interior-dialog nav img{display:none}.interior-dialog nav button{padding:10px 12px}.interior-stage{padding:0}}
+.private-pool-feature{font-size:14px!important;line-height:1.5;color:#315c65!important;background:#e8f1ef;border:1px solid #b8d1cc;border-radius:6px;padding:10px 14px;margin:14px 0!important}
+
+/* A visible Gyro label and active state also apply inside unit dialogs. */
+.pano-compact .pano-head-controls .pano-gyro-button{width:66px!important;height:52px!important;border-radius:16px!important}
+.pano-compact .pano-head-controls .pano-gyro-button small{display:block!important;font-size:12px!important;letter-spacing:0}
+.pano-compact .pano-head-controls .pano-gyro-button[aria-pressed=true]{background:#26785e!important;color:#fff!important}
+@media(max-width:600px){.pano-compact .pano-info-card{top:calc(82px + env(safe-area-inset-top))}.unit-room-grid{grid-template-columns:1fr}}
+
+/* Clear, touch-friendly navigation in both architectural models. */
+.model-viewer-head .model-home-link{justify-self:center;text-transform:none;letter-spacing:normal;text-decoration:none;min-width:0;min-height:48px;padding:4px 10px;border-radius:12px;cursor:pointer;transition:background .15s ease,transform .15s ease}
+.model-viewer-head .model-home-link>span{display:flex!important;flex-direction:column;gap:4px}
+.model-viewer-head .model-home-link:hover{background:rgba(158,118,76,.12)}
+.model-viewer-head .model-home-link:active{transform:scale(.96);background:rgba(158,118,76,.23)}
+.model-viewer-head .model-back-link{justify-self:start;justify-content:center;gap:8px;min-width:100px;min-height:46px;padding:10px 14px;border:1px solid var(--studio-line,#ffffff55);border-radius:25px;background:var(--studio-panel,#29231f);color:var(--studio-ink,#fff);font-size:13px;letter-spacing:0;text-transform:none;box-shadow:0 3px 12px #00000012;transition:background .15s ease,transform .15s ease}
+.model-viewer-head .model-back-link:hover{background:#9f7951;color:#fff}
+.model-viewer-head .model-back-link:active,.model-viewer-head .model-back-link[data-pending]{background:#775435;color:#fff;transform:scale(.96)}
+.model-viewer-head :is(.model-back-link,.model-home-link):focus-visible{outline:2px solid #b38a5f;outline-offset:4px}
+.back-link-spinner{display:inline-block;width:16px;height:16px;flex:0 0 16px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:backLinkSpin .65s linear infinite}
+@keyframes backLinkSpin{to{transform:rotate(360deg)}}
+@media(max-width:800px){.model-viewer-shell .model-viewer-head{grid-template-columns:100px minmax(0,1fr) 44px;gap:6px}.model-viewer-head .model-back-link{padding:9px 10px;min-width:100px}.model-viewer-head .model-home-link{padding:4px;gap:6px!important;width:auto}.model-viewer-head .model-home-link>img{width:24px;height:24px}.model-viewer-head .model-home-link strong{max-width:100%;font-size:13px}.model-viewer-head .model-home-link small{font-size:8px;letter-spacing:.02em}.model-viewer-head .model-home-link>span{min-width:0}.model-viewer-head>button{grid-column:3;grid-row:1}}
+@media(prefers-reduced-motion:reduce){.model-viewer-head :is(.model-back-link,.model-home-link){transition:none}.back-link-spinner{animation:none}}
+
+/* Readable gallery titles, integrated into the photo instead of a pale box. */
+.gallery-grid>figure>figcaption{left:0;right:0;bottom:0;z-index:1;margin:0;padding:48px 20px 20px;background:linear-gradient(180deg,transparent 0%,rgba(16,13,10,.76) 65%,rgba(16,13,10,.9) 100%);color:#fff;font-size:14px;font-weight:500;line-height:1.5;letter-spacing:.02em;text-transform:none;text-shadow:0 1px 3px #0008;overflow-wrap:anywhere;pointer-events:none}
+.gallery-grid>figure>figcaption:empty{display:none}
+.project-lightbox .lightbox-photo figcaption{color:#fff;font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+@media(max-width:640px){.gallery-grid>figure>figcaption{padding:40px 16px 16px;font-size:14px}}
+
+/* Consistent expand icon, independent of device fonts and emoji rendering. */
+.gallery-open .gallery-enlarge{top:16px;right:16px;z-index:2;width:44px;height:44px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.65);border-radius:12px;background:rgba(24,19,15,.84);color:#fff;box-shadow:0 3px 14px rgba(0,0,0,.2);pointer-events:none;transition:background .18s ease,transform .18s ease}
+.gallery-enlarge svg{display:block;width:21px;height:21px}
+.gallery-open:hover .gallery-enlarge,.gallery-open:focus-visible .gallery-enlarge{background:#775435;transform:scale(1.06)}
+.gallery-open:active .gallery-enlarge{transform:scale(.94)}
+@media(prefers-reduced-motion:reduce){.gallery-open .gallery-enlarge{transition:none}}
+
+.privacy-page{max-width:960px;margin-inline:auto;padding-top:96px;padding-bottom:96px;overflow-wrap:anywhere}
+.privacy-page h1{font-size:clamp(2.25rem,6vw,4.5rem);line-height:1.1;margin-bottom:24px}
+.privacy-page .privacy-intro{font-size:1.25rem}
+.privacy-page section{margin-top:40px}
+.privacy-page h2{font-size:1.5rem;line-height:1.3;margin-bottom:16px}
+.privacy-page p,.privacy-page a{font-size:1rem;line-height:1.8}
+.privacy-page a{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:640px){.privacy-page{padding-top:56px;padding-bottom:64px}}
+
+/* Keep mobile controls usable with a finger and show immediate press feedback. */
+@media(max-width:800px){
+ .model-premium .model-unit-card>small,.model-premium .model-unit-card>strong{padding-right:34px;overflow-wrap:anywhere;}
+ .model-premium .model-selection-actions{flex-wrap:wrap;}
+ .model-premium .model-selection-actions>*{min-width:0;}
+ .model-premium .model-unit-card>button:active,.model-premium .model-viewer-tools button:active,.model-premium .model-block-navigation button:active{background:#e6dccb;transform:scale(.96);}
+ .model-premium .model-presentation-switch button{min-height:44px;touch-action:manipulation;}
+}
+.unit-lift-access{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:24px 0;padding:24px;border:1px solid #c7b08c;border-radius:12px;background:#fffaf3;color:#342b20}
+.unit-lift-access h2{margin:0 0 10px;font:26px Georgia,serif}
+.unit-lift-access p{margin:0;max-width:600px;line-height:1.6;font-size:15px}
+.unit-lift-buttons{display:flex;gap:10px;flex-wrap:wrap;flex-shrink:0}
+.unit-lift-buttons button{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 18px;border:1px solid #594632;border-radius:8px;background:#342b20;color:#fffaf3;font-size:14px;cursor:pointer;transition:background .15s,transform .15s}
+.unit-lift-buttons button:hover{background:#594632}
+.unit-lift-buttons button:active{background:#7c6041;transform:scale(.97)}
+.unit-lift-buttons button:focus-visible{outline:3px solid #8c603e;outline-offset:4px}
+@media(max-width:900px){.unit-lift-access{align-items:stretch;flex-direction:column}.unit-lift-buttons button{flex:1}}
+@media(max-width:480px){.unit-lift-access{padding:18px;gap:18px}.unit-lift-buttons{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){.unit-lift-buttons button{transition:none;transform:none}}
+
+/* General Targa tour fills the browser viewport, including large desktops. */
+.pano-page.pano-viewport{position:fixed;inset:0;width:100%;height:100vh;height:100dvh;min-height:0;padding:0;overflow:hidden;background:#0d0f0e}
+.pano-viewport .pano-showcase{width:100%;max-width:none;height:100%;margin:0;padding:0;border:0;border-radius:0;box-shadow:none}
+.pano-page.pano-viewport .pano-shell{width:100%;height:100%;min-height:0;max-height:none;border-radius:0}
