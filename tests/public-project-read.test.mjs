@@ -27,8 +27,16 @@ test('temporary data errors retry; persistent failures must never masquerade as 
  f.fail(3);await assert.rejects(f.api.getProjectBySlug('targa-island'),/Failed query/);
 });
 
+test('reserved and sold homes never expose their price publicly; admin keeps it',async()=>{
+ const f=fixture();f.sql.exec("INSERT INTO units(id,project_id,unit_number,price,status) VALUES(1,1,'S-1',900000,'SOLD'),(2,1,'R-1',800000,'RESERVED'),(3,1,'A-1',700000,'AVAILABLE')");
+ const prices=list=>Object.fromEntries(list.map(u=>[u.unitNumber,u.price]));
+ assert.deepEqual(prices((await f.api.getProjectBySlug('targa-island')).units),{'A-1':700000,'R-1':0,'S-1':0});
+ assert.deepEqual(prices((await f.api.getProjectBySlug('targa-island',true)).units),{'A-1':700000,'R-1':800000,'S-1':900000});
+ f.sql.close();
+});
+
 test('Palm Resort supports request pricing and subsequently published numeric prices',async()=>{
- const f=fixture();f.sql.exec("UPDATE projects SET slug='miraya',starting_price=698500; INSERT INTO units(id,project_id,unit_number,price) VALUES(1,1,'A1-A01',850000)");
+ const f=fixture();f.sql.exec("UPDATE projects SET slug='miraya',starting_price=698500; INSERT INTO units(id,project_id,unit_number,price,status) VALUES(1,1,'A1-A01',850000,'AVAILABLE')");
  const project=await f.api.getProjectBySlug('miraya');assert.equal(project.startingPrice,698500);assert.equal(project.units[0].price,850000);
  const model=await f.api.getModelByProjectSlug('miraya');assert.equal(model.units[0].price,850000);
  const admin=await f.api.getProjectBySlug('miraya',true);assert.equal(admin.startingPrice,698500);assert.equal(admin.units[0].price,850000);
