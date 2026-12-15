@@ -1,0 +1,55 @@
+/* One colour per availability, everywhere on the site:
+   Disponible = green, Réservé = orange, Vendu = red (same values as the Le Quai 57 3D model). */
+:root {
+  --status-available: #2e9d5b;
+  --status-reserved: #e8892b;
+  --status-sold: #d3423a;
+  --status-available-tint: #e3f3e9;
+  --status-reserved-tint: #fdeedd;
+  --status-sold-tint: #fbe5e3;
+}
+
+/* 3D viewers */
+.vx { --vx-ok: var(--status-available); --vx-hold: var(--status-reserved); --vx-sold: var(--status-sold); }
+
+/* Dots: unit lists, hover cards, legends, summaries */
+.unit-finder-summary .available, .unit-status.available i, .unit-tile.available i, .unit-hover-status.available i,
+.model-availability-legend .available i { background: var(--status-available) !important; }
+.unit-finder-summary .reserved, .unit-status.reserved i, .unit-tile.reserved i, .unit-hover-status.reserved i,
+.model-availability-legend .reserved i { background: var(--status-reserved) !important; }
+.unit-finder-summary .sold, .unit-status.sold i, .unit-tile.sold i, .unit-hover-status.sold i,
+.model-availability-legend .sold i { background: var(--status-sold) !important; }
+
+/* Status labels */
+.unit-status.available, .unit-hover-status.available { color: var(--status-available) !important; }
+.unit-status.reserved, .unit-hover-status.reserved { color: var(--status-reserved) !important; }
+.unit-status.sold, .unit-hover-status.sold { color: var(--status-sold) !important; }
+
+/* Sold tiles stay readable: the red dot must be seen */
+.unit-tile.sold { opacity: .82 !important; }
+.unit-tile.reserved { box-shadow: inset 3px 0 0 var(--status-reserved); }
+.unit-tile.sold { box-shadow: inset 3px 0 0 var(--status-sold); }
+
+/* Pills */
+.home-status.available { background: var(--status-available-tint) !important; color: #1f7443 !important; }
+.home-status.reserved { background: var(--status-reserved-tint) !important; color: #a95a10 !important; }
+.home-status.sold { background: var(--status-sold-tint) !important; color: #b0302a !important; }
+
+/* 3D markers (Targa / Palm). Palm keeps its price-category colour on available homes (inline style). */
+.model-unit-marker.available { --availability: var(--status-available); }
+.model-unit-marker.reserved, .model-premium .model-unit-marker.reserved { --availability: var(--status-reserved) !important; }
+.model-unit-marker.sold, .model-premium .model-unit-marker.sold { --availability: var(--status-sold) !important; }
+.model-unit-marker.reserved:not(.model-eye-marker) { background: var(--status-reserved) !important; border-color: #f6c08a !important; }
+.model-unit-marker.sold:not(.model-eye-marker) { background: var(--status-sold) !important; border-color: #f0a19b !important; }
+.model-block-navigation > div button.reserved { color: var(--status-reserved) !important; border-color: color-mix(in srgb, var(--status-reserved) 45%, transparent) !important; }
+.model-block-navigation > div button.sold { color: var(--status-sold) !important; border-color: color-mix(in srgb, var(--status-sold) 45%, transparent) !important; }
+.plan-unit-pin.reserved { background: var(--status-reserved) !important; }
+.plan-unit-pin.sold { background: var(--status-sold) !important; }
+
+/* Admin */
+.status-select.available, .units-admin .status-select.available, .editor .status-select.available { border-color: var(--status-available) !important; background: var(--status-available-tint) !important; color: #1f7443 !important; }
+.status-select.reserved, .units-admin .status-select.reserved, .editor .status-select.reserved { border-color: var(--status-reserved) !important; background: var(--status-reserved-tint) !important; color: #a95a10 !important; }
+.status-select.sold, .units-admin .status-select.sold, .editor .status-select.sold { border-color: var(--status-sold) !important; background: var(--status-sold-tint) !important; color: #b0302a !important; }
+.model-mapper-summary .available { background: var(--status-available) !important; }
+.model-mapper-summary .reserved { background: var(--status-reserved) !important; }
+.model-mapper-summary .sold { background: var(--status-sold) !important; }

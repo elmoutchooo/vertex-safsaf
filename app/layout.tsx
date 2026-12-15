@@ -28,6 +28,7 @@ import "./miraya-exterior.css";
 import "./navigation-feedback.css";
 import "./signature.css";
 import "./viewer.css";
+import "./status-colors.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_ORIGIN),
