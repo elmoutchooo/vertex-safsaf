@@ -25,5 +25,10 @@
   },
   "vars": {
     "ALTARYS_SITE_ORIGIN": "http://localhost:5173"
+  },
+  "triggers": {
+    "crons": [
+      "*/10 * * * *"
+    ]
   }
 }

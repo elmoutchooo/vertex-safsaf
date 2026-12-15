@@ -1,5 +1,6 @@
 import { ensureExcelPrices } from "../lib/ensure-excel-prices";
 import { ensureResortBrand } from "../lib/ensure-resort-brand";
+import { scheduleQuai57Sync, syncQuai57 } from "../lib/sync-quai57";
 /** Cloudflare Worker entry point for the vinext-starter template. */
 import { handleImageOptimization, DEFAULT_DEVICE_SIZES, DEFAULT_IMAGE_SIZES } from "vinext/server/image-optimization";
 import handler from "vinext/server/app-router-entry";
@@ -44,7 +45,13 @@ const worker = {
 
     await ensureResortBrand(env.DB);
     await ensureExcelPrices(env.DB);
+    scheduleQuai57Sync(env.DB, promise => ctx.waitUntil(promise));
     return handler.fetch(request, env, ctx);
+  },
+
+  /** Cron trigger (wrangler "triggers.crons"): Le Quai 57 availability and prices. */
+  async scheduled(_event: unknown, env: Env, ctx: ExecutionContext): Promise<void> {
+    ctx.waitUntil(syncQuai57(env.DB).then(result => console.log(`Le Quai 57 sync: ${result.changed}/${result.checked} updated`)));
   },
 };
 
