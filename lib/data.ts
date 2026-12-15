@@ -76,7 +76,8 @@ async function loadProjectBySlug(slug: string, includeDraft = false, attempt = 0
       db.select({ id: amenities.id, name: amenities.name, icon: amenities.icon }).from(projectAmenities).innerJoin(amenities, eq(projectAmenities.amenityId, amenities.id)).where(eq(projectAmenities.projectId, project.id)),
       db.select().from(tours).where(and(eq(tours.projectId, project.id), includeDraft ? eq(tours.projectId, project.id) : and(eq(tours.published, true), sql`exists (select 1 from scenes_360 where tour_id = ${tours.id})`))).limit(1),
     ]);
-    return { ...project, startingPrice: project.startingPrice, units: unitRows, media: mediaRows, amenities: amenityRows, tour: tourRows[0] ?? null };
+    // Reserved and sold homes never expose their price publicly.
+    return { ...project, startingPrice: project.startingPrice, units: includeDraft ? unitRows : unitRows.map(publicUnitPrice), media: mediaRows, amenities: amenityRows, tour: tourRows[0] ?? null };
   } catch (error) {
     if (attempt === 0) return loadProjectBySlug(slug, includeDraft, 1);
     console.error("Public project read failed", slug, error);
@@ -102,7 +103,7 @@ export const getModelByProjectSlug = cache(async (slug: string) => {
   db.select({ id: units.id, unitNumber: units.unitNumber, type: units.type, floor: units.floor, surface: units.surface, price: units.price, status: units.status, modelNode: units.modelNode, floorPlan: units.floorPlan, tourUrl: units.tourUrl }).from(units).where(eq(units.projectId, row.project.id)).orderBy(asc(units.unitNumber)),
   db.select({ id: tours.id }).from(tours).innerJoin(scenes, eq(scenes.tourId, tours.id)).where(and(eq(tours.projectId, row.project.id), eq(tours.published, true))).orderBy(asc(tours.id)).limit(1),
   ]);
-  return writePublicCache(`model:${slug}`, { ...row.project, model: row.model, units: unitRows, hasTour: Boolean(tourRows[0]) });
+  return writePublicCache(`model:${slug}`, { ...row.project, model: row.model, units: unitRows.map(publicUnitPrice), hasTour: Boolean(tourRows[0]) });
 });
 
 export async function getTourByProjectSlug(slug: string) {
@@ -135,4 +136,9 @@ export async function getAdminSnapshot() {
     db.select().from(unitTourTemplates),
   ]);
   return { projects: projectRows, units: unitRows, tours: tourRows, scenes: sceneRows, hotspots: hotspotRows, media: mediaRows, leads: leadRows, knowledge: knowledgeRows, unitTourTemplates: templateRows };
+}
+
+/** Public pages only show the price of available homes. */
+export function publicUnitPrice<T extends { price: number; status: string }>(unit: T): T {
+  return unit.status === "AVAILABLE" ? unit : { ...unit, price: 0 };
 }
