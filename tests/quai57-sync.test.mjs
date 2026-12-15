@@ -29,6 +29,16 @@ test('Le Quai 57 sync applies reserved/sold status and new prices, only to that 
  assert.deepEqual(await syncQuai57(f.db,fetcher(feed({3:{statut:'reserve'},7:{statut:'vendu'},9:{prix:900_000}}))),{checked:57,changed:0});
 });
 
+test('sold and reserved lots without a price keep the known price; starting price uses available lots',async()=>{
+ const f=fixture();
+ const result=await syncQuai57(f.db,fetcher(feed({1:{statut:'vendu',prix:undefined},2:{statut:'reserve',prix:null}})));
+ assert.deepEqual(result,{checked:57,changed:2});
+ const row=n=>({...f.sql.prepare("SELECT status,price FROM units WHERE project_id=4 AND unit_number=?").get(n)});
+ assert.deepEqual(row('LQ-01'),{status:'SOLD',price:1_000_001});
+ assert.deepEqual(row('LQ-02'),{status:'RESERVED',price:1_000_002});
+ assert.equal(f.sql.prepare("SELECT starting_price FROM projects WHERE id=4").get().starting_price,1_000_003);
+});
+
 test('Le Quai 57 sync refuses a doubtful feed and writes nothing',async()=>{
  const f=fixture();
  for(const bad of [[], feed({5:{statut:'???'}}), feed({5:{prix:0}}), feed({5:{n:4}})]) assert.throws(()=>parseQuai57Feed(bad));
