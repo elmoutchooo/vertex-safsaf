@@ -286,3 +286,50 @@
   .adm-login-photo { order: -1; }
   .adm-login-body { padding: 36px 0 44px; }
 }
+
+/* ---------- Leads ---------- */
+.admin-shell.admin-shell .lead-list > .lead-card { border: 1px solid var(--sx-line) !important; border-left: 3px solid var(--sx-clay) !important; background: var(--sx-paper) !important; }
+.admin-shell.admin-shell .lead-card[data-status=CONTACTED] { border-left-color: var(--status-reserved) !important; }
+.admin-shell.admin-shell .lead-card[data-status=QUALIFIED] { border-left-color: var(--status-available) !important; }
+.admin-shell.admin-shell .lead-card[data-status=CLOSED] { border-left-color: var(--sx-stone) !important; }
+.admin-shell.admin-shell .lead-card > .lead-avatar { border: 0 !important; background: var(--sx-ink) !important; color: var(--sx-bone) !important; font-family: var(--sx-serif) !important; font-weight: 400 !important; }
+.admin-shell.admin-shell .lead-card strong { color: var(--sx-ink) !important; }
+.admin-shell.admin-shell .lead-card > div:first-of-type a { color: var(--sx-ink) !important; text-decoration-color: var(--sx-stone) !important; }
+.admin-shell.admin-shell .lead-card > div:first-of-type a:hover { color: var(--sx-clay) !important; text-decoration-color: var(--sx-clay) !important; }
+.admin-shell.admin-shell .lead-card > div:nth-of-type(2) { border-color: var(--sx-line) !important; }
+.admin-shell.admin-shell .lead-card > div:nth-of-type(2) > span { color: var(--sx-clay) !important; font: 600 12px/1.3 var(--sx-sans) !important; letter-spacing: .1em !important; text-transform: uppercase !important; }
+.admin-shell.admin-shell .lead-card > div:nth-of-type(2) > p, .admin-shell.admin-shell .lead-list p { color: var(--sx-text) !important; }
+.admin-shell.admin-shell .lead-card > small, .admin-shell.admin-shell .lead-list small { color: var(--sx-mute) !important; }
+.admin-shell.admin-shell .lead-new-count { padding: 6px 10px !important; border: 1px solid var(--sx-clay) !important; background: transparent !important; color: var(--sx-clay) !important; font-size: 11px !important; }
+
+.admin-shell.admin-shell .admin-main select.lead-status { font: 600 13px/1 var(--sx-sans) !important; }
+.admin-shell.admin-shell .admin-main select.lead-status.new { border-color: var(--sx-clay) !important; background-color: #f6e9e2 !important; color: var(--sx-clay) !important; }
+.admin-shell.admin-shell .admin-main select.lead-status.contacted { border-color: var(--status-reserved) !important; background-color: var(--status-reserved-tint) !important; color: #a95a10 !important; }
+.admin-shell.admin-shell .admin-main select.lead-status.qualified { border-color: var(--status-available) !important; background-color: var(--status-available-tint) !important; color: #1f7443 !important; }
+.admin-shell.admin-shell .admin-main select.lead-status.closed { border-color: var(--sx-stone) !important; background-color: var(--sx-sand) !important; color: var(--sx-text) !important; }
+.admin-shell.admin-shell .admin-main select option { background: #fff !important; color: var(--sx-ink) !important; }
+
+.admin-shell.admin-shell .lead-visit-panel { padding: 18px !important; border: 1px solid var(--sx-line) !important; background: var(--sx-bone) !important; }
+.admin-shell.admin-shell .lead-visit-panel[data-visit-status=CONFIRMED] { border-color: var(--status-available) !important; background: var(--status-available-tint) !important; }
+.admin-shell.admin-shell .lead-visit-panel[data-visit-status=REJECTED] { border-color: var(--status-sold) !important; background: var(--status-sold-tint) !important; }
+.admin-shell.admin-shell .lead-visit-panel > strong { color: var(--sx-ink) !important; font: 400 20px/1.3 var(--sx-serif) !important; }
+.admin-shell.admin-shell .lead-visit-panel > p { color: var(--sx-text) !important; }
+.admin-shell.admin-shell .lead-card button:is(.lead-accept, .lead-confirm) { border: 1px solid var(--status-available) !important; background: var(--status-available) !important; color: #fff !important; }
+.admin-shell.admin-shell .lead-card button:is(.lead-accept, .lead-confirm):hover { border-color: #237a47 !important; background: #237a47 !important; }
+.admin-shell.admin-shell .lead-card button.lead-reject { border: 1px solid var(--status-sold) !important; background: transparent !important; color: var(--status-sold) !important; }
+.admin-shell.admin-shell .lead-card button.lead-reject:hover { background: var(--status-sold) !important; color: #fff !important; }
+.admin-shell.admin-shell .lead-card button:disabled { opacity: .5 !important; }
+
+/* ---------- Media, dashboard and knowledge leftovers ---------- */
+.admin-shell.admin-shell .media-grid > div { border: 1px solid var(--sx-line) !important; background: var(--sx-paper) !important; color: var(--sx-ink) !important; }
+.admin-shell.admin-shell .media-grid > div:hover { border-color: var(--sx-stone) !important; }
+.admin-shell.admin-shell .media-grid strong { color: var(--sx-ink) !important; }
+.admin-shell.admin-shell .media-grid small, .admin-shell.admin-shell .media-grid p { color: var(--sx-mute) !important; }
+.admin-shell.admin-shell .media-preview span { background: rgba(26, 23, 20, .72) !important; color: #fff !important; }
+.admin-shell.admin-shell .panel-head > small { padding: 6px 10px !important; border: 1px solid var(--status-available) !important; background: var(--status-available-tint) !important; color: #1f7443 !important; font: 600 10px/1 var(--sx-sans) !important; letter-spacing: .1em !important; }
+.admin-shell.admin-shell .mini-project > div span, .admin-shell.admin-shell .mini-project small { color: var(--sx-mute) !important; }
+.admin-shell.admin-shell .knowledge-editor-note :is(span, p, small) { color: var(--sx-text) !important; }
+.admin-shell.admin-shell .knowledge-editor-note { border: 1px solid var(--sx-line) !important; background: var(--sx-bone) !important; }
+.admin-shell.admin-shell .media-grid strong { overflow-wrap: anywhere !important; }
+.admin-shell.admin-shell .media-grid > div button { color: var(--status-sold) !important; }
+.admin-shell.admin-shell .media-grid > div button:hover { border-color: var(--status-sold) !important; background: var(--status-sold-tint) !important; }
