@@ -1428,7 +1428,7 @@ export function ModelViewer({ projectSlug = "targa-island", url, title, projectN
         <small>{fr ? "Découvrir l’intérieur" : "Explore the interior"}</small>
         <a href={`${backHref.split("?")[0]}/units/${encodeURIComponent(selectedUnit.unitNumber)}/360?lang=${lang}`}>{fr ? "Entrer dans le bien · 360°" : "Step inside · 360°"} <DirectionIcon direction="up-right"/></a>
       </section>
-      {tourHref ? <Link href={tourHref} prefetch={false}>360° · {fr ? "Visite du projet" : "Project tour"} <DirectionIcon direction="up-right"/></Link> : <span>{fr ? "Visite 360° non renseignée" : "360° tour not added"}</span>}
+      {tourHref && <Link href={tourHref} prefetch={false}>360° · {fr ? "Visite du projet" : "Project tour"} <DirectionIcon direction="up-right"/></Link>}
 
       <HomeActions project={projectSlug} projectName={projectName} home={selectedUnit} fr={fr}/>
     </div></aside>}

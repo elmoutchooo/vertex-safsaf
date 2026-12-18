@@ -1,4 +1,4 @@
-import { projectTourPath, unbrandedProjectTitle } from "@/lib/project-navigation";
+import { hasProjectTour, projectTourPath, unbrandedProjectTitle } from "@/lib/project-navigation";
 import { languageAlternates } from "@/lib/seo";
 import { BackLink } from "@/components/BackLink";
 import { ProjectGallery } from "@/components/ProjectGallery";
@@ -32,7 +32,7 @@ export default async function ProjectDetails({params,searchParams}:{params:Promi
         <h1>{project.name}</h1>
         <div className="sx-detail-actions">
           <a className="sx-btn sx-btn-light" href={langHref(`/projects/${project.slug}/model`,lang)}>{fr?"Maquette 3D":"3D model"}<i><ArrowUpRightIcon/></i></a>
-          {project.tour&&<a className="sx-btn sx-btn-ghost" href={langHref(`/projects/${project.slug}/360`,lang)}>{fr?"Visite 360°":"360° tour"}<i><ArrowUpRightIcon/></i></a>}
+          {hasProjectTour(slug,Boolean(project.tour))&&<a className="sx-btn sx-btn-ghost" href={langHref(`/projects/${project.slug}/360`,lang)}>{fr?"Visite 360°":"360° tour"}<i><ArrowUpRightIcon/></i></a>}
           <a className="sx-btn sx-btn-ghost" href="#units">{fr?"Voir les biens":"View homes"}<i><ArrowDownIcon/></i></a>
         </div>
       </div>

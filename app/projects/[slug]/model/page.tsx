@@ -1,3 +1,4 @@
+import { hasProjectTour } from "@/lib/project-navigation";
 import { publicMetadata } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { ModelViewer } from "@/components/ModelViewer";
@@ -30,5 +31,5 @@ export default async function ModelPage({ params, searchParams }: { params: Prom
   const model = project.model;
   if (!model) notFound();
   const asset = modelAsset(model.url, project.units.some((unit) => Boolean(unit.modelNode)));
-  return <>{asset.url.endsWith(".gz") && <link rel="preload" as="fetch" href={asset.url} crossOrigin="anonymous"/>}<ModelViewer projectSlug={slug} url={model.url} title={model.title} projectName={project.name} coverImage={project.coverImage} backHref={langHref(`/projects/${slug}`, lang)} lang={lang} units={project.units} tourHref={project.hasTour ? langHref(`/projects/${slug}/360`, lang) : undefined} /></>;
+  return <>{asset.url.endsWith(".gz") && <link rel="preload" as="fetch" href={asset.url} crossOrigin="anonymous"/>}<ModelViewer projectSlug={slug} url={model.url} title={model.title} projectName={project.name} coverImage={project.coverImage} backHref={langHref(`/projects/${slug}`, lang)} lang={lang} units={project.units} tourHref={hasProjectTour(slug, project.hasTour) ? langHref(`/projects/${slug}/360`, lang) : undefined} /></>;
 }
