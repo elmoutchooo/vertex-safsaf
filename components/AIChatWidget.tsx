@@ -40,8 +40,10 @@ const PROJECT_NAMES: Record<string, string> = { "le-quai-57": "Le Quai 57", "tar
 
 /** **bold** → <strong>; everything else stays plain text (no HTML from the server is ever injected). */
 function inline(text: string): ReactNode[] {
-  return text.split(/(\*\*[^*]+\*\*)/g).filter(Boolean).map((part, index) =>
-    part.startsWith("**") && part.endsWith("**") ? <strong key={index}>{part.slice(2, -2)}</strong> : <Fragment key={index}>{part}</Fragment>);
+  return text.split(/(\*\*[^*]+\*\*|\*[^*\s][^*]*\*)/g).filter(Boolean).map((part, index) =>
+    part.startsWith("**") && part.endsWith("**") ? <strong key={index}>{part.slice(2, -2)}</strong>
+      : part.length > 2 && part.startsWith("*") && part.endsWith("*") ? <em key={index}>{part.slice(1, -1)}</em>
+      : <Fragment key={index}>{part}</Fragment>);
 }
 
 /** Renders the concierge reply: bullet lists, bold, and /projects/… paths as link chips. */
@@ -54,7 +56,11 @@ function RichReply({ text, lang }: { text: string; lang: "fr" | "en" }) {
   for (const raw of cleaned.split("\n")) {
     const line = raw.trim();
     if (!line) { flush(); continue; }
-    const bullet = line.match(/^(?:[•\-*]|\d+[.)])\s+(.*)$/);
+    if (/^\|?\s*:?-{2,}/.test(line)) continue; // markdown table separator
+    if (line.startsWith("|")) { list.push(line.split("|").map((cell) => cell.trim()).filter(Boolean).join(" · ")); continue; }
+    const heading = line.match(/^#{1,4}\s+(.*)$/);
+    if (heading) { flush(); blocks.push(<p key={`p${blocks.length}`}><strong>{heading[1].replace(/\*\*/g, "")}</strong></p>); continue; }
+    const bullet = line.match(/^(?:•\s*|\*\s+|[-‑–]\s*(?=\S)|\d+[.)]\s+)(.*)$/);
     if (bullet) { list.push(bullet[1]); continue; }
     flush();
     blocks.push(<p key={`p${blocks.length}`}>{inline(line)}</p>);

@@ -9,4 +9,5 @@ ALTARYS_SITE_ORIGIN="http://localhost:5173"
 # ALTARYS_AI_API_KEY="gsk_..."
 # Autre fournisseur compatible OpenAI (facultatif) :
 # ALTARYS_AI_BASE_URL="https://api.groq.com/openai/v1"
-# ALTARYS_AI_MODEL="llama-3.3-70b-versatile"
+# Un ou plusieurs modèles, essayés dans l’ordre (séparés par des virgules) :
+# ALTARYS_AI_MODEL="openai/gpt-oss-120b,openai/gpt-oss-20b"

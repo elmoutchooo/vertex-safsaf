@@ -85,3 +85,4 @@
 @media(prefers-reduced-motion:reduce){.ai-orb-ring,.ai-orb-dot{animation:none}}
 /* Site-wide field styles add a border and focus ring to every textarea: not inside the chat pill. */
 .ai-concierge .cx-form textarea,.ai-concierge .cx-form textarea:focus,.ai-concierge .cx-form textarea:focus-visible{border:0!important;border-radius:0!important;box-shadow:none!important;outline:0!important;background:transparent!important;padding:10px 0!important;min-height:40px!important}
+.cx-rich em{font-style:italic;color:#7a7065}

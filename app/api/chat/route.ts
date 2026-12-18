@@ -61,6 +61,19 @@ function detectLanguage(question: string): Language {
   return "fr";
 }
 
+/** Language of the last user message; short follow-ups ("the best one", "ok") keep the previous one. */
+function conversationLanguage(history: ChatMessage[]): Language {
+  const users = history.filter((message) => message.role === "user").map((message) => message.content);
+  for (let index = users.length - 1; index >= 0; index--) {
+    const text = users[index];
+    const value = normalize(text);
+    if (detectLanguage(text) !== "fr") return detectLanguage(text);
+    if (/\b(the|and|is|are|of|for|with|one|best|which|what|how|me|my|it|this|that|please|thanks|yes|no)\b/.test(value)) return "en";
+    if (/\b(le|la|les|des|un|une|est|pour|avec|quel|quelle|combien|merci|oui|non|je|vous)\b/.test(value) || value.split(/\s+/).length > 3) return "fr";
+  }
+  return "fr";
+}
+
 function money(value: number) {
   return `${new Intl.NumberFormat("fr-MA", { maximumFractionDigits: 0 }).format(value)} MAD`;
 }
@@ -102,8 +115,9 @@ async function aiConciergeAnswer(history: ChatMessage[]) {
   // Exact unit-level matches for the question (and the previous one, for follow-ups like "the best one").
   const previousQuestion = [...history].reverse().slice(1).find((message) => message.role === "user")?.content;
   const search = catalogAnswer(question, detectLanguage(question), projectRows, unitRows) ?? (previousQuestion ? catalogAnswer(previousQuestion, detectLanguage(previousQuestion), projectRows, unitRows) : null);
-  const knowledge = findKnowledge(question, knowledgeRows).slice(0, 2).map(({ entry, text }) => `${entry.title}: ${text}`).join("\n\n");
-  return aiAnswer(aiEnv, history, facts, search, knowledge);
+  // Documents can hold older commercial figures: only use them when the question is not about the live catalogue.
+  const knowledge = search ? "" : findKnowledge(question, knowledgeRows).slice(0, 2).map(({ entry, text }) => `${entry.title}: ${text}`).join("\n\n");
+  return aiAnswer(aiEnv, history, facts, search, knowledge, conversationLanguage(history));
 }
 
 async function knowledgeAnswer(question: string) {

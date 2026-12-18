@@ -15,7 +15,8 @@ export type AiEnv = {
 };
 
 const DEFAULT_BASE_URL = "https://api.groq.com/openai/v1";
-const DEFAULT_MODEL = "llama-3.3-70b-versatile";
+// Tried in order; each Groq model has its own free per-minute quota, so a busy model falls through to the next.
+const DEFAULT_MODELS = ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3.8-27b"];
 const DEFAULT_WORKERS_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 const TIMEOUT_MS = 18000;
 
@@ -38,7 +39,8 @@ export function catalogFacts(projects: (CatalogProject & { shortDescription?: st
       const surfaces = list.map((u) => u.surface);
       const prices = priced.map(publicPrice);
       const rates = priced.map((u) => publicPrice(u) / u.surface);
-      return `  - ${type}: ${list.filter(available).length} available of ${list.length}; ${Math.min(...surfaces)}–${Math.max(...surfaces)} m²` +
+      const bedroomNote = !/villa/i.test(type) && list.every((u) => !u.bedrooms) ? " (number of bedrooms not specified — never state one)" : "";
+      return `  - ${type}${bedroomNote}: ${list.filter(available).length} available of ${list.length}; ${Math.min(...surfaces)}–${Math.max(...surfaces)} m²` +
         (prices.length ? `; available prices ${num(Math.min(...prices))}–${num(Math.max(...prices))} MAD; ${num(Math.min(...rates))}–${num(Math.max(...rates))} MAD/m²` : "; price on request");
     });
     const from = own.filter((u) => publicPrice(u) > 0).map(publicPrice);
@@ -53,41 +55,57 @@ export function catalogFacts(projects: (CatalogProject & { shortDescription?: st
   }).join("\n\n");
 }
 
-function systemPrompt(facts: string, search: string | null, knowledge: string) {
+const LANGUAGE_NAMES = { fr: "French", en: "English", darija: "Moroccan Darija written in Latin letters (like the client: ch7al, bghit, kayn, dyal)" } as const;
+
+function systemPrompt(facts: string, search: string | null, knowledge: string, language: keyof typeof LANGUAGE_NAMES) {
   return `You are the private concierge of ALTARYS GROUP, a property developer in Marrakech. You help prospective buyers choose a home.
 
-LANGUAGE: always reply in the language of the client's LAST message. French → French. English → English. Moroccan Darija (Latin letters, e.g. "ch7al", "bghit", "wach") → reply in Darija with Latin letters. Arabic script → Arabic.
+LANGUAGE: write your whole reply in ${LANGUAGE_NAMES[language]} — the language of the client's last message — even though the facts below are partly in French. Keep residence names and unit numbers as they are.
 
 FACTS (the only source of truth; prices exist only for AVAILABLE homes):
 ${facts}
 ${search ? `\nSEARCH RESULTS FOR THE LAST QUESTION (exact units from the database):\n${search}\n` : ""}${knowledge ? `\nDOCUMENTS:\n${knowledge}\n` : ""}
 RULES:
-- Use only the facts above. Never invent a price, surface, date, discount, payment plan, delivery date or amenity. If something is not in the facts, say so and offer an advisor.
+- Use only the facts above. Never invent a price, surface, date, discount, payment plan, delivery date, view or amenity. If something is not in the facts, say so and offer an advisor.
+- Quote a specific unit (number, surface, price) only if it appears word for word in SEARCH RESULTS. Otherwise quote the typology ranges from FACTS (e.g. "2 bedrooms: 66–89 m², 1 221 000–1 848 000 MAD"). Never compute averages that are not given.
 - Never give or estimate the price of a reserved or sold home.
 - If DOCUMENTS disagree with FACTS on prices, surfaces or availability, FACTS win (they are live).
 - When the client asks for "the best", "which one", a comparison or a recommendation: compare with concrete numbers (price, surface, price per m², availability, location) and explain which fits which need (budget, family size, investment, city life vs resort). If their need is unclear, give a short recommendation and ask ONE question (budget, bedrooms or use).
 - Use the conversation: "the best one", "this one", "the cheapest of them" refer to the homes you just listed.
-- Style: warm, premium, concise (max ~140 words). Use short lines and "• " bullets for lists, **bold** for key numbers. No tables, no headings.
+- Style: warm, premium, concise (max ~140 words). Use short lines and "• " bullets for lists (max 6 bullets), **bold** for key numbers. Never use tables or "|" characters, no headings, no markdown links.
+- Do not describe a residence with qualities that are not in the facts (e.g. do not call it urban, quiet or family-friendly unless the facts say so); you may reason from facts such as surface, bedrooms, amenities and location.
 - Mention the relevant page path (e.g. /projects/le-quai-57) once when useful. Prices are in MAD.
 - End with availability "to be confirmed with an advisor" only when you quote prices or availability.`;
 }
 
-async function callOpenAiCompatible(env: AiEnv, messages: { role: string; content: string }[]) {
+async function callModel(env: AiEnv, model: string, messages: { role: string; content: string }[]) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
   try {
+    const reasoning = model.startsWith("openai/gpt-oss") ? { reasoning_effort: "low" } : model.startsWith("qwen/") ? { reasoning_effort: "none" } : {};
     const response = await fetch(`${(env.ALTARYS_AI_BASE_URL || DEFAULT_BASE_URL).replace(/\/$/, "")}/chat/completions`, {
       method: "POST",
       signal: controller.signal,
       headers: { "content-type": "application/json", authorization: `Bearer ${env.ALTARYS_AI_API_KEY}` },
-      body: JSON.stringify({ model: env.ALTARYS_AI_MODEL || DEFAULT_MODEL, messages, temperature: 0.3, max_tokens: 700 }),
+      body: JSON.stringify({ model, messages, temperature: 0.2, max_tokens: 1500, ...reasoning }),
     });
-    if (!response.ok) return null;
-    const data = await response.json() as { choices?: { message?: { content?: string } }[] };
-    return data.choices?.[0]?.message?.content?.trim() || null;
+    if (!response.ok) { console.error("[concierge-ai] provider error", model, response.status, (await response.text()).slice(0, 160)); return null; }
+    const data = await response.json() as { choices?: { message?: { content?: string }; finish_reason?: string }[] };
+    const content = data.choices?.[0]?.message?.content?.replace(/<think>[\s\S]*?<\/think>/g, "").trim();
+    if (!content) console.error("[concierge-ai] empty reply", model, data.choices?.[0]?.finish_reason);
+    return content || null;
   } finally {
     clearTimeout(timer);
   }
+}
+
+async function callOpenAiCompatible(env: AiEnv, messages: { role: string; content: string }[]) {
+  const models = env.ALTARYS_AI_MODEL ? env.ALTARYS_AI_MODEL.split(",").map((m) => m.trim()).filter(Boolean) : DEFAULT_MODELS;
+  for (const model of models) {
+    const text = await callModel(env, model, messages).catch((error) => { console.error("[concierge-ai] call failed", model, error instanceof Error ? error.message : error); return null; });
+    if (text) return text;
+  }
+  return null;
 }
 
 async function callWorkersAi(env: AiEnv, messages: { role: string; content: string }[]) {
@@ -96,13 +114,14 @@ async function callWorkersAi(env: AiEnv, messages: { role: string; content: stri
 }
 
 /** Reply from the AI, or null when no provider is configured or the call fails. */
-export async function aiAnswer(env: AiEnv, history: ChatTurn[], facts: string, search: string | null, knowledge: string) {
+export async function aiAnswer(env: AiEnv, history: ChatTurn[], facts: string, search: string | null, knowledge: string, language: "fr" | "en" | "darija" = "fr") {
   if (!aiConfigured(env)) return null;
-  const messages = [{ role: "system", content: systemPrompt(facts, search, knowledge) }, ...history.slice(-10).map((m) => ({ role: m.role, content: m.content.slice(0, 2500) }))];
+  const messages = [{ role: "system", content: systemPrompt(facts, search, knowledge, language) }, ...history.slice(-10).map((m) => ({ role: m.role, content: m.content.slice(0, 2500) }))];
   try {
     const text = env.AI ? await callWorkersAi(env, messages) : await callOpenAiCompatible(env, messages);
     return text ? text.slice(0, 4000) : null;
-  } catch {
+  } catch (error) {
+    console.error("[concierge-ai] call failed", error instanceof Error ? error.message : error);
     return null;
   }
 }

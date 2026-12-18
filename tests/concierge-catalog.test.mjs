@@ -68,3 +68,12 @@ test("answers in Darija and English", () => {
 test("lets unrelated questions fall through to the knowledge base", () => {
   assert.equal(ask("horaires du bureau de vente"), null);
 });
+
+test("AI facts never contain the price of a reserved or sold home and flag missing bedroom counts", async () => {
+  const { catalogFacts } = await import("../lib/concierge-ai.ts");
+  const facts = catalogFacts(projects, units);
+  assert.doesNotMatch(facts, /987 654|1 555 555/);
+  assert.match(facts, /Le Quai 57.*\n.*Homes: 5 total — 3 available, 1 reserved, 1 sold\. Starting price: 1 123 980 MAD\./);
+  assert.match(facts, /Appartement \(number of bedrooms not specified — never state one\)/);
+  assert.doesNotMatch(facts, /Villa \(number of bedrooms/);
+});
