@@ -18,8 +18,8 @@ export async function generateMetadata({searchParams}:{searchParams:Promise<{lan
 
 const copy = {
   en: {
-    intro:"Altarys Group is a Marrakech property developer. We are currently building two residences: Targa Island, in the heart of Targa, and Altarys Palm Resort, on the Amizmiz road.",
-    heroTitle:"Two residences in Marrakech.", discover:"See the residences", model:"Open the 3D model",
+    intro:"Altarys Group is a Marrakech property developer. We are currently building three residences: Le Quai 57, next to Marrakech station, Targa Island, in the heart of Targa, and Altarys Palm Resort, on the Amizmiz road.",
+    heroTitle:"Three residences in Marrakech.", discover:"See the residences", model:"Open the 3D model",
     residencesTitle:"The residences", homes:"Homes", surfaces:"Surfaces", from:"Price from", status:"Status", programme:"Programme", available:"available",
     viewProject:"View the residence", open3d:"3D model",
     digitalTitle:"Visit from wherever you are.", digitalText:"Each residence has an interactive 3D model: choose a building and a floor, then open any home to see its plan, surface, category and price. A 360° tour and live video visits with an advisor are also available.",
@@ -27,8 +27,8 @@ const copy = {
     officeTitle:"Our office", officeText:"Visits are by appointment, on site or at our office in Guéliz. Choose a time below and an advisor will confirm by e-mail.",
   },
   fr: {
-    intro:"Altarys Group est un promoteur immobilier basé à Marrakech. Nous construisons actuellement deux résidences : Targa Island, au cœur de Targa, et Altarys Palm Resort, sur la route d’Amizmiz.",
-    heroTitle:"Deux résidences à Marrakech.", discover:"Voir les résidences", model:"Ouvrir la maquette 3D",
+    intro:"Altarys Group est un promoteur immobilier basé à Marrakech. Nous construisons actuellement trois résidences : Le Quai 57, à côté de la gare de Marrakech, Targa Island, au cœur de Targa, et Altarys Palm Resort, sur la route d’Amizmiz.",
+    heroTitle:"Trois résidences à Marrakech.", discover:"Voir les résidences", model:"Ouvrir la maquette 3D",
     residencesTitle:"Les résidences", homes:"Logements", surfaces:"Surfaces", from:"Prix à partir de", status:"Statut", programme:"Programme", available:"disponibles",
     viewProject:"Voir la résidence", open3d:"Maquette 3D",
     digitalTitle:"Visitez d’où vous êtes.", digitalText:"Chaque résidence dispose d’une maquette 3D interactive : choisissez un bâtiment et un étage, puis ouvrez un logement pour voir son plan, sa surface, sa catégorie et son prix. Une visite 360° et des visites vidéo en direct avec un conseiller sont aussi disponibles.",

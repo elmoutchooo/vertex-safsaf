@@ -14,6 +14,9 @@ import { ArrowDownIcon, ArrowUpRightIcon } from "@/components/Icons";
 import { getProjectBySlug } from "@/lib/data";
 import { getLang, langHref } from "@/lib/i18n";
 export const dynamic = "force-dynamic";
+// A few Targa amenities were entered in English while all the others are in French: show them in French too.
+const AMENITY_FR:Record<string,string>={"Landscaped gardens":"Jardins paysagers","Swimming pool":"Piscine","Private parking":"Parking privé","24/7 security":"Sécurité 24h/24","Fitness studio":"Salle de fitness","Concierge service":"Conciergerie"};
+const amenityName=(name:string)=>AMENITY_FR[name]??name;
 
 export async function generateMetadata({params,searchParams}:{params:Promise<{slug:string}>;searchParams:Promise<{lang?:string}>}):Promise<Metadata>{const{slug}=await params;const lang=getLang((await searchParams).lang);const project=await getProjectBySlug(slug);if(!project)return{title:"Residence not found",openGraph:{images:[]},twitter:{images:[]}};const title=unbrandedProjectTitle(project.seoTitle||project.name),description=project.seoDescription||project.shortDescription;return{title,description,alternates:languageAlternates(`/projects/${slug}`,lang),openGraph:{title,description,images:project.coverImage?[project.coverImage]:[]},twitter:{card:"summary_large_image",title,description,images:project.coverImage?[project.coverImage]:[]}};}
 
@@ -55,7 +58,7 @@ export default async function ProjectDetails({params,searchParams}:{params:Promi
         <div><dt>{fr?"Prix de départ":"Starting price"}</dt><dd>{formatProjectPrice(project.startingPrice,lang)}</dd></div>
         <div><dt>{fr?"Disponibilité":"Availability"}</dt><dd>{available} {fr?"biens":"homes"}</dd></div>
       </dl>
-      {project.amenities.length>0&&<ul className="sx-amenities">{project.amenities.map(item=><li key={item.id}><span aria-hidden="true">{item.icon||"◇"}</span>{item.name}</li>)}</ul>}
+      {project.amenities.length>0&&<ul className="sx-amenities">{project.amenities.map(item=><li key={item.id}><span aria-hidden="true">{item.icon||"◇"}</span>{amenityName(item.name)}</li>)}</ul>}
     </section>
 
     {slug==="miraya"&&<MirayaExteriorSection lang={lang}/>}
