@@ -3,7 +3,9 @@ import { desc, eq, inArray } from "drizzle-orm";
 import { getDb } from "@/db";
 import { findKnowledge } from "@/lib/knowledge-search";
 import { catalogAnswer } from "@/lib/concierge-catalog";
-import { knowledgeBase, projects, units } from "@/db/schema";
+import { aiAnswer, aiConfigured, catalogFacts, type AiEnv } from "@/lib/concierge-ai";
+import { env } from "cloudflare:workers";
+import { amenities, knowledgeBase, projectAmenities, projects, units } from "@/db/schema";
 
 type ChatMessage = { role: "user" | "assistant"; content: string };
 type RateRecord = { count: number; resetAt: number };
@@ -81,6 +83,27 @@ function score(query: Set<string>, value: string, weight = 1) {
 
 function includesAny(value: string, words: string[]) {
   return words.some((word) => value.includes(word));
+}
+
+/** AI reply grounded on the live catalogue, or null (no provider configured, or provider error). */
+async function aiConciergeAnswer(history: ChatMessage[]) {
+  const aiEnv = env as unknown as AiEnv;
+  if (!aiConfigured(aiEnv)) return null;
+  const question = history[history.length - 1].content;
+  const db = getDb();
+  const [projectRows, knowledgeRows, amenityRows] = await Promise.all([
+    db.select().from(projects).where(eq(projects.published, true)).orderBy(desc(projects.featured), desc(projects.updatedAt)).limit(40),
+    db.select().from(knowledgeBase).where(eq(knowledgeBase.published, true)).orderBy(desc(knowledgeBase.updatedAt)).limit(500),
+    db.select({ projectId: projectAmenities.projectId, name: amenities.name }).from(projectAmenities).innerJoin(amenities, eq(projectAmenities.amenityId, amenities.id)),
+  ]);
+  if (!projectRows.length) return null;
+  const unitRows = await db.select().from(units).where(inArray(units.projectId, projectRows.map((project) => project.id))).limit(2000);
+  const facts = catalogFacts(projectRows.map((project) => ({ ...project, amenities: amenityRows.filter((row) => row.projectId === project.id).map((row) => row.name) })), unitRows);
+  // Exact unit-level matches for the question (and the previous one, for follow-ups like "the best one").
+  const previousQuestion = [...history].reverse().slice(1).find((message) => message.role === "user")?.content;
+  const search = catalogAnswer(question, detectLanguage(question), projectRows, unitRows) ?? (previousQuestion ? catalogAnswer(previousQuestion, detectLanguage(previousQuestion), projectRows, unitRows) : null);
+  const knowledge = findKnowledge(question, knowledgeRows).slice(0, 2).map(({ entry, text }) => `${entry.title}: ${text}`).join("\n\n");
+  return aiAnswer(aiEnv, history, facts, search, knowledge);
 }
 
 async function knowledgeAnswer(question: string) {
@@ -162,6 +185,8 @@ export async function POST(request: Request) {
     const body = await readBoundedJson(request,30000) as { messages?: unknown };
     const messages = normalizeMessages(body.messages);
     if (!messages.length || messages[messages.length - 1].role !== "user") return new Response(JSON.stringify({ error: "Please enter a question." }), { status: 400, headers });
+    const ai = await aiConciergeAnswer(messages);
+    if (ai) return new Response(JSON.stringify({ answer: ai, source: "ai" }), { status: 200, headers });
     const answer = await knowledgeAnswer(messages[messages.length - 1].content);
     return new Response(JSON.stringify({ answer, source: "knowledge_base" }), { status: 200, headers });
   } catch(error) {

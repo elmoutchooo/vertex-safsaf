@@ -3,3 +3,10 @@
 # ALTARYS_ADMIN_SESSION_SECRET est généré aléatoirement sur votre ordinateur.
 # ALTARYS_ADMIN_PASSWORD_HASH est calculé avec le même secret.
 ALTARYS_SITE_ORIGIN="http://localhost:5173"
+
+# Concierge IA (facultatif). Sans clé, le chatbot répond avec les règles du catalogue.
+# Clé gratuite Groq : https://console.groq.com/keys
+# ALTARYS_AI_API_KEY="gsk_..."
+# Autre fournisseur compatible OpenAI (facultatif) :
+# ALTARYS_AI_BASE_URL="https://api.groq.com/openai/v1"
+# ALTARYS_AI_MODEL="llama-3.3-70b-versatile"

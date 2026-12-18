@@ -10,7 +10,7 @@ test('JSON byte limit rejects dishonest, absent headers and handles UTF-8 chunks
 });
 test('chat route rejects oversized input before generating an answer',async()=>{
  const source=read('app/api/chat/route.ts').replace(/^import .*;$/gm,'');
- const POST=new Function('readBoundedJson',stripTypeScriptTypes(source).replaceAll('export async function','async function')+';knowledgeAnswer=async()=>"answer";return POST;')(readBoundedJson);
+ const POST=new Function('readBoundedJson',stripTypeScriptTypes(source).replaceAll('export async function','async function')+';knowledgeAnswer=async()=>"answer";aiConciergeAnswer=async()=>null;return POST;')(readBoundedJson);
  for(const [text,status] of [['Hello',200],['x'.repeat(30001),413]])assert.equal((await POST(new Request('https://test',{method:'POST',body:JSON.stringify({messages:[{role:'user',content:text}]})}))).status,status);
 });
 test('lead limit is atomic across instances, expires and separates IPs',async()=>{
