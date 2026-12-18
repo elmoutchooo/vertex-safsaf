@@ -213,8 +213,6 @@ html[data-scrolled] .sx-header-overlay .sx-header-cta:hover { background: var(--
 .ai-concierge { transition: opacity .4s, transform .4s var(--sx-ease); }
 html:not([data-scrolled]):has(.sx-hero, .sx-detail-hero) .sx-dock,
 html:not([data-scrolled]):has(.sx-hero, .sx-detail-hero) .ai-concierge:not(.is-open) { opacity: 0; transform: translateY(12px); pointer-events: none; }
-.ai-launcher { border-radius: 0 !important; border-color: var(--sx-line-light) !important; background: var(--sx-ink) !important; }
-.ai-launcher:hover { background: #000 !important; transform: none !important; }
 
 /* ---------- Projects listing ---------- */
 .sx-page-hero { padding: clamp(64px, 8vw, 120px) var(--sx-pad) clamp(40px, 5vw, 64px); max-width: var(--sx-max); margin: 0 auto; box-sizing: content-box; }

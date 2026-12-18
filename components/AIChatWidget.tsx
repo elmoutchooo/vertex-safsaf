@@ -80,7 +80,7 @@ export function AIChatWidget() {
   return <div className={`ai-concierge ${open ? "is-open" : ""}`}>
     {open && <section className="ai-panel" aria-label={t.title}>
       <header>
-        <span className="ai-monogram">A<small>AI</small></span>
+        <span className="ai-logo"><img src="/altarys-mark.png" alt="" width={30} height={30}/></span>
         <div><small>{t.label}</small><strong>{t.title}</strong><em><i/>{t.status}</em></div>
         <button onClick={() => setOpen(false)} aria-label={lang==="fr"?"Fermer le concierge":"Close concierge"}>×</button>
       </header>
@@ -96,8 +96,13 @@ export function AIChatWidget() {
       </form>
       <footer><span>{t.note}</span><a href={lang === "fr" ? "/?lang=fr#contact" : "/#contact"}>{t.contact} <DirectionIcon direction="right"/></a></footer>
     </section>}
-    <button className="ai-launcher" onClick={() => setOpen((value) => !value)} aria-expanded={open} aria-label={lang==="fr"?(open?"Fermer le concierge":"Ouvrir le concierge"):(open ? "Close AI concierge" : "Open AI concierge")}>
-      <span className="ai-launcher-orbit"><i/></span><b>{open ? "×" : "A"}</b><span><small>{lang==="fr"?"CONCIERGE PRIVÉ":"PRIVATE CONCIERGE"}</small><strong>{open ? (lang==="fr"?"Fermer":"Close") : (lang==="fr"?"Demandez à ALTARYS":"Ask ALTARYS")}</strong></span>
+    <button className="ai-orb" onClick={() => setOpen((value) => !value)} aria-expanded={open} aria-label={lang==="fr"?(open?"Fermer le concierge":"Ouvrir le concierge"):(open ? "Close AI concierge" : "Open AI concierge")}>
+      <span className="ai-orb-disc" aria-hidden="true">
+        <span className="ai-orb-ring"/>
+        {open ? <b>×</b> : <img src="/altarys-mark.png" alt="" width={34} height={34}/>}
+        {!open && <i className="ai-orb-dot"/>}
+      </span>
+      {!open && <span className="ai-orb-tip"><small>{lang==="fr"?"CONCIERGE PRIVÉ":"PRIVATE CONCIERGE"}</small><strong>{lang==="fr"?"Demandez à ALTARYS":"Ask ALTARYS"}</strong></span>}
     </button>
   </div>;
 }
