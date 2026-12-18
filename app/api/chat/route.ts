@@ -2,6 +2,7 @@ import { readBoundedJson } from "@/lib/bounded-json";
 import { desc, eq, inArray } from "drizzle-orm";
 import { getDb } from "@/db";
 import { findKnowledge } from "@/lib/knowledge-search";
+import { catalogAnswer } from "@/lib/concierge-catalog";
 import { knowledgeBase, projects, units } from "@/db/schema";
 
 type ChatMessage = { role: "user" | "assistant"; content: string };
@@ -53,8 +54,8 @@ function tokens(value: string) {
 
 function detectLanguage(question: string): Language {
   const value = normalize(question);
-  if (/[\u0600-\u06ff]/.test(question) || /\b(salam|slm|ch7al|fin|3ndkom|taman|bghina|n9dr)\b/.test(value)) return "darija";
-  if (/\b(hello|hi|price|available|availability|bedroom|project|projects|where|tell|show)\b/.test(value)) return "en";
+  if (/[\u0600-\u06ff]/.test(question) || /\b(salam|slm|ch7al|chhal|fin|3ndkom|taman|bghina|bghit|n9dr|wach|kayn|kaynin|dyal|3tini|warini|chno|ach|rkhes|aghla|mo9arana|9aren|b9a|ba9i|byout|bit|mlyoun|flous|daba)\b/.test(value)) return "darija";
+  if (/\b(hello|hi|price|prices|available|availability|bedroom|bedrooms|project|projects|where|tell|show|apartment|apartments|under|cheapest|compare|homes|how much|which|what)\b/.test(value)) return "en";
   return "fr";
 }
 
@@ -94,6 +95,10 @@ async function knowledgeAnswer(question: string) {
   const unitRows = projectRows.length
     ? await db.select().from(units).where(inArray(units.projectId, projectRows.map((project) => project.id))).limit(1000)
     : [];
+
+  // Live catalogue first: projects, typologies, prices, availability, budgets and comparisons.
+  const catalog = catalogAnswer(question, language, projectRows, unitRows);
+  if (catalog) return catalog;
 
   const directUnit = unitRows.find((unit) => normalize(question).includes(normalize(unit.unitNumber)));
   if (directUnit) {

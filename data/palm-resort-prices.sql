@@ -263,3 +263,6 @@ UPDATE units SET type='Villa', floor='RDC + R+1', surface=360, interior_surface=
 UPDATE units SET type='Villa', floor='RDC + R+1', surface=360, interior_surface=360, terrace_surface=NULL, bedrooms=0, bathrooms=0, price=7000000, status='AVAILABLE', updated_at=CURRENT_TIMESTAMP WHERE project_id=3 AND unit_number='V8';
 UPDATE units SET type='Villa', floor='RDC + R+1', surface=360, interior_surface=360, terrace_surface=NULL, bedrooms=0, bathrooms=0, price=7000000, status='AVAILABLE', updated_at=CURRENT_TIMESTAMP WHERE project_id=3 AND unit_number='V9';
 UPDATE projects SET starting_price=774000 WHERE slug='miraya';
+
+-- Marque la remise à zéro historique (« prix sur demande ») comme déjà faite, pour qu'elle n'efface jamais ces prix.
+INSERT OR IGNORE INTO content_imports(key) VALUES ('palm-request-pricing-v1');
